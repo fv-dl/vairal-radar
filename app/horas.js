@@ -1,0 +1,42 @@
+// Horarios y fechas, siempre en hora de Madrid
+const FMT = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
+const prueba = new URLSearchParams(location.search).get('ahora'); // solo para pruebas: ?ahora=2027-01-06T12:00
+export function ahora() {
+  let f, h, m;
+  if (/^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(prueba || '')) { f = prueba.slice(0, 10); [h, m] = prueba.slice(11).split(':').map(Number); }
+  else { const p = Object.fromEntries(FMT.formatToParts(new Date()).map(x => [x.type, x.value])); f = `${p.year}-${p.month}-${p.day}`; h = +p.hour; m = +p.minute; }
+  return { f, min: h * 60 + m, dia: diaDe(f) };
+}
+export const diaDe = f => (new Date(f + 'T12:00:00Z').getUTCDay() + 6) % 7; // 0 = lunes
+export const masDias = (f, n) => new Date(Date.parse(f + 'T12:00:00Z') + n * 864e5).toISOString().slice(0, 10);
+export const entre = (a, b) => Math.round((Date.parse(b + 'T12:00:00Z') - Date.parse(a + 'T12:00:00Z')) / 864e5);
+const aMin = t => { const [h, m] = t.split(':').map(Number); return h * 60 + m; };
+// "10:00-14:00, 17:00-20:30" -> [[600,840],[1020,1230]]; cerrado -> []; vacío -> null
+export function tramos(s) {
+  if (!s) return null; if (s === 'cerrado') return [];
+  return s.split(',').map(x => { const [a, b] = x.trim().split('-').map(aMin); return [a, b <= a ? b + 1440 : b]; });
+}
+const hh = m => { m %= 1440; return `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`; };
+// Festivos: { fecha: nombre }. En los tres grandes las tiendas cierran salvo que se sepa otra cosa (p.hx)
+let FEST = {}; export const ponFestivos = f => { FEST = f || {}; };
+const grande = f => /-(01-01|01-06|12-25)$/.test(f) && !!FEST[f];
+// Horario de un día concreto, contando los días especiales
+export const deDia = (p, f) => p.hx?.[f] ?? p.h?.[diaDe(f)];
+// Estado de un sitio ahora: {e:'abierto'|'pronto'|'cerrado'|'siempre'|'nose', hasta, abre, en}
+export function estado(p, A) {
+  if (p.un && A.f > p.un) return { e: 'cerrado' };
+  const H0 = p.h; if (!H0 || !H0.some(Boolean)) return { e: 'nose' }; if (H0.every(x => x === '00:00-24:00') && !p.hx) return { e: 'siempre' };
+  const visp = /-12-(24|31)$/.test(A.f) && p.hx?.[A.f] === undefined, fest = !!FEST[A.f] && p.hx?.[A.f] === undefined; // Nochebuena y Nochevieja: por la tarde nada es seguro
+  if (fest && grande(A.f) && p.k === 'shop') return { e: 'nose', fest }; const vt = visp && p.k === 'shop'; // las tiendas cierran antes en Nochebuena y Nochevieja
+  const fa = masDias(A.f, -1), ayD = p.hx?.[fa] === undefined && (/-12-(24|31)$/.test(fa) || !!FEST[fa]);
+  const H = p.hx ? H0.map((x, i) => p.hx[masDias(A.f, (i - A.dia + 8) % 7 - 1)] ?? x) : H0;
+  const sigue = b => { let q = b; for (let i = 1; q % 1440 === 0 && i < 7; i++) { const s = (tramos(H[(A.dia + i) % 7]) || [])[0]; if (!s || s[0] !== 0) break; q = i * 1440 + s[1]; } return q; }; // abierto de un día para otro
+  const ay = tramos(H[(A.dia + 6) % 7]) || [], hoy = tramos(H[A.dia]);
+  for (const [, b] of ay) if (b > 1440 && A.min < b - 1440) return { e: 'abierto', hasta: hh(b), q: b - 1440 - A.min, fest: ayD, visp: ayD && /-12-(24|31)$/.test(fa) };
+  if (hoy) { if (vt && A.min >= 1140 && hoy.some(([a, b]) => A.min < b)) return { e: 'nose', fest: true, visp };
+    for (const [a, b] of hoy) if (A.min >= a && A.min < b) { const c = sigue(b); return { e: 'abierto', hasta: hh(c), q: c - A.min, noche: c !== b, fest: fest || visp && A.min >= 1020, visp }; }
+    const s = hoy.find(([a]) => a > A.min); if (s) return { e: 'pronto', abre: hh(s[0]), q: s[0] - A.min, fest: fest || visp && s[0] >= 1080, visp };
+  } else return { e: 'nose' };
+  for (let i = 1; i < 8; i++) { const f = masDias(A.f, i); if (p.un && f > p.un) break; if (grande(f) && p.k === 'shop' && p.hx?.[f] === undefined) continue; const t = tramos(H[(A.dia + i) % 7]); if (t === null) return { e: 'cerrado', hoy: !hoy.length }; if (t.length) return { e: 'cerrado', hoy: !hoy.length, en: i, d: (A.dia + i) % 7, abre: hh(t[0][0]), festM: !!FEST[f] && p.hx?.[f] === undefined }; }
+  return { e: 'cerrado', hoy: !hoy.length };
+}
