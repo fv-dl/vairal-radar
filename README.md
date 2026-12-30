@@ -21,4 +21,4 @@ El tiempo de ahora sale de [Open-Meteo](https://open-meteo.com), para la Puerta 
 
 Los sitios están en `datos/madrid.json` y las preguntas del juego en `datos/preguntas.json`. Cómo se actualiza: [ACTUALIZAR.md](ACTUALIZAR.md).
 
-Mapa: [MapLibre](https://maplibre.org), teselas de [OpenFreeMap](https://openfreemap.org), datos © colaboradores de OpenStreetMap.
+Mapa: las calles están dentro de la app, en `plano/`, y se dibujan en un lienzo normal con [Leaflet](https://leafletjs.com). No pide nada a servidores de fuera ni usa la tarjeta gráfica, así que carga en cualquier móvil y también sin cobertura. Se rehacen con `herramientas/plano/` a partir de las teselas de [OpenFreeMap](https://openfreemap.org), esquema © OpenMapTiles, datos © colaboradores de OpenStreetMap.
