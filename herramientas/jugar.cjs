@@ -7,7 +7,7 @@ const D = JSON.parse(fs.readFileSync(path.join(R, 'datos/madrid.json'))).sitios;
   for (const l of ['es', 'hr']) for (const permiso of [true, false]) {
     const c = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, reducedMotion: 'reduce', serviceWorkers: 'block', geolocation: { latitude: 40.4169, longitude: -3.7035 }, permissions: permiso ? ['geolocation'] : [] }), E = [];
     // miércoles 30 de diciembre, 13:00: casi todo está abierto
-    await c.clock.install({ time: new Date('2026-12-30T12:00:00Z') }); await c.addInitScript(l => localStorage.setItem('lon-lang', l), l); const p = await c.newPage(); p.on('pageerror', e => E.push(e.message)); await p.route('**/api.open-meteo.com/**', r => r.fulfill({ json: {} }));
+    await c.clock.install({ time: new Date('2026-12-30T12:00:00Z') }); await c.addInitScript(l => localStorage.setItem('lon-lang', l), l); await c.addInitScript(require('./sinpreguntas.cjs')); const p = await c.newPage(); p.on('pageerror', e => E.push(e.message)); await p.route('**/api.open-meteo.com/**', r => r.fulfill({ json: {} }));
     const foto = async n => { if (FOTOS && permiso) await p.screenshot({ path: `${FOTOS}/${l}-${n}.png` }); }, corre = ms => p.clock.runFor(ms), toca = s => p.locator(s).first().click(), hay = s => p.locator(s).count(), txt = s => p.locator(s).first().textContent();
     await p.goto(U + '#planes'); await p.waitForSelector('#tb-jugar'); await corre(1000); await toca('#tb-jugar'); di(await hay('.juego') === 3, 'tres juegos'); di(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'no se sale de ancho'); await foto('inicio');
     await toca('[data-jir="ci"]'); await toca('[data-jci]'); await corre(500);
