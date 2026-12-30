@@ -11,7 +11,11 @@ Cafés, comida, tiendas y planes que merecen la pena en Madrid, ordenados por lo
 - **Viralómetro**: nota de 0 a 100 con las cifras públicas del vídeo de TikTok de cada sitio (vistas, me gusta, guardados y fecha). Sin vídeo comprobado no hay nota.
 - **Reservas**: enlace directo a la página de reservas o entradas de cada sitio que la tiene. La reserva la hacéis vosotros en su web. La cita se puede guardar en el calendario.
 - El buscador entiende frases: «café en Malasaña abierto ahora», «ropa de chico en Salamanca», «restaurante fácil de reservar».
-- **Pip y Nuska** contestan preguntas, comparan sitios, recuerdan vuestros gustos y preparan rutas con sitios abiertos a la hora de llegar. Funcionan con reglas y con los datos comprobados, no son una inteligencia artificial: si algo no lo saben, lo dicen.
+- **Pip y Nuska** contestan preguntas, comparan sitios, recuerdan vuestros gustos y preparan rutas con sitios abiertos a la hora de llegar. De entrada contestan con reglas y con los datos comprobados, también sin cobertura: si algo no lo saben, lo dicen.
+- **Con Claude** (opcional) entienden cualquier pregunta, siguen la conversación y piensan planes con horas. Solo recomiendan sitios de esta guía. Cada uno pone su propia clave de la API de Anthropic en la página. La clave se guarda en ese navegador y solo se envía a Anthropic. Nunca se escribe una clave en este repositorio.
+- **Jugar**: cita a ciegas (un sitio secreto y una flecha), paseo con avisos (el móvil avisa al pasar cerca de algo especial) y elegid a dos (cada uno dice sí o no y salen las coincidencias).
+- **Vuestra nota**: después de ir, decís si volveríais. Pip y Nuska aprenden de eso. Con los sitios visitados se hace una postal.
+- Las pantallas se desmontan y se montan por piezas, y Pip y Nuska van andando de una a otra. Con «reducir movimiento» activado en el móvil no se mueve nada.
 - La ruta se juega: sello en cada sitio (dorado si estáis allí de verdad), misiones, preguntas sobre Madrid, medallas, niveles, retos del día y trajes para Pip. Se guarda solo en el móvil.
 - La ubicación se pide solo si pulsáis «Mi ubicación» y no sale del móvil. Los sitios guardados tampoco.
 - Los horarios se comprueban al añadir cada sitio, pero cambian: en días especiales, llamad antes.

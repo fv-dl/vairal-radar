@@ -17,7 +17,7 @@ El radar de Madrid es una página fija. Todo lo que enseña sale de `datos/madri
    En los restaurantes, mirar también lo difícil que es conseguir mesa (`dif`): con cuántos días hay que reservar, si no se reserva y hay cola, a qué hora se entra. Se repasan cada semana los de nivel 3 y 4 y los que más suben en el viralómetro.
 6. **Escribirlo** en los dos idiomas (abajo), con su nivel de especial (`esp`) y, en la ropa, para quién es (`gen`).
 7. **Viralómetro:** `python3 herramientas/viral.py` lee las cifras de cada vídeo de TikTok y pone la nota de 0 a 100. Tarda unos 3 segundos por vídeo: va en segundo plano, se puede cortar y sigue donde iba. Al final dice qué vídeos ya no existen: buscar otro o quitar el `tk`. Las notas no se escriben a mano. Si un sitio no tiene vídeo comprobado, no lleva nota.
-8. **Comprobar:** `node herramientas/comprobar.mjs` debe acabar con `Errores: 0`. Después `node herramientas/frases.mjs` (las rutas que Pip entiende, en los dos idiomas). Con `python3 -m http.server 8767` en la carpeta, `node herramientas/charla.cjs` (lo que contesta en la charla) y `node herramientas/probar.cjs`, que usa la página como una persona, en los dos idiomas y en móvil y ordenador. Los dos deben acabar en «Todo bien». Mirad también que los museos y los sitios más conocidos tengan `hx` en los festivos y vísperas que vienen: es donde más fallan los horarios.
+8. **Comprobar:** `node herramientas/comprobar.mjs` debe acabar con `Errores: 0`. Después `node herramientas/frases.mjs` (las rutas que Pip entiende, en los dos idiomas). Con `python3 -m http.server 8767` en la carpeta, `node herramientas/charla.cjs` (lo que contesta en la charla) y `node herramientas/probar.cjs`, que usa la página como una persona, en los dos idiomas y en móvil y ordenador. Los dos deben acabar en «Todo bien». Si se ha tocado el código, también `node herramientas/claude.cjs` (la conexión con Claude, con un servidor de mentira) `node herramientas/jugar.cjs` (los juegos, con ubicación simulada) y `node herramientas/repaso.cjs` (fallos ya arreglados que no deben volver). Mirad también que los museos y los sitios más conocidos tengan `hx` en los festivos y vísperas que vienen: es donde más fallan los horarios.
 9. **Subir** a `main` con un mensaje como «Madrid: 14 sitios nuevos, 3 cerrados».
 10. **Contarlo** en pocas líneas: qué hay nuevo que les pueda gustar, qué sube más en el viralómetro, qué ha cerrado y qué se acaba pronto.
 
@@ -55,7 +55,13 @@ El radar de Madrid es una página fija. Todo lo que enseña sale de `datos/madri
 
 Hermano del radar de Londres: papel frío, bordes de tinta de 2 píxeles, esquinas rectas, azul cielo arriba, cobalto para la acción principal, ámbar para la ubicación y los premios. Cada tipo de sitio lleva su icono en un cuadrado del color de su canal. La estrella dorada es para lo que no hay en otro sitio (`esp` 3). Colores y letras, solo con los nombres de `app/tokens.css`.
 
-Pip y Nuska están en `app/img/p/`: poses (`pip-*`, `nus-*`) y trajes de Pip (`t-*`). Sus caras no se tocan. Un tipo nuevo usa un icono de los que ya hay (`TIPOS` en `app/textos.js`). Al tocar archivos de la página, subir el número de `CAJA` en `sw.js` y, si hay archivos nuevos, añadirlos a su lista.
+Pip y Nuska están en `app/img/p/`: poses (`pip-*`, `nus-*`) y trajes de Pip (`t-*`). Sus caras no se tocan. Un tipo nuevo usa un icono de los que ya hay (`TIPOS` en `app/textos.js`). `a-pip-*` y `a-nus-*` son tiras de fotogramas de los mismos muñecos (andar, volar, saludar, girar): el número de fotogramas está en `TIRA`, en `app/duo.js`. Los cambios de pantalla están en `app/mueve.js`. Al tocar archivos de la página, subir el número de `CAJA` en `sw.js` y, si hay archivos nuevos, añadirlos a su lista.
+
+Safari borra lo dibujado en un lienzo que ha estado oculto: después de volver a enseñar el mapa hay que llamar a `despierta` (`app/mueve.js`), o las calles no salen.
+
+## Versión para claude.ai
+
+`node herramientas/privada.cjs carpeta` prepara una copia de la página para publicarla como página privada de claude.ai. Allí Pip y Nuska usan la cuenta de Claude de quien la abre, sin clave. No tiene ubicación, ni vídeos dentro de la ficha, ni los dos juegos que necesitan ubicación. Se prueba con `node herramientas/privada-prueba.cjs carpeta`. El enlace no se escribe en este repositorio.
 
 ## Estilo de los textos
 

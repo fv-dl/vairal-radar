@@ -6,8 +6,10 @@ function caminos(s) { const R = []; let i = 0; const n = s.length; while (i < n)
 const trazo = s => { const p = new Path2D(); for (const P of caminos(s)) { p.moveTo(P[0], P[1]); for (let i = 2; i < P.length; i += 2) p.lineTo(P[i], P[i + 1]); } return p; }; // sin closePath: al rellenar se cierra solo, y llamarlo miles de veces congelaba el mapa
 
 const DIR = 'plano/', FIN = 14, vivas = new Map(); let INDICE = null, fallos = 0; export const fallan = () => fallos;
-const pide = u => fetch(DIR + u).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
-export const prepara = () => pide('indice.json').then(j => { INDICE = Object.fromEntries(Object.entries(j).map(([z, a]) => [z, new Set(a)])); });
+const baja = u => fetch(DIR + u).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
+// En la versión de claude.ai los trozos vienen juntos por zonas, en paquetes (indice.json lleva «paq»)
+let PAQ = null; const pide = u => { const m = PAQ && u.match(/^(\d+)\/(\d+)-(\d+)/); if (!m) return baja(u); const d = m[1] - 12, k = d < 0 ? 'p-base' : `p-${m[2] >> d}-${m[3] >> d}`; if (!PAQ.has(k)) { PAQ.set(k, baja(k + '.json').catch(e => { PAQ.delete(k); throw e; })); if (PAQ.size > 14) PAQ.delete(PAQ.keys().next().value); } return PAQ.get(k).then(j => { const t = j[u.slice(0, -5)]; if (!t) throw new Error(u); return t; }); };
+export const prepara = () => pide('indice.json').then(j => { if (j.paq) PAQ = new Map(); delete j.paq; INDICE = Object.fromEntries(Object.entries(j).map(([z, a]) => [z, new Set(a)])); });
 // el trozo más detallado que tenemos para ese hueco: si no hay, el de más arriba
 function trozo(z, x, y) { let d = Math.min(z, FIN); x >>= z - d; y >>= z - d; while (d > 0 && !INDICE[d]?.has(`${x}-${y}`)) { d--; x >>= 1; y >>= 1; } return { z: d, x, y, k: `${d}/${x}-${y}` }; }
 function carga(k) { let t = vivas.get(k); if (t) { vivas.delete(k); vivas.set(k, t); return t; } t = { p: {}, d: null }; t.va = pide(k + '.json').then(d => { t.d = d; return t; }, e => { vivas.delete(k); fallos++; throw e; }); vivas.set(k, t); if (vivas.size > 90) vivas.delete(vivas.keys().next().value); return t; }
@@ -27,7 +29,10 @@ async function dibuja(cv, z, x, y, lado) {
   for (const [n, color, w, min, raya, f = 1] of LINEAS) { if (z < min) continue; const p = de(t, n); if (!p) continue; const a = EXP(z, w) * f * e / k; ctx.setLineDash(raya ? raya.map(v => v * a) : []); ctx.strokeStyle = color; ctx.lineWidth = a; ctx.stroke(p); }
 }
 const LADO = 512;
-export const Calles = L.GridLayer.extend({ options: { tileSize: LADO, minZoom: 1, maxZoom: 20, keepBuffer: 1, updateWhenIdle: false, updateWhenZooming: false }, createTile(c, listo) { const cv = document.createElement('canvas'); cv.style.width = cv.style.height = LADO + 'px'; dibuja(cv, c.z - 1, c.x, c.y, LADO).then(() => { listo(null, cv); this.fire('hecho'); }, e => { listo(e, cv); this.fire('falla'); }); return cv; } });
+export const Calles = L.GridLayer.extend({ options: { tileSize: LADO, minZoom: 1, maxZoom: 20, keepBuffer: 1, updateWhenIdle: false, updateWhenZooming: false }, createTile(c, listo) { const cv = document.createElement('canvas'); cv.style.width = cv.style.height = LADO + 'px'; dibuja(cv, c.z - 1, c.x, c.y, LADO).then(() => { listo(null, cv); this.fire('hecho'); }, e => { listo(e, cv); this.fire('falla'); }); return cv; },
+  // si el móvil ha tirado algún trozo para ahorrar memoria, se dibuja otra vez
+  repasa() { for (const k in this._tiles) { const t = this._tiles[k], cv = t.el; if (t.loaded && cv.width && cv.getContext('2d').getImageData(cv.width >> 1, cv.height >> 1, 1, 1).data[3] === 0) dibuja(cv, t.coords.z - 1, t.coords.x, t.coords.y, LADO).catch(() => {}); } },
+});
 
 // los nombres van en un lienzo aparte, para que ninguno quede cortado ni pise a otro
 export const Rotulos = L.Renderer.extend({

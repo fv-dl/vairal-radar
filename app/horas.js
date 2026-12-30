@@ -8,7 +8,7 @@ export function ahora() {
   return { f, min: h * 60 + m, dia: diaDe(f) };
 }
 export const diaDe = f => (new Date(f + 'T12:00:00Z').getUTCDay() + 6) % 7; // 0 = lunes
-export const masDias = (f, n) => new Date(Date.parse(f + 'T12:00:00Z') + n * 864e5).toISOString().slice(0, 10);
+const MD = new Map(); export const masDias = (f, n) => { const k = f + n; let r = MD.get(k); if (!r) { if (MD.size > 900) MD.clear(); MD.set(k, r = new Date(Date.parse(f + 'T12:00:00Z') + n * 864e5).toISOString().slice(0, 10)); } return r; };
 export const entre = (a, b) => Math.round((Date.parse(b + 'T12:00:00Z') - Date.parse(a + 'T12:00:00Z')) / 864e5);
 const aMin = t => { const [h, m] = t.split(':').map(Number); return h * 60 + m; };
 // "10:00-14:00, 17:00-20:30" -> [[600,840],[1020,1230]]; cerrado -> []; vacío -> null
@@ -29,14 +29,14 @@ export function estado(p, A) {
   const visp = /-12-(24|31)$/.test(A.f) && p.hx?.[A.f] === undefined, [tC, tA] = p.k === 'spot' ? [840, 900] : [1020, 1080], fest = !!FEST[A.f] && p.hx?.[A.f] === undefined; // Nochebuena y Nochevieja: por la tarde nada es seguro, y los museos cierran antes
   if (fest && grande(A.f) && p.k === 'shop') return { e: 'nose', fest }; const vt = visp && p.k === 'shop'; // las tiendas cierran antes en Nochebuena y Nochevieja
   const fa = masDias(A.f, -1), ayD = p.hx?.[fa] === undefined && (/-12-(24|31)$/.test(fa) || !!FEST[fa]);
-  const H = p.hx ? H0.map((x, i) => p.hx[masDias(A.f, (i - A.dia + 8) % 7 - 1)] ?? x) : H0;
-  const sigue = b => { let q = b; for (let i = 1; q % 1440 === 0 && i < 7; i++) { const s = (tramos(H[(A.dia + i) % 7]) || [])[0]; if (!s || s[0] !== 0) break; q = i * 1440 + s[1]; } return q; }; // abierto de un día para otro
-  const ay = tramos(H[(A.dia + 6) % 7]) || [], hoy = tramos(H[A.dia]);
+  const de = i => tramos(deDia(p, masDias(A.f, i))); // cada fecha con sus días especiales, también dentro de semanas
+  const sigue = b => { let q = b; for (let i = 1; q % 1440 === 0 && i < 7; i++) { const s = (de(i) || [])[0]; if (!s || s[0] !== 0) break; q = i * 1440 + s[1]; } return q; }; // abierto de un día para otro
+  const ay = de(-1) || [], hoy = de(0);
   for (const [, b] of ay) if (b > 1440 && A.min < b - 1440) return { e: 'abierto', hasta: hh(b), q: b - 1440 - A.min, fest: ayD, visp: ayD && /-12-(24|31)$/.test(fa) };
   if (hoy) { if (vt && A.min >= 1140 && hoy.some(([a, b]) => A.min < b)) return { e: 'nose', fest: true, visp };
     for (const [a, b] of hoy) if (A.min >= a && A.min < b) { const c = sigue(b); return { e: 'abierto', hasta: hh(c), q: c - A.min, noche: c !== b, fest: fest || visp && A.min >= tC, visp }; }
     const s = hoy.find(([a]) => a > A.min); if (s) return { e: 'pronto', abre: hh(s[0]), q: s[0] - A.min, fest: fest || visp && s[0] >= tA, visp };
   } else return { e: 'nose' };
-  for (let i = 1; i < 8; i++) { const f = masDias(A.f, i); if (p.un && f > p.un) break; if (grande(f) && p.k === 'shop' && p.hx?.[f] === undefined) continue; const t = tramos(H[(A.dia + i) % 7]); if (t === null) return { e: 'cerrado', hoy: !hoy.length }; if (t.length) return { e: 'cerrado', hoy: !hoy.length, en: i, d: (A.dia + i) % 7, abre: hh(t[0][0]), festM: !!FEST[f] && p.hx?.[f] === undefined }; }
+  for (let i = 1; i < (p.hx ? 60 : 8); i++) { const f = masDias(A.f, i); if (p.un && f > p.un) break; if (grande(f) && p.k === 'shop' && p.hx?.[f] === undefined) continue; const t = de(i); if (t === null) return { e: 'cerrado', hoy: !hoy.length }; if (t.length) return { e: 'cerrado', hoy: !hoy.length, en: i, f, d: (A.dia + i) % 7, abre: hh(t[0][0]), festM: !!FEST[f] && p.hx?.[f] === undefined }; }
   return { e: 'cerrado', hoy: !hoy.length };
 }
