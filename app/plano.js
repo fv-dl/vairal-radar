@@ -3,7 +3,7 @@ import * as L from '../lib/leaflet.mjs';
 const N64 = new Uint8Array(128); [...'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_'].forEach((c, i) => { N64[c.charCodeAt(0)] = i; });
 // cada camino es una lista de pasos cortos; un espacio separa un camino del siguiente
 function caminos(s) { const R = []; let i = 0; const n = s.length; while (i < n) { const P = []; let x = 0, y = 0, k = 0; while (i < n && s.charCodeAt(i) !== 32) { let v = 0, b = 0, d; do { d = N64[s.charCodeAt(i++)]; v |= (d & 31) << b; b += 5; } while (d & 32); v = v & 1 ? -(v + 1) / 2 : v / 2; if (k++ & 1) { y += v; P.push(x, y); } else x += v; } R.push(P); i++; } return R; }
-const trazo = (s, cierra) => { const p = new Path2D(); for (const P of caminos(s)) { p.moveTo(P[0], P[1]); for (let i = 2; i < P.length; i += 2) p.lineTo(P[i], P[i + 1]); if (cierra) p.closePath(); } return p; };
+const trazo = s => { const p = new Path2D(); for (const P of caminos(s)) { p.moveTo(P[0], P[1]); for (let i = 2; i < P.length; i += 2) p.lineTo(P[i], P[i + 1]); } return p; }; // sin closePath: al rellenar se cierra solo, y llamarlo miles de veces congelaba el mapa
 
 const DIR = 'plano/', FIN = 14, vivas = new Map(); let INDICE = null, fallos = 0; export const fallan = () => fallos;
 const pide = u => fetch(DIR + u).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
@@ -21,9 +21,9 @@ async function dibuja(cv, z, x, y, lado) {
   const g = trozo(z, x, y), t = carga(g.k), casas = z >= 15 && g.z === FIN ? carga(g.k + 'e').va.catch(() => null) : null; await t.va; const c = await casas;
   const e = Math.min(2, devicePixelRatio || 1), ctx = cv.getContext('2d'); cv.width = cv.height = lado * e; if (!ctx) throw new Error('lienzo');
   const q = 2 ** (z - g.z), k = lado * e * q / 4096, dx = (x - g.x * q) * lado * e, dy = (y - g.y * q) * lado * e; ctx.fillStyle = '#e6e9ee'; ctx.fillRect(0, 0, cv.width, cv.height); ctx.setTransform(k, 0, 0, k, -dx, -dy); ctx.lineCap = ctx.lineJoin = 'round';
-  const de = (T, n, cierra) => T.d[n] && (T.p[n] ||= trazo(T.d[n], cierra));
-  for (const [n, color] of [['g', '#cfe4cf'], ['p', '#c5e0c6'], ['a', '#a9d0ea']]) { const p = de(t, n, true); if (p) { ctx.fillStyle = color; ctx.fill(p, 'evenodd'); } }
-  if (c) { const p = de(c, 'e', true); if (p) { ctx.fillStyle = '#d2d7e0'; ctx.fill(p, 'evenodd'); } }
+  const de = (T, n) => T.d[n] && (T.p[n] ||= trazo(T.d[n]));
+  for (const [n, color] of [['g', '#cfe4cf'], ['p', '#c5e0c6'], ['a', '#a9d0ea']]) { const p = de(t, n); if (p) { ctx.fillStyle = color; ctx.fill(p, 'evenodd'); } }
+  if (c) { const p = de(c, 'e'); if (p) { ctx.fillStyle = '#d2d7e0'; ctx.fill(p, 'evenodd'); } }
   for (const [n, color, w, min, raya, f = 1] of LINEAS) { if (z < min) continue; const p = de(t, n); if (!p) continue; const a = EXP(z, w) * f * e / k; ctx.setLineDash(raya ? raya.map(v => v * a) : []); ctx.strokeStyle = color; ctx.lineWidth = a; ctx.stroke(p); }
 }
 const LADO = 512;
