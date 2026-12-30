@@ -29,6 +29,14 @@ const P = [
   ['es', [['¿abre el Prado el 31?', /^Museo del Prado.*31 de diciembre/], ['¿y mañana?', /^Museo del Prado/], ['¿cómo vamos al aeropuerto?', /aeropuerto|Barajas/i, /Prado/], ['cuánto es la propina', /propina/i], ['un bar de tapas', /./], ['¿podemos entrar al Prado gratis esta tarde?', /^Museo del Prado/], ['comer cerca del Prado', /andando de allí/], ['¿cuándo es la cabalgata de Reyes?', /5 de enero/]]],
   ['hr', [['radi li Kraljevska palača sutra?', /^Palacio Real/], ['složi mi rutu od 2 sata', /Što biste htjeli raditi/, /14:00/], ['gdje su božićna svjetla', /^Luces de Navidad/], ['kako do zračne luke?', /zračn/i], ['a sutra?', /./], ['restoran blizu Prada', /hoda odande/]]],
   ['hr n', [['muška odjeća', /./], ['je li teško rezervirati Caja de Cerillas', /^Caja de Cerillas/], ['zašto je Lhardy poseban', /^Lhardy/], ['nešto otmjeno za večeru', /./]]],
+  // días, horas y sitios descartados, cambios de idea y retoques de la ruta
+  ['es', [['hazme una ruta', /Qué os apetece hacer/], ['gracias', /^¿Qué os apetece hacer/], ['museo', /Cuándo/], ['mañana no', /^No os he entendido/], ['mañana no, el domingo', /Por qué zona/], ['cualquiera menos Sol', /A qué hora/], ['2 horas', /^Apuntado. ¿A qué hora/], ['por la mañana', /ruta de 3 paradas/], ['mejor por la tarde', /^Vale, lo cambio.*ruta de/], ['otra', /^Os he montado una ruta/], ['más larga', /^Vale, lo cambio/], ['en La Latina', /^Vale, lo cambio/]]],
+  ['es', [['hazme una ruta', /Qué os apetece hacer/], ['comer', /Cuándo/], ['¿dónde está el Prado?', /^Museo del Prado/], ['mañana', /Por qué zona/], ['Sol', /Qué os apetece comer/], ['cualquier cosa', /ruta de/, /cualquier/]]],
+  ['es', [['hazme una ruta', /Qué os apetece hacer/], ['museo', /Cuándo/], ['cambio de idea, mejor de compras', /^Vale, lo cambio. ¿Cuándo/], ['mañana', /Por qué zona/], ['Sol', /Qué queréis comprar/], ['olvídalo', /^Vale, sin ruta/]]],
+  ['es', [['ropa en Malasaña', /./], ['en Salamanca', /./, /más parecido/], ['cenar en La Latina', /./], ['cerca de Tribunal', /./, /NODO/], ['en Gran Vía', /./, /Swatch/]]],
+  ['hr', [['složi mi rutu', /Što biste htjeli raditi/], ['muzej i kava', /Kada/], ['2.1.', /U kojem dijelu/], ['samo ne Sol', /U koje doba/], ['pola 12', /Koliko vremena|Složio sam rutu za 2. siječnja/], ['kraća', /^U redu, mijenjam/]]],
+  ['hr', [['kava i muzej sutra u jedanaest i pol kod Santa Ane, složi rutu', /Koliko vremena/, /pol/], ['sat i pol', /Složio sam rutu/]]],
+  ['hr', [['radi li Prado 2.1.?', /^Museo del Prado/], ['kada radi Prado drugog siječnja', /^Museo del Prado/], ['odjeća u Chueci', /./], ['u četvrti Salamanca', /./, /najsličnije|manje mjesta/]]],
 ];
 (async () => {
   const b = await chromium.launch(); let mal = 0, n = 0;
