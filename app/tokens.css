@@ -1,24 +1,16 @@
-/* Hallmark · custom · app · signature: radar en vivo con esfera de reloj de la Puerta del Sol, y barrios como placas de azulejo · palette: carmesí de taberna, verde quiosco, azul y blanco de azulejo, ocre de fachada · type: Grenze + Alegreya Sans */
-@font-face { font-family: "Grenze"; font-weight: 700; src: url(letra/grenze-latin-700-normal.woff2) format("woff2"); font-display: swap; unicode-range: U+0000-00FF, U+0131, U+2013-2026, U+2060, U+20AC; }
-@font-face { font-family: "Grenze"; font-weight: 700; src: url(letra/grenze-latin-ext-700-normal.woff2) format("woff2"); font-display: swap; unicode-range: U+0100-0130, U+0132-024F; }
-@font-face { font-family: "Alegreya Sans"; font-weight: 400; src: url(letra/alegreya-sans-latin-400-normal.woff2) format("woff2"); font-display: swap; unicode-range: U+0000-00FF, U+0131, U+2013-2026, U+2060, U+20AC; }
-@font-face { font-family: "Alegreya Sans"; font-weight: 400; src: url(letra/alegreya-sans-latin-ext-400-normal.woff2) format("woff2"); font-display: swap; unicode-range: U+0100-0130, U+0132-024F; }
-@font-face { font-family: "Alegreya Sans"; font-weight: 500; src: url(letra/alegreya-sans-latin-500-normal.woff2) format("woff2"); font-display: swap; unicode-range: U+0000-00FF, U+0131, U+2013-2026, U+2060, U+20AC; }
-@font-face { font-family: "Alegreya Sans"; font-weight: 500; src: url(letra/alegreya-sans-latin-ext-500-normal.woff2) format("woff2"); font-display: swap; unicode-range: U+0100-0130, U+0132-024F; }
-@font-face { font-family: "Alegreya Sans"; font-weight: 700; src: url(letra/alegreya-sans-latin-700-normal.woff2) format("woff2"); font-display: swap; unicode-range: U+0000-00FF, U+0131, U+2013-2026, U+2060, U+20AC; }
-@font-face { font-family: "Alegreya Sans"; font-weight: 700; src: url(letra/alegreya-sans-latin-ext-700-normal.woff2) format("woff2"); font-display: swap; unicode-range: U+0100-0130, U+0132-024F; }
-@font-face { font-family: "Alegreya Sans"; font-weight: 800; src: url(letra/alegreya-sans-latin-800-normal.woff2) format("woff2"); font-display: swap; unicode-range: U+0000-00FF, U+0131, U+2013-2026, U+2060, U+20AC; }
-@font-face { font-family: "Alegreya Sans"; font-weight: 800; src: url(letra/alegreya-sans-latin-ext-800-normal.woff2) format("woff2"); font-display: swap; unicode-range: U+0100-0130, U+0132-024F; }
+/* vAIral Radar Madrid: papel frío, tinta azul marino, cobalto, ámbar y azul cielo, como el radar de Londres. Letra: Archivo estrecha y Young Serif para las cifras. */
+@font-face { font-family: "Archivo"; font-weight: 100 900; font-stretch: 62% 125%; src: url(letra/archivo.woff2) format("woff2"); font-display: swap; unicode-range: U+0000-00FF, U+2013-2026, U+2060, U+20AC; }
+@font-face { font-family: "Archivo"; font-weight: 100 900; font-stretch: 62% 125%; src: url(letra/archivo-hr.woff2) format("woff2"); font-display: swap; unicode-range: U+0100-024F; }
+@font-face { font-family: "Young Serif"; font-weight: 400; src: url(letra/young.woff2) format("woff2"); font-display: swap; unicode-range: U+0020-002E, U+0030-003A, U+20AC; }
 :root {
   color-scheme: light;
   --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 40px; --s7: 64px;
-  --t-xs: 0.875rem; --t-sm: 1rem; --t-md: 1.125rem; --t-lg: 1.5rem; --t-xl: 1.875rem; --t-2xl: 2.5rem;
-  --esmalte: #f4f6f2; --esmalte-2: #e7ece7; --blanco: #fdfefc; --tinta: #1b1e1c; --tinta-2: #535a55; --junta: #cdd4cd;
-  --carmesi: #9c1b30; --carmesi-2: #7d1224; --quiosco: #1c4a3a; --quiosco-2: #13372b; --quiosco-3: #2e6350; --menta: #c9dccf; --azulejo: #1b4797; --azulejo-2: #dde6f3; --ocre: #dc9c34; --ocre-2: #f3cb7c;
-  --r-fondo: #071d16; --r-anillo: #1e5240; --r-medio: #4a9c76; --r-luz: #8ceab0; --r-rojo: #ff8a70; --r-oro: #f5c659;
-  --v0: #a9b6bd; --v1: #7fb5a2; --v2: #e3b551; --v3: #e08548; --v4: #9c1b30; --vt0: #535a55; --vt1: #2b6352; --vt2: #755609; --vt3: #9a4312; --vt4: #9c1b30;
-  --fondo: var(--esmalte); --panel: var(--esmalte-2); --texto: var(--tinta); --texto-2: var(--tinta-2); --linea: var(--junta); --ok: #21603f; --mal: #9c1b30; --foco: var(--azulejo); --velo: rgb(19 30 25 / 0.6);
-  --letra: "Alegreya Sans", "Gill Sans", "Trebuchet MS", sans-serif; --titulo: "Grenze", "Rockwell", Georgia, serif;
-  --cenefa: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 8 8%22 shape-rendering=%22crispEdges%22%3E%3Cpath fill=%22%231b1e1c%22 d=%22M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM7 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM0 7h1v1h-1zM3 7h1v1h-1z%22/%3E%3C/svg%3E");
-  --r1: 2px; --pieh: 62px; --barrah: 56px; --sale: cubic-bezier(0.16, 1, 0.3, 1); --z-bar: 20; --z-map: 30; --z-sheet: 40; --z-toast: 50;
+  --t-xs: 0.8125rem; --t-sm: 0.9375rem; --t-md: 1rem; --t-lg: 1.2rem; --t-xl: 1.625rem; --t-2xl: 2.125rem;
+  --papel: oklch(95.5% 0.006 250); --papel-2: oklch(91% 0.009 250); --blanco: oklch(99.5% 0.003 250); --tinta: oklch(16% 0.014 262); --tinta-2: oklch(44% 0.016 260); --raya: oklch(82% 0.011 250);
+  --cobalto: oklch(51% 0.22 264); --cobalto-2: oklch(93% 0.035 262); --ambar: oklch(81% 0.16 82); --ambar-2: oklch(94% 0.06 88); --cielo: #a6dcff; --cielo-2: #d9f0ff; --coral: #ff7a45; --crema: #fff6e8; --marino: #1b1b3a; --verde: oklch(49% 0.13 152); --rojo: oklch(51% 0.2 27); --baya: #8c0d3c;
+  --k0: var(--tinta); --k1: oklch(53% 0.2 27); --k2: oklch(56% 0.13 55); --k3: oklch(43% 0.17 340); --k4: oklch(47% 0.2 264); --k5: oklch(47% 0.12 155); --k6: oklch(50% 0.11 232);
+  --v0: oklch(80% 0.011 250); --v1: #a6dcff; --v2: oklch(81% 0.16 82); --v3: #ff7a45; --v4: oklch(53% 0.2 27); --vt0: oklch(44% 0.016 260); --vt1: oklch(44% 0.12 245); --vt2: oklch(46% 0.1 75); --vt3: oklch(48% 0.16 40); --vt4: oklch(48% 0.2 27);
+  --fondo: var(--papel); --texto: var(--tinta); --texto-2: var(--tinta-2); --ok: var(--verde); --mal: var(--rojo); --foco: var(--cobalto); --velo: oklch(16% 0.014 262 / 0.5); --barrido: oklch(51% 0.22 264 / 0.42); --disco: oklch(51% 0.22 264 / 0.07); --halo: oklch(99.5% 0.003 250 / 0.9);
+  --letra: "Archivo", "Helvetica Neue", Arial, sans-serif; --cifra: "Young Serif", Georgia, serif; --estrecha: 68%;
+  --borde: 2px solid var(--tinta); --pieh: 62px; --barrah: 56px; --sale: cubic-bezier(0.16, 1, 0.3, 1); --z-bar: 20; --z-sheet: 40; --z-toast: 50;
 }

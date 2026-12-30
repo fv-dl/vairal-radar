@@ -10,7 +10,7 @@ export const momentoEn = (A, min) => { const d = Math.floor(min / 1440); return 
 export function arma(o) {
   const { D, ll, A, temas, n } = o, memo = new Map();
   const est = (p, min) => { min = Math.floor(min); const k = p.id + '|' + min; let e = memo.get(k); if (!e) memo.set(k, e = estado(p, momentoEn(A, min))); return e; };
-  const val = p => (p.v ? 5 : 0) + (p.tk ? 2 : 0) + (p.sp ? 3 : 0) + (p.nv ? 2.5 : 0) + (o.fav.has(p.id) ? 4 : 0) + (p.lp ? -1 : 0) - (o.antes?.has(p.id) ? 5 : 0) + (o.pref || []).reduce((s, e) => s + (p.et?.includes(e) ? 6 : 0), 0) + (o.pr?.length ? (o.pr.includes(p.pr) ? 3 : p.pr ? -7 : -2) : 0) + (Math.random() * (o.azar || 3));
+  const val = p => (p.v ? 4 : 0) + ((p.esp?.[0] ?? 1) - 1) * 4 + (p.tk ? 2 : 0) + (p.sp ? 3 : 0) + (p.nv ? 2.5 : 0) + (o.fav.has(p.id) ? 4 : 0) + (p.lp ? -1 : 0) - (o.antes?.has(p.id) ? 5 : 0) + (o.pref || []).reduce((s, e) => s + (p.et?.includes(e) ? 6 : 0), 0) + (o.pr?.length ? (o.pr.includes(p.pr) ? 3 : p.pr ? -7 : -2) : 0) + (Math.random() * (o.azar || 3));
   const enB = o.barrio ? D.filter(p => p.b === o.barrio) : [], ini = enB.length ? [enB.reduce((s, p) => s + p.ll[0], 0) / enB.length, enB.reduce((s, p) => s + p.ll[1], 0) / enB.length] : ll, sale = enB.length && metros(ll, ini) > 700 ? ini : ll, viene = sale === ll ? 0 : viaje(metros(ll, sale)), T0 = A.min + (o.luego ? 0 : viene);
   const falta = [], parecidos = [], S = [], pool = D.filter(p => !o.vis.has(p.id) && !o.no?.(p) && !(p.z && metros(sale, p.ll) > 6000)), libre = pool.filter(p => !o.fuera.has(p.id));
   const vaB = p => o.justoP ? o.justoP(p) : true;
@@ -28,7 +28,7 @@ export function arma(o) {
     S.push({ tm, C: H.C.map(p => ({ p, v: val(p) + Math.min(18, (o.punt(p, tm) - 20) * 1.4) })).sort((a, b) => b.v - metros(ini, b.p.ll) / 220 - a.v + metros(ini, a.p.ll) / 220).slice(0, 36) }); }
   // huecos libres: sorpresas de Pip
   const extra = Math.max(0, n - S.length), usados = new Set(S.flatMap(s => s.C.slice(0, 1).map(c => c.p.t))), cerca = p => o.barrio ? p.b === o.barrio || metros(ini, p.ll) < 450 : metros(ini, p.ll) < (o.corto ? 900 : 1700);
-  if (extra) { const C = libre.filter(p => (p.v || p.sp || p.nv || VER.includes(p.t)) && vaB(p) && cerca(p) && algunaHora(p)).map(p => ({ p, v: val(p) + Math.random() * 8 - (usados.has(p.t) ? 3 : 0) + (VER.includes(p.t) ? 2 : 0) - 2 })).sort((a, b) => b.v - metros(ini, b.p.ll) / 220 - a.v + metros(ini, a.p.ll) / 220).slice(0, 60); for (let i = 0; i < extra && C.length; i++) S.push({ tm: null, C }); }
+  if (extra) { const C = libre.filter(p => (p.esp?.[0] > 1 || p.v || p.sp || p.nv) && vaB(p) && cerca(p) && algunaHora(p)).map(p => ({ p, v: val(p) + Math.random() * 8 - (usados.has(p.t) ? 3 : 0) + (VER.includes(p.t) ? 2 : 0) - 2 })).sort((a, b) => b.v - metros(ini, b.p.ll) / 220 - a.v + metros(ini, a.p.ll) / 220).slice(0, 60); for (let i = 0; i < extra && C.length; i++) S.push({ tm: null, C }); }
   if (!S.length) return { R: [], falta, parecidos, fueraB: [] }; const N = S.length, fijo = S.findIndex(s => !s.tm), nT = fijo < 0 ? N : fijo, cierra = o.orden || temas.some(x => x.cena && T0 < x.cena - 45); // tras la cena o el final pedido no se añade nada, salvo si se sale ya de noche
   let H = [{ q: sale, T: T0, u: 0, k: 0, L: [], s: 0 }], mejor = null;
   for (let paso = 0; paso < N; paso++) { const G = [];
