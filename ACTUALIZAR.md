@@ -12,11 +12,13 @@ El radar de Madrid es una página fija. Todo lo que enseña sale de `datos/madri
    - planes: exposiciones, pop-ups, mercados, eventos, sitios para fotos.
    Al menos 10 sitios nuevos si los hay de verdad. Nada de relleno.
 4. **Comprobar cada sitio nuevo** en otra fuente: que está abierto, la calle y el número, el horario por días y que el vídeo de TikTok y la cuenta de Instagram son de ese sitio. Lo que no se encuentra se deja vacío. Nunca se inventa. Los vídeos, con `python3 herramientas/tiktok.py URL`: vale si sale `"ok": true` y la descripción o el lugar hablan de ese sitio.
+   El enlace para reservar o comprar entrada (`rs`) se busca en la web oficial del sitio: el botón «Reservar» o «Entradas» lleva a CoverManager, TheFork, SevenRooms, Resy, Fever, la taquilla del museo o la propia web. Solo se copia la dirección. No se reserva nada ni se rellena ningún formulario. Si no hay enlace de ese local, se deja vacío: la ficha enseña el teléfono.
 5. **Situarlo:** `node herramientas/situar.mjs "Calle del Pez 38" Madrid`. Mirar que el resultado está en Madrid y con el mismo código postal: hay calles con el mismo nombre en otros pueblos. Una consulta por segundo como mucho.
 6. **Escribirlo** en los dos idiomas (abajo).
-7. **Comprobar:** `node herramientas/comprobar.mjs` debe acabar con `Errores: 0`. Después `node herramientas/frases.mjs` (lo que Pip entiende, en los dos idiomas) y `python3 -m http.server 8767` en la carpeta y `node herramientas/probar.cjs`, que usa la página como una persona, en los dos idiomas y en móvil y ordenador. Debe acabar en «Todo bien».
-8. **Subir** a `main` con un mensaje como «Madrid: 14 sitios nuevos, 3 cerrados».
-9. **Contarlo** en pocas líneas: qué hay nuevo que les pueda gustar, qué ha cerrado y qué se acaba pronto.
+7. **Viralómetro:** `python3 herramientas/viral.py` lee las cifras de cada vídeo de TikTok y pone la nota de 0 a 100. Tarda unos 3 segundos por vídeo: va en segundo plano, se puede cortar y sigue donde iba. Al final dice qué vídeos ya no existen: buscar otro o quitar el `tk`. Las notas no se escriben a mano. Si un sitio no tiene vídeo comprobado, no lleva nota.
+8. **Comprobar:** `node herramientas/comprobar.mjs` debe acabar con `Errores: 0`. Después `node herramientas/frases.mjs` (las rutas que Pip entiende, en los dos idiomas). Con `python3 -m http.server 8767` en la carpeta, `node herramientas/charla.cjs` (lo que contesta en la charla) y `node herramientas/probar.cjs`, que usa la página como una persona, en los dos idiomas y en móvil y ordenador. Los dos deben acabar en «Todo bien». Mirad también que los museos y los sitios más conocidos tengan `hx` en los festivos y vísperas que vienen: es donde más fallan los horarios.
+9. **Subir** a `main` con un mensaje como «Madrid: 14 sitios nuevos, 3 cerrados».
+10. **Contarlo** en pocas líneas: qué hay nuevo que les pueda gustar, qué sube más en el viralómetro, qué ha cerrado y qué se acaba pronto.
 
 `festivos` y `avisos`, en la cabecera del archivo, llevan los festivos de Madrid y los días raros. Se mantienen al menos dos meses por delante.
 
@@ -38,11 +40,18 @@ El radar de Madrid es una página fija. Todo lo que enseña sale de `datos/madri
 | `hb` | `"w"` si el horario sale de su web o perfil, `"l"` si sale de un listado |
 | `tel`, `web`, `rs` | teléfono, web y enlace para reservar |
 | `ig`, `tk` | cuenta de Instagram sin @ y enlace completo a un vídeo de TikTok |
+| `vm`, `va` | los pone `viral.py`: `[nota, vistas, me gusta, guardados, compartidos, mes del vídeo]` y la nota de la revisión anterior, para decir si sube o baja |
 | `kw` | de 3 a 8 palabras para el buscador, separadas por comas: platos, productos y marcas que no salen en el nombre |
-| `v` | `1` solo si hay vídeos o prensa que lo digan |
+| `v` | `1` solo si hay vídeos o prensa que lo digan. Con nota de 50 o más, la página lo da por viral sola |
 | `pr`, `et` | nivel de precio de 1 a 4 y etiquetas, de la lista `ETIQ` |
 | `op`, `un`, `ad` | mes de apertura (`2026-11`), último día si es temporal, y día en que se añadió. Lo añadido esta semana sale en verde |
 | `z` | `1` si está fuera de la ciudad |
+
+## Aspecto
+
+Madrid de verdad: esmalte blanco, carmesí de taberna, verde de quiosco, azul de placa de calle y pata de gallo. Colores y letras, solo con los nombres de `app/tokens.css`. Pocas cajas: listas abiertas con una línea fina. El carmesí es para la acción principal, el verde para el radar y lo elegido, el azul para lugares y enlaces, el ocre para premios.
+
+Los dibujos están en `app/img/`: `ic` (un objeto por tipo de sitio), `mon` (un monumento por barrio) y `pip` (trajes y poses). Un tipo nuevo usa un dibujo de los que ya hay (`TIPOS` en `app/textos.js`). Al tocar archivos de la página, subir el número de `CAJA` en `sw.js`.
 
 ## Estilo de los textos
 

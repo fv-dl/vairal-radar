@@ -26,7 +26,7 @@ export const deDia = (p, f) => p.hx?.[f] ?? p.h?.[diaDe(f)];
 export function estado(p, A) {
   if (p.un && A.f > p.un) return { e: 'cerrado' };
   const H0 = p.h; if (!H0 || !H0.some(Boolean)) return { e: 'nose' }; if (H0.every(x => x === '00:00-24:00') && !p.hx) return { e: 'siempre' };
-  const visp = /-12-(24|31)$/.test(A.f) && p.hx?.[A.f] === undefined, fest = !!FEST[A.f] && p.hx?.[A.f] === undefined; // Nochebuena y Nochevieja: por la tarde nada es seguro
+  const visp = /-12-(24|31)$/.test(A.f) && p.hx?.[A.f] === undefined, [tC, tA] = p.k === 'spot' ? [840, 900] : [1020, 1080], fest = !!FEST[A.f] && p.hx?.[A.f] === undefined; // Nochebuena y Nochevieja: por la tarde nada es seguro, y los museos cierran antes
   if (fest && grande(A.f) && p.k === 'shop') return { e: 'nose', fest }; const vt = visp && p.k === 'shop'; // las tiendas cierran antes en Nochebuena y Nochevieja
   const fa = masDias(A.f, -1), ayD = p.hx?.[fa] === undefined && (/-12-(24|31)$/.test(fa) || !!FEST[fa]);
   const H = p.hx ? H0.map((x, i) => p.hx[masDias(A.f, (i - A.dia + 8) % 7 - 1)] ?? x) : H0;
@@ -34,8 +34,8 @@ export function estado(p, A) {
   const ay = tramos(H[(A.dia + 6) % 7]) || [], hoy = tramos(H[A.dia]);
   for (const [, b] of ay) if (b > 1440 && A.min < b - 1440) return { e: 'abierto', hasta: hh(b), q: b - 1440 - A.min, fest: ayD, visp: ayD && /-12-(24|31)$/.test(fa) };
   if (hoy) { if (vt && A.min >= 1140 && hoy.some(([a, b]) => A.min < b)) return { e: 'nose', fest: true, visp };
-    for (const [a, b] of hoy) if (A.min >= a && A.min < b) { const c = sigue(b); return { e: 'abierto', hasta: hh(c), q: c - A.min, noche: c !== b, fest: fest || visp && A.min >= 1020, visp }; }
-    const s = hoy.find(([a]) => a > A.min); if (s) return { e: 'pronto', abre: hh(s[0]), q: s[0] - A.min, fest: fest || visp && s[0] >= 1080, visp };
+    for (const [a, b] of hoy) if (A.min >= a && A.min < b) { const c = sigue(b); return { e: 'abierto', hasta: hh(c), q: c - A.min, noche: c !== b, fest: fest || visp && A.min >= tC, visp }; }
+    const s = hoy.find(([a]) => a > A.min); if (s) return { e: 'pronto', abre: hh(s[0]), q: s[0] - A.min, fest: fest || visp && s[0] >= tA, visp };
   } else return { e: 'nose' };
   for (let i = 1; i < 8; i++) { const f = masDias(A.f, i); if (p.un && f > p.un) break; if (grande(f) && p.k === 'shop' && p.hx?.[f] === undefined) continue; const t = tramos(H[(A.dia + i) % 7]); if (t === null) return { e: 'cerrado', hoy: !hoy.length }; if (t.length) return { e: 'cerrado', hoy: !hoy.length, en: i, d: (A.dia + i) % 7, abre: hh(t[0][0]), festM: !!FEST[f] && p.hx?.[f] === undefined }; }
   return { e: 'cerrado', hoy: !hoy.length };
