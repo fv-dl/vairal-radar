@@ -13,7 +13,7 @@ Pop-up mjesta ovog tjedna, mjesta o kojima se najviše priča i ono što vam je 
 restorani,kafići,trgovine,muzeji,rute,karta,izlasci,četvrti,putovanje,vodič,offline,slastice,pop up
 
 **Opis**
-Recite što vam se da, a vAIral Radar kaže kamo ići. Restorani, kafići, trgovine, muzeji i izlasci u Madridu i Londonu, s radnim vremenom za svaki dan i minutama hoda.
+Recite što biste htjeli, a vAIral Radar kaže kamo ići. Restorani, kafići, trgovine, muzeji i izlasci u Madridu i Londonu, s radnim vremenom za svaki dan i minutama hoda.
 
 Što možete
 

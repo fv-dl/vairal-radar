@@ -5,7 +5,7 @@ import { llave } from './ciudad.js';
 import { pregunta } from './jugar.js';
 import { saluda, salta } from './duo.js';
 const X = {
-  h: ['¿Queréis jugar?', 'Hoćete igrati?', 'Fancy a game?'], cita: ['Tenéis una cita a medias', 'Spoj vam je ostao na pola', 'You have a date in progress'], citaP: ['Seguid la flecha.', 'Pratite strelicu.', 'Follow the arrow.'],
+  h: ['¿Queréis jugar?', 'Hoćete li igrati?', 'Fancy a game?'], cita: ['Tenéis una cita a medias', 'Spoj vam je ostao na pola', 'You have a date in progress'], citaP: ['Seguid la flecha.', 'Pratite strelicu.', 'Follow the arrow.'],
   bien: ['Bien visto', 'Dobro oko', 'Good eye'], casi: ['Casi', 'Skoro', 'Nearly'], bienP: ['Racha: 1. ¿Seguís?', 'Niz: 1. Idemo dalje?', 'Streak: 1. Keep going?'], casiP: ['Hay más preguntas.', 'Čeka vas još pitanja.', 'There are more questions.'], sigue: ['Seguir', 'Nastavi', 'Continue'], juega: ['Jugar', 'Igraj', 'Play'], cierra: ['Hoy no', 'Danas ne', 'Not today'],
   nada: ['Cita a ciegas', 'Spoj naslijepo', 'Blind date'], nadaP: ['Un sitio secreto, una flecha y los metros.', 'Tajno mjesto, strelica i metri.', 'A secret place, an arrow and the metres.'],
 };

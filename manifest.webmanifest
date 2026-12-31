@@ -20,6 +20,6 @@
     { "name": "Únicos", "description": "Lo que no hay en otra ciudad", "url": "./#especiales", "icons": [{ "src": "vairal-192.png", "sizes": "192x192", "type": "image/png" }] },
     { "name": "Hablar", "description": "Preguntad a Pip y Nuska", "url": "./#hablar", "icons": [{ "src": "vairal-192.png", "sizes": "192x192", "type": "image/png" }] },
     { "name": "Ruta", "description": "Una ruta a vuestra medida", "url": "./#ruta", "icons": [{ "src": "vairal-192.png", "sizes": "192x192", "type": "image/png" }] },
-    { "name": "Jugar", "description": "Juegos para descubrir sitios", "url": "./#jugar", "icons": [{ "src": "vairal-192.png", "sizes": "192x192", "type": "image/png" }] }
+    { "name": "Jugar", "description": "Juegos con los sitios de la ciudad", "url": "./#jugar", "icons": [{ "src": "vairal-192.png", "sizes": "192x192", "type": "image/png" }] }
   ]
 }

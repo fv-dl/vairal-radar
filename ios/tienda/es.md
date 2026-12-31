@@ -7,7 +7,7 @@ vAIral Radar
 Sitios de Madrid y Londres
 
 **Texto promocional**
-Las pop ups de esta semana, los sitios que más suenan y lo que tenéis cerca ahora mismo. Votad si merecen la pena.
+Los pop-ups de esta semana, los sitios que más suenan y lo que tenéis cerca ahora mismo. Votad si merecen la pena.
 
 **Palabras clave**
 restaurantes,cafés,tiendas,museos,rutas,mapa,planes,barrios,viaje,guía,offline,copas,dulces,pop up
@@ -21,8 +21,8 @@ Encontrar un sitio en dos toques. Elegid comer, desayunar, copas, ropa o museos 
 Buscar como habláis. Por ejemplo, desayunar cerca del Retiro mañana a las diez.
 Saber cuánto suena un sitio. El viralómetro lo calcula con cifras públicas y explica de dónde sale la nota.
 Votar si un sitio merece la pena y ver qué piensan los demás.
-Ver las pop ups de la semana antes de que cierren.
-Descubrir sitios que no hay en otra ciudad.
+Ver los pop-ups de la semana antes de que cierren.
+Conocer sitios que no hay en otra ciudad.
 Pedir una ruta a medida, con las paradas en orden y con tiempo para cada una.
 Llegar con la brújula y la distancia que os queda.
 Apuntar una visita en el calendario.
