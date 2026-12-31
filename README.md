@@ -76,7 +76,7 @@ Todas deben acabar en «Todo bien».
 | `sw.js` | guarda una copia para usar la app sin cobertura |
 | `servidor/` | el servicio que cuenta los votos, para Cloudflare. Cómo se pone en marcha: [servidor/LEEME.md](servidor/LEEME.md) |
 | `ios/` | la misma app para iPhone y iPad. Cómo se compila: [ios/LEEME.md](ios/LEEME.md) |
-| `londres/` | la primera guía de Londres, en su propia página |
+| `londres/` | la dirección antigua de la guía de Londres: abre la app con Londres elegido |
 | `privacidad/`, `creditos/`, `404.html` | lo que rodea a la app |
 | `herramientas/` | comprobaciones, pruebas y lo que hace el mapa |
 

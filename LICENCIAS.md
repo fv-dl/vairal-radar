@@ -13,7 +13,6 @@ Qué hay en este repositorio que no es nuestro, con qué licencia y dónde está
 | El tiempo de ahora | se pide al abrir la app | Open-Meteo.com | CC BY 4.0. El servicio gratuito es para uso no comercial | [open-meteo.com/en/licence](https://open-meteo.com/en/licence), [condiciones](https://open-meteo.com/en/terms) |
 | Palabras del motor | `app/voz/` | ConceptNet Numberbatch 19.08, de Robyn Speer, Joshua Chin y Catherine Havasi (Luminoso Technologies) | CC BY-SA 4.0. Lo derivado, también | [README](https://github.com/commonsense/conceptnet-numberbatch#license-and-attribution), `app/voz/LICENCIA.txt` |
 | Letra Archivo | `app/letra/archivo*.woff2` | © 2020 The Archivo Project Authors | SIL Open Font License 1.1 | [OFL.txt](https://github.com/Omnibus-Type/Archivo/blob/master/OFL.txt), `app/letra/LICENCIA-OFL.txt` |
-| Letra Young Serif, que hoy solo usa la página de `londres/` | `app/letra/young.woff2` | © 2023 The Young Serif Project Authors | SIL Open Font License 1.1 | [OFL.txt](https://github.com/noirblancrouge/YoungSerif/blob/master/OFL.txt), `app/letra/LICENCIA-OFL.txt` |
 | Leaflet 1.9.4 | `lib/` | © 2010-2023 Volodymyr Agafonkin, © 2010-2011 CloudMade | BSD de dos cláusulas | [LICENSE](https://github.com/Leaflet/Leaflet/blob/v1.9.4/LICENSE), `lib/LICENSE-leaflet.txt` |
 
 Los vídeos de TikTok no están en el repositorio. Solo hay enlaces, y se ven en el reproductor oficial. Son de sus autores.

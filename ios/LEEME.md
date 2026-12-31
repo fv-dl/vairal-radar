@@ -91,4 +91,3 @@ El reproductor de TikTok es lo más delicado. Apple pide un permiso aparte si lo
 ## Lo que no hace
 
 - El micrófono de la charla no sale. El teclado del iPhone ya tiene dictado, y así la app no pide dos permisos más.
-- La guía antigua de `londres/` no va dentro. Su enlace se abre en Safari.
