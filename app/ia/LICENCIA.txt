@@ -5,14 +5,14 @@ Technologies): https://github.com/commonsense/conceptnet-numberbatch, y para el 
 (Explosion): https://github.com/explosion/spacy-models. Las dos obras tienen licencia Creative Commons Atribución-CompartirIgual 4.0
 Internacional (CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/deed.es
 Cambios: no se reparten esos vectores. Con ellos se emparejaron palabras de tres idiomas, y la red aprendió de esas parejas.
-Estos archivos se comparten con la misma licencia, CC BY-SA 4.0.
+Estos archivos se comparten con la misma licencia, CC BY-SA 4.0. Ninguna condición de vAIral Radar, ni de la tienda donde esté la app, limita
+esos permisos. La copia libre está en https://github.com/fv-dl/vairal-radar/tree/main/app/ia
 
 La red aprendió a imitar a all-MiniLM-L6-v2, de sentence-transformers (https://www.sbert.net), con licencia Apache 2.0:
 https://www.apache.org/licenses/LICENSE-2.0. Ese modelo no se reparte aquí.
 
-La lista de palabras frecuentes es de wordfreq, de Robyn Speer: https://github.com/rspeer/wordfreq (datos CC BY-SA 4.0). Reúne,
-entre otras, las listas SUBTLEX, de Marc Brysbaert y otros, que se pueden usar libremente citando a sus autores, y datos de OpenSubtitles
-(https://www.opensubtitles.org) y Wikipedia.
+Qué palabras son frecuentes sale de FrequencyWords, de Hermit Dave: https://github.com/hermitdave/FrequencyWords (código MIT, listas
+CC BY-SA 4.0). Están hechas con los subtítulos de OpenSubtitles 2018 (https://www.opensubtitles.org).
 
 ConceptNet Numberbatch reúne datos de ConceptNet 5 (que incluye Wiktionary, Open Mind Common Sense y otros), de word2vec (Google News),
 de GloVe (Stanford) y de OpenSubtitles 2016. Cita: Speer, Chin y Havasi, «ConceptNet 5.5: An Open Multilingual Graph of General

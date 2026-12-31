@@ -130,6 +130,20 @@ final class Recorrido: XCTestCase {
         foto("7 con la ubicación")
     }
 
+    /// Los créditos y la privacidad van dentro de la app, y desde los dos se vuelve al radar
+    @MainActor func testLosCreditosSeLeenDentro() throws {
+        for (nombre, volver) in [("Créditos", "Volver al radar"), ("Privacidad", "Volver al radar")] {
+            abre()
+            toca("Vuestros datos")
+            toca(nombre)
+            let vuelta = control(volver)
+            XCTAssertTrue(vuelta.waitForExistence(timeout: 20), "«\(nombre)» no se abre dentro de la app")
+            foto("8 \(nombre)")
+            vuelta.tap()
+            XCTAssertTrue(control("Buscar un sitio o una cosa").waitForExistence(timeout: 30), "Desde «\(nombre)» no se vuelve al radar")
+        }
+    }
+
     // MARK: ayudas
 
     @MainActor private var web: XCUIElement { app.webViews.firstMatch }

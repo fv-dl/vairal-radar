@@ -10,7 +10,7 @@ Los sitios virales y los que no hay en otra ciudad, por lo cerca que están: qu�
 
 - **Buscar en tres pasos**: qué, dónde y cuándo. La lista enseña primero lo que está abierto. El resultado se ve en lista, en vídeos de TikTok o en el mapa.
 - **Entender frases**: «café en Malasaña abierto ahora», «comer mañana a las 15:00», «metro Tribunal», y también con erratas.
-- **Viralómetro**: una nota de 0 a 100. Cuenta si la gente ve, guarda y manda el vídeo, si se sale de lo normal para esa cuenta, si lo enseña más de una y si es reciente. Un sitio sin cifras no lleva nota.
+- **Viralómetro**: una nota de 0 a 100. Cuenta si la gente ve, guarda y manda el vídeo, si se sale de lo normal para esa cuenta, si lo enseña más de una y si es reciente. Las cifras van aparte, en `datos/cifras-madrid.json`: un sitio sin cifras no lleva nota, y sin ese archivo Madrid se ordena por cuántas cuentas distintas enseñan cada sitio, como Londres.
 - **Ranking viral**: los diez primeros de la ciudad, por la nota del viralómetro. En Londres, que aún no tiene notas, por cuántas cuentas distintas enseñan el sitio.
 - **Votos**: a favor o en contra de cada sitio. Se quedan en el móvil mientras `SERVIDOR` esté vacío en `app/votos.js`. Con servidor, se suman a los de los demás.
 - **Pop-ups de la semana**: lo que abre solo unos días, con su fecha de cierre cuando se sabe.
@@ -96,4 +96,4 @@ Si cambia lo que la app guarda o envía, hay que cambiar también `privacidad/in
 
 ## Licencias
 
-El mapa es de los colaboradores de OpenStreetMap, con licencia ODbL, y lleva el esquema de OpenMapTiles. Todo lo que viene de fuera, con su licencia y su fuente, está en [LICENCIAS.md](LICENCIAS.md). El código, los textos, Pip, Nuska y el logotipo no tienen licencia de uso: todos los derechos están reservados.
+El mapa es de los colaboradores de OpenStreetMap, con licencia ODbL, y lleva el esquema de OpenMapTiles. Todo lo que viene de fuera, con su licencia y su fuente, está en [LICENCIAS.md](LICENCIAS.md). Entre lo de fuera están el mapa, las coordenadas, la letra, Leaflet y la red de la IA, y todo ello tiene licencia libre. Las cifras de TikTok, no: LICENCIAS.md cuenta cómo quitarlas. El código, los textos, Pip, Nuska y el logotipo son propios y no tienen licencia de uso: todos los derechos están reservados ([LICENSE](LICENSE)).

@@ -24,6 +24,7 @@ struct Pantalla: View {
                     .overlay(Image("Logo"))
                     .ignoresSafeArea()
                     .accessibilityHidden(true)
+                    .allowsHitTesting(false) // mientras se va, un toque ya es para la página
                     .transition(.opacity)
             }
         }

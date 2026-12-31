@@ -17,12 +17,15 @@
 #   · un vídeo que enseña varios sitios (una lista) se reparte entre ellos
 #   · con pocas vistas, los porcentajes se acercan a la media de todos: 3 guardados de 100 vistas no dicen nada
 # Un solo vídeo no pasa de 74, por muy bueno que sea. «Viral» de verdad, en main(): nota de 70 o más, 400.000 vistas y dos cuentas ajenas.
-# En cada sitio deja: vm = [nota, vistas, me gusta, guardados, compartidos, mes del más visto], vp = [ven, van, salta, varios, ahora],
+# Las cifras van en un archivo aparte, datos/cifras-madrid.json: {leidas, sitios: {id: {vm, vp, vn, vi, va}}, vistas: {número del vídeo: vistas}}.
+# datos/madrid.json no lleva ninguna. Así la guía funciona también sin ellas: basta con borrar ese archivo (la app de iPhone no lo lleva).
+#   python3 herramientas/viral.py --sin-cifras   borra ese archivo. Desde entonces el ranking sale de cuántas cuentas enseñan cada sitio
+# De cada sitio guarda ahí: vm = [nota, vistas, me gusta, guardados, compartidos, mes del más visto], vp = [ven, van, salta, varios, ahora],
 #   vn = [vídeos, cuentas], vi = 1 si es viral y va = nota de la revisión anterior. No se guarda nada de quien hace los vídeos.
-# Si no hay cifras: vc = [cuentas ajenas que lo enseñan, mes del último vídeo], sin nota. El mes sale del número del vídeo, que lleva la fecha dentro.
+# En madrid.json, todos los sitios con vídeo: vc = [cuentas ajenas que lo enseñan, mes del último vídeo]. La app lo usa si no hay nota. El mes sale del número del vídeo, que lleva la fecha dentro.
 #   ve = 1 se pone a mano, cuando una segunda revisión confirma que lo enseñan varias cuentas ajenas o la prensa habla de sus colas.
 import sys,re,json,subprocess,time,math,os
-R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','datos','madrid.json'); DIA=86400
+R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','datos','madrid.json'); X=R.replace('madrid.json','cifras-madrid.json'); DIA=86400; NOTAS=('vm','vp','vn','vi','va')
 URL=re.compile(r'https://www\.tiktok\.com/@[\w.\-]{1,40}/video/\d{10,25}')
 PUBLI=re.compile(r'(^|[\s#(*])(publi|publicidad|ad|anuncio|patrocinado|colaboraci[oó]n pagada|paid partnership|sponsored)(?![\w])',re.I) # el que hace el vídeo dice que le han pagado
 def lee(u):
@@ -75,9 +78,9 @@ def nota(V,hoy,sin_autor=False):
 def viral(r): return r['n']>=70 and r['tot']>=4e5 and (r['nc']>=2 or r['nc']==1 and r['tot']>=1.2e6 and r['p'][2]>=55)
 def videos(p): return [u.split('?')[0] for u in dict.fromkeys([p.get('tk')]+[t[0] for t in p.get('tks',[])]) if u]
 def mes(u): return time.strftime('%Y-%m',time.gmtime(int(re.search(r'/(?:video|photo)/(\d+)',u)[1])>>32))
-def sin_cifras(p): # un sitio sin nota: solo cuántas cuentas lo enseñan y desde cuándo
+def sin_cifras(p): # lo que va en madrid.json: cuántas cuentas lo enseñan y desde cuándo, sin ninguna cifra
+    for k in NOTAS: p.pop(k,None)
     p.pop('vc',None)
-    if p.get('vm'): return
     U=videos(p); O=[u for u in U if not propia(p,u) and u not in p.get('tkx',[])]
     if O: p['vc']=[len({quien(u) for u in O}),max(mes(u) for u in O)]
     if p.get('tk'): p['tkv']=[0,mes(p['tk'])]
@@ -85,8 +88,25 @@ def sin_cifras(p): # un sitio sin nota: solo cuántas cuentas lo enseñan y desd
 def propia(p,u): # ¿es la cuenta del sitio? Lo dice su Instagram o su nombre
     s=lambda x:re.sub(r'[^a-z0-9]','',(x or '').lower()); a=s(quien(u)); i=s(p.get('ig')); n=s(p['n'])
     return bool(a) and (a==i or len(a)>5 and (a in n or n in a and len(n)>5) or len(i)>5 and (i in a or a in i))
-def escribe(D,R=R): # una línea por sitio, para que los cambios se lean bien
-    open(R,'w').write('{\n'+',\n'.join(f'{json.dumps(k)}: {json.dumps(v,ensure_ascii=False)}' for k,v in D.items() if k!='sitios')+',\n"sitios": [\n'+',\n'.join(json.dumps(p,ensure_ascii=False) for p in D['sitios'])+'\n]\n}\n')
+num=lambda u:re.search(r'/(?:video|photo)/(\d+)',u)[1]
+def abre(): # madrid.json con las cifras puestas en cada sitio, si las hay
+    D=json.load(open(R)); F=json.load(open(X)) if os.path.exists(X) else {'sitios':{},'vistas':{}}
+    for p in D['sitios']:
+        p.update(F['sitios'].get(p['id'],{}))
+        if p.get('tkv'): p['tkv'][0]=F['vistas'].get(num(p['tk']),0)
+        for t in p.get('tks',[]): t[1]=F['vistas'].get(num(t[0]),0)
+    return D,F.get('leidas')
+def guarda(D,leidas): # separa las cifras y escribe los dos archivos, una línea por sitio, para que los cambios se lean bien
+    N={p['id']:{k:p[k] for k in NOTAS if k in p} for p in D['sitios'] if p.get('vm')}; V={}
+    for p in D['sitios']:
+        for u,v in ([(p['tk'],p['tkv'][0])] if p.get('tkv') and p.get('tk') else [])+[(t[0],t[1]) for t in p.get('tks',[]) if len(t)>1]:
+            if v: V[num(u)]=v
+        sin_cifras(p)
+    L=lambda x:json.dumps(x,ensure_ascii=False)
+    open(R,'w').write('{\n'+',\n'.join(f'{json.dumps(k)}: {L(v)}' for k,v in D.items() if k!='sitios')+',\n"sitios": [\n'+',\n'.join(L(p) for p in D['sitios'])+'\n]\n}\n')
+    if N: open(X,'w').write('{\n"leidas": '+L(leidas)+',\n"sitios": {\n'+',\n'.join(f'{L(k)}: {json.dumps(v,ensure_ascii=False,separators=(",",":"))}' for k,v in N.items())+'\n},\n"vistas": {\n'+',\n'.join(f'"{k}": {v}' for k,v in V.items())+'\n}\n}\n')
+    elif os.path.exists(X): os.remove(X)
+    return N
 def calcula(D,C,hoy,rev=True):
     """Pone las notas en D con las cifras C ({url: cifras}). Devuelve los vídeos que ya no existen."""
     usos={}; mal=[]
@@ -128,11 +148,12 @@ def probar():
 def main():
     arg=sys.argv[1:]; probar()
     if '--probar' in arg: return
-    D=json.load(open(R)); hoy=time.time(); C={}; F=arg[arg.index('--cache')+1] if '--cache' in arg else None
+    D,leidas=abre(); hoy=time.time(); C={}; F=arg[arg.index('--cache')+1] if '--cache' in arg else None
     if F and os.path.exists(F): C=json.load(open(F))
     if not F and '--leer' not in arg:
-        for p in D['sitios']: sin_cifras(p)
-        escribe(D); print('sin leer nada:',sum(1 for p in D['sitios'] if p.get('vm')),'con nota,',sum(1 for p in D['sitios'] if p.get('vc')),'sin nota y con cuentas'); return
+        if '--sin-cifras' in arg:
+            for p in D['sitios']: [p.pop(k,None) for k in NOTAS]
+        N=guarda(D,leidas); print('sin leer nada:',len(N),'con nota,',sum(1 for p in D['sitios'] if p.get('vc') and p['id'] not in N),'sin nota y con cuentas'); return
     U=[u for u in dict.fromkeys(u for p in D['sitios'] for u in videos(p)) if u not in C] if '--leer' in arg else []; print('por leer:',len(U))
     for k,u in enumerate(U):
         d=lee(u); time.sleep(.6)
@@ -140,7 +161,5 @@ def main():
         if k%20==19 and F: json.dump(C,open(F,'w'),ensure_ascii=False)
     if F: json.dump(C,open(F,'w'),ensure_ascii=False)
     mal=calcula(D,C,hoy)
-    for p in D['sitios']: sin_cifras(p)
-    escribe(D)
-    X=sorted(p['vm'][0] for p in D['sitios'] if p.get('vm')); print(len(X),'notas; cuartiles',[X[int(len(X)*k)] for k in(.1,.25,.5,.75,.9,.97)] if X else '','virales',sum(1 for p in D['sitios'] if p.get('vi'))); print('vídeos que ya no existen (buscar otro):',mal)
+    N=guarda(D,time.strftime('%Y-%m-%d')); Y=sorted(p['vm'][0] for p in N.values()); print(len(Y),'notas; cuartiles',[Y[int(len(Y)*k)] for k in(.1,.25,.5,.75,.9,.97)] if Y else '','virales',sum(1 for p in N.values() if p.get('vi'))); print('vídeos que ya no existen (buscar otro):',mal)
 if __name__=='__main__': main()

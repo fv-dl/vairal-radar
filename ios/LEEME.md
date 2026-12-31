@@ -1,6 +1,8 @@
 # vAIral Radar para iPhone y iPad
 
-La misma app de la web, dentro de una app de Apple. La web entera va guardada dentro, así que abre sin conexión. No lleva nada de terceros.
+La misma app de la web, dentro de una app de Apple. La web entera va guardada dentro, así que abre sin conexión. No lleva ningún kit de terceros en el código de iOS. La web sí lleva piezas de otros (el mapa, las coordenadas, la letra, Leaflet y la red de la IA), con su licencia en Créditos, que se abre dentro de la app.
+
+No lleva las cifras de TikTok: `copia-web.sh` las quita. El ranking va por cuántas cuentas distintas enseñan cada sitio.
 
 ## Qué hay
 
@@ -54,7 +56,7 @@ Para cada envío nuevo, subid uno `CURRENT_PROJECT_VERSION`.
 4. Dirección de ayuda: una página pública donde os puedan escribir.
 5. Privacidad: lo de abajo.
 6. Edad: la app habla de bares y copas. Decid que hay referencias a alcohol poco frecuentes, y saldrá 13+. Decid también que hay contenido de usuarios, por los vídeos de TikTok. Navegación libre por internet, no.
-7. Derechos de contenido: decid que usa contenido de terceros. Los mapas son de OpenStreetMap y los vídeos, de TikTok.
+7. Derechos de contenido: decid que usa contenido de terceros y que tenéis derecho a usarlo. El mapa y las coordenadas son de OpenStreetMap (ODbL) y CartoCiudad (CC BY 4.0), la letra es Archivo (OFL), el mapa se mueve con Leaflet (BSD) y la IA aprendió con ConceptNet Numberbatch (CC BY-SA 4.0). Los vídeos se ven en el reproductor oficial de TikTok. Dejad públicas las carpetas `plano/` y `app/ia/` del repositorio mientras la app esté en la tienda.
 8. Comerciante (Ley de Servicios Digitales de la Unión Europea): si la app es parte de un negocio, Apple enseña vuestra dirección, teléfono y correo en la ficha. Si es una afición, normalmente no.
 9. Elegid la versión, pegad la nota para Apple y enviad.
 
@@ -78,7 +80,9 @@ El reproductor de TikTok es lo más delicado. Apple pide un permiso aparte si lo
 
 **Que usáis vídeos o el nombre de TikTok sin permiso (5.2).** Se usa su reproductor oficial y no se descarga nada. El nombre no va en el título, en el subtítulo ni en las palabras clave. No lo pongáis en las capturas.
 
-**Que «viral» es una promesa.** La nota sale de cifras públicas y la app explica cómo.
+**Que «viral» es una promesa.** En la app de iPhone el orden sale de cuántas cuentas distintas enseñan cada sitio en los vídeos que la app enlaza, y la app lo explica.
+
+**Que os falta permiso para enseñar contenido de otros (5.2.2 y 5.2.3).** Mandad el enlace a la página del reproductor oficial, https://developers.tiktok.com/doc/embed-player, y decid que la app no baja vídeos ni enseña cifras de TikTok.
 
 ### Nota para Apple, en inglés
 
@@ -86,7 +90,7 @@ El reproductor de TikTok es lo más delicado. Apple pide un permiso aparte si lo
 >
 > Native features: distance and direction to each place with Core Location and the compass, calendar events with the system editor, the share sheet, and haptics. To test them, tap the location button on the first screen, open a place, then tap directions, calendar or share.
 >
-> The app downloads only place data in JSON. It never downloads code. Videos use the official TikTok player and load only after the person agrees.
+> The app downloads only place data in JSON. It never downloads code. Videos play only in the official TikTok embed player (https://developers.tiktok.com/doc/embed-player) and load only after the person agrees. The app does not download or store videos and shows no TikTok statistics. Credits and licences are inside the app: open "Your data" on the first screen, then "Credits".
 
 ## Lo que no hace
 

@@ -7,7 +7,7 @@ const R = new URL('..', import.meta.url).pathname, hay = d => readdirSync(R + d)
 const fotos = c => si(`app/img/${c}/`, /\.webp$/), datos = r => si('datos/', r);
 const fijo = ['./', ...si('app/', /\.(js|css)$/), ...si('app/letra/', /\.woff2$/), ...si('lib/', /\.(css|mjs|js)$/), 'plano/indice.json', 'icono.svg', 'manifest.webmanifest', 'vairal-180.png', 'vairal-192.png', 'privacidad/', 'privacidad/estilo.css', 'privacidad/idioma.js', 'creditos/'];
 const segun = {
-  madrid: [...fotos('p'), ...datos(/\/(madrid|preguntas|rasgos|popups-madrid)\.json$/)],
+  madrid: [...fotos('p'), ...datos(/\/(madrid|cifras-madrid|preguntas|rasgos|popups-madrid)\.json$/)],
   'madrid-en': datos(/\/(madrid|preguntas)-en\.json$/),
   londres: [...fotos('l'), ...si('app/img/p/', /nus-/), ...datos(/\/(londres|preguntas-londres|rasgos-londres|popups-londres)\.json$/), ...(existsSync(R + 'plano/londres/indice.json') ? ['plano/londres/indice.json'] : [])],
   'londres-en': datos(/\/(londres|preguntas-londres)-en\.json$/),

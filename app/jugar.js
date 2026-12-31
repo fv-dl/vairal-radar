@@ -1,5 +1,5 @@
 // Juegos para la calle: cita a ciegas (solo la flecha y los metros), «¿Quién sabe más?» (preguntas por turnos), elegir entre dos sin discutir y paseo con avisos
-import { pip, nuska, im3 } from './arte.js';
+import { pip, nuska, im3, CRED } from './arte.js';
 import { estado, ahora } from './horas.js';
 import { perfil } from './perfil.js';
 import { salta, chotis } from './duo.js';
@@ -62,7 +62,7 @@ export function creaPreguntas({ D, RP, metros, dist, li }) {
     // diez preguntas sin repetir sitio ni clase seguida; de fáciles a difíciles
     serie(N = 10, az = Math.random) { const T = (S.some(p => p.vm) ? 'vbcvabvcav' : 'bcabcbacbc').slice(0, N).split(''), ya = new Set(), R = []; for (let k = 0; k < 40; k++) { T.push(...T.splice(1).sort(() => az() - 0.5)); if (!T.some((x, i) => x === T[i + 1])) break; } for (const [i, k] of T.entries()) for (const x of [k, 'b', 'c', 'v', 'a']) { const q = HAZ[x](az, ya, i); if (q) { q.p.forEach(p => ya.add(p.id)); R.push(q); break; } } return R; },
     // la de la portada: nombres cortos y la misma todo el día
-    delDia(f) { if (hoyQ?.f === f) return hoyQ.q; const az = dado(f + CIU.id), no = new Set(); hoyQ = { f, q: HAZ[LON ? 'a' : 'v'](az, no, 3, 20) || HAZ.a(az, no, 3, 24) || HAZ.c(az, no, 3, 24) }; return hoyQ.q; },
+    delDia(f) { if (hoyQ?.f === f) return hoyQ.q; const az = dado(f + CIU.id), no = new Set(); hoyQ = { f, q: HAZ[S.some(p => p.vm) ? 'v' : 'a'](az, no, 3, 20) || HAZ.a(az, no, 3, 24) || HAZ.c(az, no, 3, 24) }; return hoyQ.q; },
   };
 }
 export const pregunta = (q, li) => K[q.k === 'c' && q.z ? 'qcz' : 'q' + q.k][li].replace('{z}', q.z);
@@ -76,7 +76,7 @@ export function montaJuegos(c) {
   const abierto = (p, mas = 0) => { const e = estado(p, c.A()); return e.e === 'siempre' || e.e === 'abierto' && e.q >= mas; }, nota = p => (p.esp?.[0] ?? 1) * 20 + (p.vx || 25) * 0.3 + (c.gusto?.(p) || 0) + Math.random() * 34;
   const situados = () => !!(c.RP().gps || AQ && rp0 === c.RP()), pal = s => plano(s).split(' ').filter(w => w.length > 3), repite = (a, b) => { const A = pal(a), B = new Set(pal(b)); return A.length > 2 && A.filter(w => B.has(w)).length / A.length >= 0.7; }; // la frase de la carta no se pinta si el texto de debajo ya la cuenta
   // ---------- piezas de todos los juegos ----------
-  const cab = s => `<div class="jgB"><button type="button" class="x" data-jir="" aria-label="${t('sal')}">${ic('atras')}</button><h2>${s}</h2></div>`, tramos = (n, tot, cl = () => '') => `<div class="hilo" role="img" aria-label="${t('de', { a: Math.min(n + 1, tot), b: tot })}">${Array.from({ length: tot }, (_, i) => `<i class="${cl(i) || (i < n ? 'he' : i === n ? 'aho' : '')}"></i>`).join('')}</div>`, premio = g => g?.n ? `<p class="mas">${g.txt}</p>` : '', lona = (ll, z, o = '') => `<canvas data-cal="${ll.map(x => x.toFixed(5)).join()},${z}" aria-hidden="true"${o}></canvas>`;
+  const cab = s => `<div class="jgB"><button type="button" class="x" data-jir="" aria-label="${t('sal')}">${ic('atras')}</button><h2>${s}</h2></div>`, tramos = (n, tot, cl = () => '') => `<div class="hilo" role="img" aria-label="${t('de', { a: Math.min(n + 1, tot), b: tot })}">${Array.from({ length: tot }, (_, i) => `<i class="${cl(i) || (i < n ? 'he' : i === n ? 'aho' : '')}"></i>`).join('')}</div>`, premio = g => g?.n ? `<p class="mas">${g.txt}</p>` : '', lona = (ll, z, o = '') => `<canvas data-cal="${ll.map(x => x.toFixed(5)).join()},${z}" aria-hidden="true"${o}></canvas>${CRED}`;
   // m por píxel del plano, y los sitios de alrededor puestos en su sitio de verdad, sin nombre
   const mpp = (la, z) => 78271.517 * Math.cos(la * Math.PI / 180) / 2 ** z, motas = (L, ll, z, R) => { const x0 = mx(ll[1], z), y0 = my(ll[0], z), P = []; for (const p of L) { const x = mx(p.ll[1], z) - x0, y = my(p.ll[0], z) - y0, d = Math.hypot(x, y); if (d < 44 || d > R || P.some(q => Math.hypot(q[0] - x, q[1] - y) < 13)) continue; P.push([x, y]); if (P.length > 30) break; } return P.map(([x, y]) => `<i style="left:calc(50% + ${x.toFixed(1)}px);top:calc(50% + ${y.toFixed(1)}px);animation-delay:${((Math.atan2(x, -y) / Math.PI * 180 + 360) % 360 / 30 - 12).toFixed(2)}s"></i>`).join(''); };
   // El radar: anillos, los sitios como puntos y la flecha. Sin destino, la flecha da vueltas; con destino, lo señala

@@ -6,6 +6,7 @@ vAIral Radar es una página fija con dos ciudades, Madrid y Londres, y tres idio
 |---|---|
 | `madrid.json`, `londres.json` | los sitios, en español y croata |
 | `madrid-en.json`, `londres-en.json` | los mismos textos en inglés, por `id`. Un sitio nuevo sin su inglés da error al comprobar |
+| `cifras-madrid.json` | las cifras de TikTok y la nota que sale de ellas, por `id`. Las escribe `viral.py`, no se tocan a mano. Puede no estar: `python3 herramientas/viral.py --sin-cifras` lo borra y Madrid se ordena como Londres |
 | `popups-madrid.json`, `popups-londres.json` | los pop-ups, en los tres idiomas |
 | `preguntas*.json`, `rasgos*.json` | las preguntas del juego y los rasgos para el motor |
 | `ia-*.bin`, `ia-*.json` | lo que la IA local sabe de cada sitio. Los hace `node herramientas/ia.mjs`, no se tocan a mano |
@@ -15,7 +16,7 @@ Cada semana se repasa Madrid entero y los pop-ups de las dos ciudades. Londres, 
 
 ## Qué se hace cada semana
 
-1. **Preparar.** `git pull`. Mirar la fecha con `date`. La semana nueva lleva en `actualizado` la fecha de hoy. `cifras` es el día en que se leyeron las cifras de TikTok: solo cambia si se vuelven a leer.
+1. **Preparar.** `git pull`. Mirar la fecha con `date`. La semana nueva lleva en `actualizado` la fecha de hoy. `leidas`, en `cifras-madrid.json`, es el día en que se leyeron las cifras de TikTok: solo cambia si se vuelven a leer.
 2. **Quitar lo que ya no vale.** Fuera los sitios y los pop-ups con `un` (fecha de fin) anterior a hoy, los días de `hx` ya pasados y los `ex` con `xu` pasado. Buscar si alguno ha cerrado o se ha mudado: cada semana se repasa una cuarta parte de la lista, por orden de `id`, y siempre los que abrieron hace menos de un año.
 3. **Buscar lo nuevo.** Búsquedas en la web, en español, de los últimos 10 días:
    - cafeterías, comida, pastelerías, restaurantes y copas que acaban de abrir o que se mueven en TikTok e Instagram;
@@ -23,10 +24,10 @@ Cada semana se repasa Madrid entero y los pop-ups de las dos ciudades. Londres, 
    - planes: exposiciones, pop-ups, mercados, eventos, sitios para fotos.
    Al menos 10 sitios nuevos si los hay de verdad. Nada de relleno. La página es para encontrar sitios especiales: antes de añadir uno, hay que poder decir en una frase qué tiene que no tengan los demás.
    **Pop-ups de la semana:** es una sección de la portada, así que se rehace siempre. Lo que está abierto hoy o abre antes del domingo que viene, en las dos ciudades: marcas, comida, mercados, exposiciones y experiencias con fecha de fin. Cada uno con dos fuentes, su `de` y su `un`. Si el pop-up ya está como sitio, se pone su `id` en `si` y no sale dos veces.
-4. **Comprobar cada sitio nuevo** en otra fuente: que está abierto, la calle y el número, el horario por días y que el vídeo de TikTok y la cuenta de Instagram son de ese sitio. Lo que no se encuentra se deja vacío. Nunca se inventa.
+4. **Comprobar cada sitio nuevo** en otra fuente: que está abierto, la calle y el número, el horario por días y que el vídeo de TikTok y la cuenta de Instagram son de ese sitio. Lo que no se encuentra se deja vacío. Nunca se inventa. El horario se toma de la web o el perfil del sitio (`hb: "w"`). No se copian horarios, notas ni reseñas de Google, TripAdvisor, Yelp, TheFork o Wanderlog.
    **TikTok e Instagram no se abren.** Su `robots.txt` pide a los asistentes automáticos que no lean sus páginas. Se busca con el buscador de siempre (`site:tiktok.com madrid ...`, nombres de sitios, listas de la prensa) y un vídeo vale si su enlace sale letra por letra en un resultado y el texto del resultado habla de ese sitio. `python3 herramientas/tiktok.py URL` dice si el enlace está bien escrito y de qué mes es, sin preguntar nada a TikTok.
    El enlace para reservar o comprar entrada (`rs`) se busca en la web oficial del sitio: el botón «Reservar» o «Entradas» lleva a CoverManager, TheFork, SevenRooms, Resy, Fever, la taquilla del museo o la propia web. Solo se copia la dirección. No se reserva nada ni se rellena ningún formulario. Si no hay enlace de ese local, se deja vacío: la ficha enseña el teléfono.
-5. **Situarlo:** `node herramientas/situar.mjs "Calle del Pez 38" Madrid`. Mirar que el resultado está en Madrid y con el mismo código postal: hay calles con el mismo nombre en otros pueblos. Una consulta por segundo como mucho.
+5. **Situarlo:** `node herramientas/situar.mjs "Calle del Pez 38" Madrid`. Mirar que el resultado está en Madrid y con el mismo código postal: hay calles con el mismo nombre en otros pueblos. Como mucho cuatro consultas por minuto, de una en una ([normas de Nominatim](https://operations.osmfoundation.org/policies/nominatim/)). Para Londres, `node herramientas/situar.mjs "Lamb's Conduit Street 51" London gb`.
    En los restaurantes, mirar también lo difícil que es conseguir mesa (`dif`): con cuántos días hay que reservar, si no se reserva y hay cola, a qué hora se entra. Se repasan cada semana los de nivel 3 y 4 y los que más suben en el viralómetro.
 6. **Escribirlo** en los tres idiomas (abajo), con su nivel de especial (`esp`) y, en la ropa, para quién es (`gen`).
 7. **Viralómetro:** `python3 herramientas/viral.py`, sin nada más. No lee TikTok: deja las notas que hay y, en los sitios sin nota, cuenta cuántas cuentas ajenas los enseñan (`vc`). Las notas no se escriben a mano. `--leer`, que sí lee las cifras en TikTok, solo se usa si la persona dueña de la guía lo decide y lo ejecuta ella. Si una segunda comprobación confirma que un sitio lo enseñan varias cuentas ajenas, o que la prensa habla de sus colas, se pone `ve: 1`.
@@ -94,9 +95,9 @@ En los pop-ups los textos van directamente en los tres idiomas, `[español, croa
 
 ## Ranking y votos
 
-El Top 10 y el ranking completo salen solos: en Madrid, de la nota del viralómetro; en Londres, donde no hay cifras de TikTok, de cuántas cuentas distintas enseñan cada sitio. Los votos los suma `servidor/`, si está puesto en marcha (la dirección está en `app/votos.js`), y no cambian la nota: se ordenan aparte, en «Más votados».
+El Top 10 y el ranking completo salen solos: en Madrid, de la nota del viralómetro si está `cifras-madrid.json`; en Londres, y en Madrid sin ese archivo, de cuántas cuentas distintas enseñan cada sitio. Los votos los suma `servidor/`, si está puesto en marcha (la dirección está en `app/votos.js`), y no cambian la nota: se ordenan aparte, en «Más votados».
 
-Fuera de los sitios, `metros` es la lista de estaciones `[nombre, latitud, longitud]` y `zonas` la de barrios y excursiones. Con ellas se entiende «cerca de Tribunal». Las calles y rincones conocidos están en `app/busca.js` (`RINCON`). Las preguntas del principio y las de la ruta, en `app/guia.js`.
+Fuera de los sitios, `metros` es la lista de estaciones `[nombre, latitud, longitud]`, sacada de OpenStreetMap, y `zonas` la de barrios y excursiones. Con ellas se entiende «cerca de Tribunal». Las calles y rincones conocidos están en `app/busca.js` (`RINCON`). Las preguntas del principio y las de la ruta, en `app/guia.js`.
 
 ## Aspecto
 

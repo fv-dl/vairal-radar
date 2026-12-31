@@ -1,0 +1,23 @@
+vAIral Radar
+
+El código, los textos, los datos de los sitios, Pip, Nuska, el logotipo, los iconos y los dibujos son de la persona dueña de vAIral Radar.
+Todos los derechos reservados. Que el repositorio sea público permite leerlo, no usarlo en otro proyecto.
+
+Eso vale solo para lo propio. Lo que viene de fuera sigue con su licencia, que sí deja usarlo a cualquiera:
+
+  plano/                                       ODbL 1.0          plano/LICENCIA.txt
+  datos/, coordenadas y estaciones de
+  OpenStreetMap (campo ll, metros y zonas)     ODbL 1.0          plano/LICENCIA.txt
+  datos/, coordenadas de CartoCiudad           CC BY 4.0         LICENCIAS.md
+  app/ia/lector.bin, app/ia/lector.json        CC BY-SA 4.0      app/ia/LICENCIA.txt
+  app/letra/                                   SIL OFL 1.1       app/letra/LICENCIA-OFL.txt
+  lib/                                         BSD, 2 cláusulas  lib/LICENSE-leaflet.txt
+
+La lista completa, con autores y enlaces, está en LICENCIAS.md.
+
+---
+
+The code, the texts, the place data, Pip, Nuska, the logo, the icons and the drawings belong to the owner of vAIral Radar.
+All rights reserved. The repository is public so that it can be read, not reused.
+
+That only covers our own work. The third-party parts listed above keep their own licences, and anyone may use them under those terms.

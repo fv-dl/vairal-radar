@@ -19,7 +19,7 @@ Recite što biste htjeli, a vAIral Radar kaže kamo ići. Restorani, kafići, tr
 
 Pronaći mjesto u dva dodira. Odaberite hranu, doručak, piće, odjeću ili muzeje i pogledajte popis ili kartu.
 Tražiti onako kako govorite. Mala umjetna inteligencija koja radi na mobitelu razumije što želite i kad ne pogodite točne riječi. Ništa ne šalje.
-Saznati koliko se o mjestu priča. Viralometar to računa iz javnih brojki i objašnjava odakle ocjena.
+Saznati koliko se o mjestu priča. Aplikacija broji koliko ga različitih računa pokazuje u videima i objašnjava kako.
 Glasati vrijedi li mjesto posjeta i vidjeti što misle drugi.
 Pogledati pop-up mjesta ovog tjedna prije nego što se zatvore.
 Otkriti mjesta kakvih nema u drugom gradu.

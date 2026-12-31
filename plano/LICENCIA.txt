@@ -5,7 +5,8 @@ https://www.openstreetmap.org/copyright
 https://opendatacommons.org/licenses/odbl/1-0/
 
 Estos archivos son una base de datos derivada y se comparten con la misma licencia, ODbL 1.0. Podéis copiarlos, usarlos y cambiarlos si decís
-de dónde salen y si compartís con esa licencia la base de datos que saquéis de ellos.
+de dónde salen y si compartís con esa licencia la base de datos que saquéis de ellos. La copia libre está en
+https://github.com/fv-dl/vairal-radar/tree/main/plano, también si os ha llegado dentro de la app.
 
 De dónde salen: teselas de OpenFreeMap (https://openfreemap.org), con el esquema de OpenMapTiles, © OpenMapTiles (https://openmaptiles.org).
 El diseño del esquema tiene licencia CC BY 4.0: https://creativecommons.org/licenses/by/4.0/

@@ -117,7 +117,10 @@ extension Navegador: WKNavigationDelegate {
         decisionHandler(.cancel)
     }
 
-    private func esLaPagina(_ url: URL) -> Bool { ServidorWeb.ruta(de: url) == "index.html" }
+    /// La guía y sus dos páginas de letra pequeña, que también se leen sin conexión. Las licencias enteras se abren fuera, donde sí hay botón de volver
+    private func esLaPagina(_ url: URL) -> Bool {
+        ["index.html", "creditos/index.html", "privacidad/index.html"].contains(ServidorWeb.ruta(de: url))
+    }
 
     private func esElReproductor(_ url: URL) -> Bool {
         url.scheme == "https" && url.host == "www.tiktok.com" && url.path.hasPrefix("/player/") || url.absoluteString == "about:blank"

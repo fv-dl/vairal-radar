@@ -19,7 +19,7 @@ Qué podéis hacer
 
 Encontrar un sitio en dos toques. Elegid comer, desayunar, copas, ropa o museos y ved la lista o el mapa.
 Buscar como habláis. Una IA pequeña que funciona dentro del móvil entiende lo que pedís, aunque no uséis las palabras exactas. No envía nada.
-Saber cuánto suena un sitio. El viralómetro lo calcula con cifras públicas y explica de dónde sale la nota.
+Saber cuánto suena un sitio. La app cuenta cuántas cuentas distintas lo enseñan en sus vídeos y explica cómo.
 Votar si un sitio merece la pena y ver qué piensan los demás.
 Ver los pop-ups de la semana antes de que cierren.
 Conocer sitios que no hay en otra ciudad.
