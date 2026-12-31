@@ -22,7 +22,7 @@ Search the way you speak. For example, breakfast near Retiro tomorrow at ten.
 See how much people talk about a place. The score comes from public figures and the app explains how.
 Vote on whether a place is worth it and see what others think.
 Check this week's pop-ups before they close.
-Discover places you will not find in another city.
+See places you will not find in any other city.
 Ask for a route made for you, with the stops in order and time for each one.
 Get there with the compass and the distance left.
 Add a visit to your calendar.
