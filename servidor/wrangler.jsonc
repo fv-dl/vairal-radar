@@ -1,0 +1,13 @@
+{
+  "name": "vairal-votos",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  // Apagado a propósito: los registros de Cloudflare guardan la dirección IP de cada visita
+  "observability": { "enabled": false },
+  // Desde dónde se puede votar: la web y la app de iPhone
+  "vars": { "ORIGENES": "https://fv-dl.github.io,vairal://app" },
+  "durable_objects": { "bindings": [{ "name": "URNA", "class_name": "Urna" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Urna"] }]
+}

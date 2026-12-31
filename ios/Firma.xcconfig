@@ -1,0 +1,10 @@
+// CAMBIAD ESTO ANTES DE SUBIR LA APP.
+// app.vairal.radar es un identificador de ejemplo. Poned uno vuestro que no use nadie, por ejemplo com.vuestrodominio.radar
+VAIRAL_BUNDLE_ID = app.vairal.radar
+
+// El equipo de vuestra cuenta de Apple: 10 letras y números. Si lo dejáis vacío, se elige en Xcode.
+DEVELOPMENT_TEAM =
+
+// La versión que se ve en la tienda y el número de cada envío. El número sube en cada envío.
+MARKETING_VERSION = 1.0
+CURRENT_PROJECT_VERSION = 1

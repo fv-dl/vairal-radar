@@ -1,0 +1,3 @@
+/* Tekst u pitanjima za dopuštenje */
+"NSLocationWhenInUseUsageDescription" = "Da poreda mjesta po udaljenosti i vodi vas do njih. Vaša lokacija ostaje na ovom uređaju.";
+"NSPhotoLibraryAddUsageDescription" = "Da u Fotografije spremi razglednicu vaše rute, ako to zatražite.";

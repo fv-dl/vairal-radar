@@ -42,5 +42,6 @@ export function estado(p, A) {
   return { e: 'cerrado', hoy: !hoy.length };
 }
 // Los datos llegan de un archivo y acaban en la página: aquí pierden cualquier carácter que pueda pasar por código
-export const limpio = s => JSON.parse(s, (k, v) => typeof v === 'string' ? v.replace(/[<>"`\\\u0000-\u001f\u200b-\u200f\u202a-\u202e\u2060-\u2069]/g, '') : v);
+const MALO = /[<>`\\\u200b-\u200f\u202a-\u202e\u2060-\u2069]/; // si el archivo no trae nada raro no hace falta repasarlo texto a texto
+export const limpio = s => !MALO.test(s) ? JSON.parse(s) : JSON.parse(s, (k, v) => typeof v === 'string' ? v.replace(/[<>"`\\\u0000-\u001f\u200b-\u200f\u202a-\u202e\u2060-\u2069]/g, '') : v);
 export const deLey = (u, web) => { try { const x = new URL(u); return (x.protocol === 'https:' || web && x.protocol === 'http:') && !x.username && !x.password ? x.href.replace(/["'<>]/g, '') : ''; } catch { return ''; } };

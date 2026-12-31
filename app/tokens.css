@@ -1,7 +1,6 @@
-/* vAIral Radar Madrid: papel frío, tinta azul marino, cobalto, ámbar y azul cielo, como el radar de Londres. Letra: Archivo estrecha y Young Serif para las cifras. */
+/* vAIral Radar Madrid: papel frío, tinta azul marino, cobalto, ámbar y azul cielo, como el radar de Londres. Letra: Archivo, estrecha en títulos y cifras. */
 @font-face { font-family: "Archivo"; font-weight: 100 900; font-stretch: 62% 125%; src: url(letra/archivo.woff2) format("woff2"); font-display: swap; unicode-range: U+0000-00FF, U+2013-2026, U+2060, U+20AC; }
 @font-face { font-family: "Archivo"; font-weight: 100 900; font-stretch: 62% 125%; src: url(letra/archivo-hr.woff2) format("woff2"); font-display: swap; unicode-range: U+0100-024F; }
-@font-face { font-family: "Young Serif"; font-weight: 400; src: url(letra/young.woff2) format("woff2"); font-display: swap; unicode-range: U+0020-002E, U+0030-003A, U+20AC; }
 :root {
   color-scheme: light;
   --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 40px; --s7: 64px;
@@ -12,6 +11,6 @@
   --ocre: oklch(47% 0.105 70); --velo-2: oklch(99.5% 0.003 250 / 0.16); --velo-3: oklch(99.5% 0.003 250 / 0.42);
   --v0: oklch(80% 0.011 250); --v1: #a6dcff; --v2: oklch(81% 0.16 82); --v3: #ff7a45; --v4: oklch(53% 0.2 27); --vt0: oklch(44% 0.016 260); --vt1: oklch(44% 0.12 245); --vt2: oklch(46% 0.1 75); --vt3: oklch(48% 0.16 40); --vt4: oklch(48% 0.2 27);
   --fondo: var(--papel); --texto: var(--tinta); --texto-2: var(--tinta-2); --ok: var(--verde); --mal: var(--rojo); --foco: var(--cobalto); --velo: oklch(16% 0.014 262 / 0.5); --barrido: oklch(51% 0.22 264 / 0.42); --disco: oklch(51% 0.22 264 / 0.07); --halo: oklch(99.5% 0.003 250 / 0.9);
-  --letra: "Archivo", "Helvetica Neue", Arial, sans-serif; --cifra: "Young Serif", Georgia, serif; --estrecha: 68%;
+  --letra: "Archivo", "Helvetica Neue", Arial, sans-serif; --estrecha: 68%;
   --borde: 2px solid var(--tinta); --pieh: 62px; --barrah: 56px; --sale: cubic-bezier(0.16, 1, 0.3, 1); --z-bar: 20; --z-sheet: 40; --z-toast: 50;
 }

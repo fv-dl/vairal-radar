@@ -3,7 +3,7 @@ const lee = k => { try { return localStorage.getItem(k) || ''; } catch { return 
 // ---------- idioma: 0 español, 1 croata, 2 inglés. Cada texto de la app es una lista en este orden ----------
 export const LENGUAS = [['es', 'Español', 'es-ES'], ['hr', 'Hrvatski', 'hr-HR'], ['en', 'English', 'en-GB']];
 const delMovil = () => { const l = (navigator.language || '').toLowerCase(); return /^(hr|bs|sr)/.test(l) ? 'hr' : /^(es|ca|gl|eu)/.test(l) ? 'es' : 'en'; };
-const guardada = lee('lon-lang'); export const lang = LENGUAS.some(x => x[0] === guardada) ? guardada : delMovil(), li = LENGUAS.findIndex(x => x[0] === lang), loc = LENGUAS[li][2];
+const pidL = dir.get('lang'); if (LENGUAS.some(x => x[0] === pidL)) try { localStorage.setItem('lon-lang', pidL); } catch {} const guardada = LENGUAS.some(x => x[0] === pidL) ? pidL : lee('lon-lang'); export const lang = LENGUAS.some(x => x[0] === guardada) ? guardada : delMovil(), li = LENGUAS.findIndex(x => x[0] === lang), loc = LENGUAS[li][2];
 export const hablaEn = l => { try { localStorage.setItem('lon-lang', l); } catch {} location.reload(); };
 // ---------- ciudades ----------
 export const CIUDADES = {
@@ -17,7 +17,8 @@ if (CIUDADES[pedida] && pedida !== puesta) try { localStorage.setItem('vr-ciudad
 export const CIU = CIUDADES[cual], LON = cual === 'londres', nom = CIU.n[li], TITULO = 'vAIral Radar ' + nom;
 export const vaA = id => { if (!CIUDADES[id] || id === cual) return; try { localStorage.setItem('vr-ciudad', id); } catch {} location.href = location.pathname + '?ciudad=' + id; };
 // La dirección de esta página para compartir: siempre dice la ciudad
-export const base = () => location.origin + location.pathname + (LON ? '?ciudad=londres' : '');
+const PUB = 'https://fv-dl.github.io/vairal-radar/'; // dentro de la app de iOS la dirección propia no la abre nadie
+export const base = () => (/^https?:$/.test(location.protocol) ? location.origin + location.pathname : PUB) + (LON ? '?ciudad=londres' : '');
 // Lo guardado de cada ciudad va aparte; el idioma y los permisos, no
 export const llave = k => LON ? k + '-lon' : k;
 export const euros = n => CIU.mon.repeat(n);

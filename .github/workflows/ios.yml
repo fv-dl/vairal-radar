@@ -1,0 +1,89 @@
+# Compila la app de iPhone y le da un paseo en un simulador. No firma ni sube nada, y no usa ninguna clave.
+# Se pone en marcha a mano (Actions, iOS, Run workflow) o al subir algo a la rama claude/ios-prueba.
+name: iOS
+
+on:
+  workflow_dispatch:
+    inputs:
+      imagen:
+        description: Máquina
+        type: choice
+        options: [macos-26, xcode-27]
+        default: macos-26
+  push:
+    branches: [claude/ios-prueba]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  prueba:
+    runs-on: ${{ inputs.imagen || 'macos-26' }}
+    timeout-minutes: 60
+    env:
+      SALIDA: ${{ github.workspace }}/salida
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Elegir el iPhone
+        run: |
+          mkdir -p "$SALIDA"
+          xcodebuild -version
+          # El iPhone más normal (sin Pro, Air ni e) con el iOS más nuevo de esta máquina
+          xcrun simctl list devices available --json | python3 -c '
+          import json, re, sys
+          vale = []
+          for sistema, moviles in json.load(sys.stdin)["devices"].items():
+              v = re.search(r"SimRuntime\.iOS-(\d+)-(\d+)", sistema)
+              for m in moviles if v else []:
+                  if m["name"].startswith("iPhone"):
+                      vale.append((int(v[1]), int(v[2]), bool(re.fullmatch(r"iPhone \d+", m["name"])), m["name"], m["udid"]))
+          if not vale: sys.exit("No hay ningún iPhone en esta máquina")
+          a, b, _, nombre, udid = max(vale)
+          print(f"MOVIL={udid}\nMOVIL_ES={nombre}, iOS {a}.{b}")
+          ' >> "$GITHUB_ENV"
+
+      - name: Compilar
+        run: |
+          set -o pipefail
+          xcodebuild build-for-testing -project ios/vAIralRadar.xcodeproj -scheme vAIralRadar \
+            -destination "platform=iOS Simulator,id=$MOVIL" -derivedDataPath "$SALIDA/dd" \
+            CODE_SIGNING_ALLOWED=NO 2>&1 | tee "$SALIDA/compila.txt" | grep -E "error:|warning:|BUILD|Web copiada" || { tail -40 "$SALIDA/compila.txt"; exit 1; }
+
+      - name: Pasear por la app
+        run: |
+          xcrun simctl boot "$MOVIL" || true
+          xcrun simctl bootstatus "$MOVIL" -b
+          xcrun simctl location "$MOVIL" set 40.4155,-3.6845 # el parque del Retiro, para la prueba de la ubicación
+          set -o pipefail
+          xcodebuild test-without-building -project ios/vAIralRadar.xcodeproj -scheme vAIralRadar \
+            -destination "platform=iOS Simulator,id=$MOVIL" -derivedDataPath "$SALIDA/dd" \
+            -resultBundlePath "$SALIDA/prueba.xcresult" -parallel-testing-enabled NO \
+            CODE_SIGNING_ALLOWED=NO 2>&1 | tee "$SALIDA/prueba.txt" | grep -E "Test Case|error:|TEST"
+
+      # El resultado sale como avisos, que se leen sin descargar nada
+      - name: Contar el resultado
+        if: always()
+        run: python3 ios/resultado.py "$SALIDA"
+
+      - name: Sacar las fotos
+        if: always()
+        run: |
+          test -d "$SALIDA/prueba.xcresult" || exit 0
+          xcrun xcresulttool export attachments --path "$SALIDA/prueba.xcresult" --output-path "$SALIDA/fotos" || true
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: fotos-iphone
+          path: |
+            salida/fotos
+            salida/*.txt
+          if-no-files-found: ignore
+          retention-days: 7

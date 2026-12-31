@@ -1,0 +1,3 @@
+/* Lo que se lee en las preguntas de permiso */
+"NSLocationWhenInUseUsageDescription" = "Para ordenar los sitios por distancia y guiaros hasta ellos. Vuestra ubicación se queda en este dispositivo.";
+"NSPhotoLibraryAddUsageDescription" = "Para guardar en Fotos la postal de vuestra ruta, si lo pedís.";
