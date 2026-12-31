@@ -224,6 +224,8 @@ body[data-p]:not([data-p="radar"]) footer { display: none; } .sinV { color: var(
 .tp .st { display: inline-block; } .cuS .cuX { text-anchor: end; font-weight: 600; font-size: 8px; } .cuR { stroke: var(--raya); stroke-width: 0.6; } .viB dd i { height: 9px; } .viB > div { grid-template-columns: minmax(0, 1fr) 128px; } .viB dd { font-size: 0; }
 .sinV { margin: 0; padding: var(--s3) 0; border-top: 1px solid var(--raya); } [aria-disabled="true"] { cursor: default; }
 
+@media (min-width: 900px) { .popG .lista { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--s6); } }
+
 /* con ratón */
 @media (hover: hover) and (pointer: fine) {
   .enl:hover { color: var(--tinta); }
