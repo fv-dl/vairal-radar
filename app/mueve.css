@@ -1,0 +1,48 @@
+/* Cómo se mueve la app. Va la última. Solo transform y opacity; la parte que calcula cada camino está en mueve.js y duo.js */
+:root { --llega: cubic-bezier(0.22, 0.9, 0.3, 1); --va: cubic-bezier(0.32, 0.08, 0.12, 1); --rebote: cubic-bezier(0.3, 1.3, 0.5, 1); }
+
+/* la pantalla que se va: el mismo nodo, fuera de su sitio, sin responder a nada */
+.yendo { position: fixed !important; margin: 0 !important; max-width: none !important; z-index: 3; pointer-events: none !important; will-change: transform, opacity; }
+.yendo .tarj *, .yendo .pasaT { pointer-events: none !important; } .v.yendo > .mapaR { position: relative; top: 0; } #casa.yendo .deco { right: calc(var(--s3) - var(--s4)); margin-bottom: var(--s3); } body .yendo[data-m="casa"] .lema:not([hidden]) { display: block; }
+.panel.yendo[data-m="l"] { border-top: 0; padding-top: 0; } .yaNo { display: contents !important; }
+.plancha { position: fixed; transform-origin: 0 0; pointer-events: none; will-change: transform; } .plancha.hojaP { background: var(--fondo); outline: var(--borde); }
+
+/* hojas: las mueve mueve.js; aquí solo dónde están */
+.hoja, #capa:not(.abierta) .hoja { transition: none; } .hoja.tira { will-change: transform; } #capa.crece .hoja { transform: none; opacity: 1; background: none; border-color: transparent; } #capa.crece .lomo { background: none; border-color: transparent; overflow: visible; } #capa.yaVa { pointer-events: none; } .velo { transition: opacity 0.24s linear; }
+
+/* pulsar: baja enseguida y vuelve con un poco de rebote */
+.btn, .ficha, .col, .cart, .teja, .barrios button, .antojos button, .planes button, .globo[data-s], .ciu, .juego, .popB, .x .i, .ctl .i, .cora .i, .sw .i, .pasaT .i, .buscon .i, .dc .i, .opc .q, .opc > .i, .sello { transition: transform 0.26s var(--rebote); }
+.btn:active, .ficha:active, .col:active, .cart:active, .teja:active, .barrios button:active, .antojos button:active, .planes button:active, .globo[data-s]:active, .ciu:active, .juego:active { transform: scale(0.96); transition-duration: 0.08s; transition-timing-function: ease-out; }
+.x:active .i, .ctl button:active .i, .cora:active .i, .sw button:active .i, .buscon:active .i, .dc button:active .i, .opc:active .q, .opc:active > .i { transform: scale(0.84); transition-duration: 0.08s; transition-timing-function: ease-out; }
+.pasaT button:active .i { transform: translateX(-4px); transition-duration: 0.08s; } .pasaT button:last-child .i { transform: scaleX(-1); } .pasaT button:last-child:active .i { transform: translateX(4px) scaleX(-1); }
+.ab .tx, .ab > .qe, .ab > .pos { transition: transform 0.24s var(--llega); } .ab:active .tx { transform: translateX(4px); transition-duration: 0.08s; } .ab:active > .qe { transform: scale(0.9); transition-duration: 0.08s; }
+.vt .i { transition: transform 0.26s var(--rebote); } .vt:active .i, .vt.baja:active .i { transition-duration: 0.08s; }
+.sino input::before { transition: transform 0.22s var(--rebote); } .len button::after { transition: none; }
+
+/* la barra de abajo */
+.pie::before { transition: transform 0.24s var(--llega), opacity 0.16s linear; } .pie button { transition: none; } .pie [aria-current] .i { animation: bote2 0.34s var(--llega); } .pie .i { transition: transform 0.24s var(--rebote); } .pie button:active .i { transform: scale(0.86); transition-duration: 0.08s; } .resp { transition: none; }
+@keyframes bote2 { from { transform: translateY(5px) scale(0.84); } }
+
+/* avisos, sellos, barras y dibujos que se montan */
+.toast.entra { animation: avisa2 0.32s var(--rebote) backwards; } @keyframes avisa2 { from { transform: translate(-50%, 28px); opacity: 0; } }
+.cuno { animation: golpe2 0.38s cubic-bezier(0.3, 0.1, 0.3, 1) backwards; } @keyframes golpe2 { from { transform: rotate(-9deg) scale(1.7); opacity: 0; } 55% { transform: rotate(-4deg) scale(0.95); opacity: 1; } 78% { transform: rotate(-4deg) scale(1.02); } }
+.bar i { animation: llena 0.42s var(--va) 0.1s backwards; } .croquis circle, .croquis text { animation: brota2 0.32s var(--rebote) 0.16s backwards; } @keyframes brota2 { from { transform: scale(0.4); opacity: 0; } }
+.onda--g .oA.si { animation: suena2 0.32s var(--llega) calc(var(--i) * 60ms + 0.1s) backwards; } @keyframes suena2 { from { opacity: 0; } }
+.puntos i { animation-duration: 1.1s; }
+
+/* Pip y Nuska: cada fotograma en su celda, encima de la postura de reposo */
+.mun.ges .hab, .mun.ges .gui { visibility: hidden; } .mun.ges .fo { will-change: opacity; } .saludo:has(> .viaja) { overflow: visible; z-index: 3; }
+.duop > .mun, .saludo > .mun, .quien .mun, .decoB > .mun { animation: respira 3.6s cubic-bezier(0.42, 0, 0.58, 1) infinite alternate; } .chispas { position: fixed; left: 0; top: 0; z-index: 46; pointer-events: none; } .chispas i { position: absolute; left: -3.5px; top: -3.5px; width: 7px; height: 7px; background: var(--rojo); } .chispas i:nth-child(even) { background: var(--ambar); }
+
+/* las tarjetas del mapa: la de delante, entera; las de al lado, un paso atrás */
+@supports (animation-timeline: view(inline)) { .tarj .desliza > li { animation: pasa linear both; animation-timeline: view(inline); } @keyframes pasa { 0% { transform: scale(0.93); } 42%, 58% { transform: none; } 100% { transform: scale(0.93); } } }
+
+/* los sitios del mapa: el elegido crece con un poco de rebote */
+.mk .q { transition: transform 0.26s var(--rebote); } .mk:active .q { transform: scale(0.88); transition-duration: 0.08s; } .mk.sel:active .q { transform: scale(1.28); }
+
+/* de una ciudad a la otra */
+.telon { position: fixed; left: 0; right: 0; z-index: 48; background: var(--fondo); overflow: hidden; pointer-events: none; } .telon .perfil { position: absolute; left: 0; right: 0; bottom: 0; height: 150px; --p1: var(--lejos2); --p2: var(--lejos3); --p3: var(--papel); } .telon .mun { position: absolute; left: calc(50% - 66px); bottom: 18px; width: 132px; } .viajero { position: fixed; z-index: 49; pointer-events: none; } .viajero .mun { width: 100%; }
+
+@media (min-width: 640px) { #capa.crece .hoja, .abierta .hoja { transform: translate(-50%, 0); } }
+@media (min-width: 900px) { #v-radar.yendo { grid-template-columns: 440px minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); align-items: start; } }
+@media (prefers-reduced-motion: reduce) { .btn:active, .ficha:active, .col:active, .cart:active, .teja:active, .ciu:active, .juego:active { transform: none; } }
