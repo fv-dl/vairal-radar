@@ -1,6 +1,6 @@
 // Comprueba los juegos de la pestaña Jugar: node herramientas/jugar.cjs [carpeta para capturas]
 const { chromium } = require('playwright'); const http = require('http'), fs = require('fs'), path = require('path');
-const R = path.join(__dirname, '..'), T = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.woff2': 'font/woff2' }, FOTOS = process.argv[2];
+const R = path.join(__dirname, '..'), T = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.woff2': 'font/woff2' }, FOTOS = /^http/.test(process.argv[2] || '') ? '' : process.argv[2]; // carpeta para las capturas, si se da
 const srv = http.createServer((q, r) => { const f = path.join(R, decodeURIComponent(q.url.split('?')[0]).replace(/\/$/, '/index.html')); fs.readFile(f, (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': T[path.extname(f)] || 'application/octet-stream' }); r.end(d); }); });
 const D = JSON.parse(fs.readFileSync(path.join(R, 'datos/madrid.json'))).sitios; let mal = 0, bien = 0; const di = (ok, s) => { if (ok) bien++; else { mal++; console.log('MAL  ', s); } };
 (async () => { await new Promise(ok => srv.listen(0, ok)); const U = `http://localhost:${srv.address().port}/`, b = await chromium.launch(); setTimeout(() => { console.log('TIEMPO'); process.exit(2); }, 90000).unref();
