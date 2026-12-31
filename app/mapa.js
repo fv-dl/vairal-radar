@@ -1,13 +1,14 @@
 // El radar encima del plano de Madrid: anillos a 5, 10 y 20 minutos a pie, barrido y los sitios. Los ocho primeros, con su nombre; los 24 siguientes, con su dibujo; el resto, puntos.
 import { L, Calles, Rotulos, prepara, fallan } from './plano.js';
 import { vivo, despierta } from './mueve.js';
+import { CIU } from './ciudad.js';
 const VUELTA = 6400, MED = [15, 11, 5], VEINTE = 1248; // lo que tarda el barrido en dar una vuelta, medio lado de cada tamaño y los metros que se andan en veinte minutos
 const quieto = () => matchMedia('(prefers-reduced-motion: reduce)').matches, TAU = Math.PI * 2;
 const Pin = L.Marker.extend({ options: { interactive: false, keyboard: false }, initialize(el, ll, medio) { L.Marker.prototype.initialize.call(this, ll, { icon: { options: {}, createIcon: () => el, createShadow: () => null } }); this.medio(medio, el); }, medio(m, el = this._icon) { el.style.marginLeft = el.style.marginTop = -m + 'px'; } });
 
 export async function crearMapa(caja, { centro, textos, icono, clase, alTocar, alGrupo, alMover, alFondo }) {
   await prepara(); await Promise.race([document.fonts?.load('700 12px Archivo').catch(() => {}), new Promise(r => setTimeout(r, 1200))]);
-  const map = L.map(caja, { center: centro, zoom: 15.4, minZoom: 8, maxZoom: 20, zoomSnap: 0, zoomDelta: 1, wheelPxPerZoomLevel: 90, zoomControl: false, attributionControl: false, bounceAtZoomLimits: false, maxBounds: [[38.6, -6.6], [42.3, -1.4]], maxBoundsViscosity: 0.6 });
+  const map = L.map(caja, { center: centro, zoom: 15.4, minZoom: 8, maxZoom: 20, zoomSnap: 0, zoomDelta: 1, wheelPxPerZoomLevel: 90, zoomControl: false, attributionControl: false, bounceAtZoomLimits: false, maxBounds: CIU.caja, maxBoundsViscosity: 0.6 });
   caja.setAttribute('role', 'region'); caja.setAttribute('aria-label', textos.mapa); map.createPane('rotulos').style.zIndex = 300; map.getPane('rotulos').style.pointerEvents = 'none'; map.createPane('radar').style.zIndex = 500; map.getPane('radar').style.pointerEvents = 'none';
   const calles = new Calles(), nombres = new Rotulos(); let primera; const lista1 = new Promise(r => { primera = r; }); calles.on('hecho', () => { nombres.pronto(); primera(); }); calles.on('falla', () => { if (fallan() > 3) primera(); }); calles.addTo(map); nombres.addTo(map);
   let T = [], num = false, pintados = new Map(), sel = '', yo = centro, alc = VEINTE, casa = false, margen = { top: 40, bottom: 190, left: 40, right: 84 }; const vistos = { set: new Set() };

@@ -1,11 +1,12 @@
-// El plano de Madrid. Las calles están dentro de la app (carpeta plano/) y se dibujan en un lienzo normal: sin tarjeta gráfica, sin servidores de fuera y también sin cobertura.
+// El plano de la ciudad. Las calles están dentro de la app (carpeta plano/) y se dibujan en un lienzo normal: sin tarjeta gráfica, sin servidores de fuera y también sin cobertura.
 import * as L from '../lib/leaflet.mjs';
+import { CIU } from './ciudad.js';
 const N64 = new Uint8Array(128); [...'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_'].forEach((c, i) => { N64[c.charCodeAt(0)] = i; });
 // cada camino es una lista de pasos cortos; un espacio separa un camino del siguiente
 function caminos(s) { const R = []; let i = 0; const n = s.length; while (i < n) { const P = []; let x = 0, y = 0, k = 0; while (i < n && s.charCodeAt(i) !== 32) { let v = 0, b = 0, d; do { d = N64[s.charCodeAt(i++)]; v |= (d & 31) << b; b += 5; } while (d & 32); v = v & 1 ? -(v + 1) / 2 : v / 2; if (k++ & 1) { y += v; P.push(x, y); } else x += v; } R.push(P); i++; } return R; }
 const trazo = s => { const p = new Path2D(); for (const P of caminos(s)) { p.moveTo(P[0], P[1]); for (let i = 2; i < P.length; i += 2) p.lineTo(P[i], P[i + 1]); } return p; }; // sin closePath: al rellenar se cierra solo, y llamarlo miles de veces congelaba el mapa
 
-const DIR = 'plano/', FIN = 14, vivas = new Map(); let INDICE = null, fallos = 0; export const fallan = () => fallos;
+const DIR = CIU.plano, FIN = 14, vivas = new Map(); let INDICE = null, fallos = 0; export const fallan = () => fallos;
 const baja = u => fetch(DIR + u).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
 export const prepara = () => baja('indice.json').then(j => { INDICE = Object.fromEntries(Object.entries(j).map(([z, a]) => [z, new Set(a)])); });
 // el trozo más detallado que tenemos para ese hueco: si no hay, el de más arriba

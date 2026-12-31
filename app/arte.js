@@ -1,5 +1,6 @@
 // Iconos: cada dibujo es un símbolo de index.html dentro de un cuadrado de color. El color dice a qué canal pertenece.
 import { CANALES } from './textos.js';
+import { CIU } from './ciudad.js';
 const ICO = { cafes: 'taza', dulces: 'dulce', comer: 'comida', rapido: 'bocata', mercados: 'mercado', copas: 'copa', museos: 'museo', planes: 'entrada', fotos: 'sitio', belleza: 'labial', nuevo: 'c-nuevo', fuego: 'viral', limitada: 'chispa', dos: 'c-dos', lluvia: 'c-lluvia', gratis: 'c-gratis', reloj2: 'c-reloj2', barrios: 'pin', cafeteros: 'taza', compras: 'bolsas', dorada: 'chispa', frikis: 'friki', golosos: 'dulce', listos: 'estrella', noche: 'copa', primera: 'ruta', tapas: 'comida', tres: 'ruta' };
 export const im3 = (n, c = '') => `<span class="q ${c}" aria-hidden="true"><svg class="i"><use href="#i-${ICO[n] || n}"/></svg></span>`;
 const CN = CANALES.filter(c => c.id !== 'U'); export const canalDe = t => CN.findIndex(c => c.t?.includes(t));
@@ -14,6 +15,8 @@ const PIPS = new Set(['calma', 'habla', 'blink', 'feliz', 'hola', 'mapa', 'movil
 export const pip = (pose = 'calma', c = '', alt = '') => `<span class="mun pip ${c}">${pose === 'calma' ? foto('pip-calma', alt) + foto('pip-habla', '', 'hab') + foto('pip-blink', '', 'gui') : foto(PIPS.has(pose) ? 'pip-' + pose : 't-' + pose, alt)}</span>`;
 export const nuska = (pose = 'calma', c = '', alt = '') => `<span class="mun nus ${c}">${foto('nus-' + pose, alt)}${pose === 'calma' ? foto('nus-habla', '', 'hab') : ''}</span>`;
 const TAM = { pip: [420, 412], nus: [398, 520], t: [420, 400] };
-export const foto = (n, alt = '', c = '') => { const [w, h] = TAM[n.split('-')[0]]; return `<img class="${c}" src="app/img/p/${n}.webp" alt="${alt}" width="${w}" height="${h}" decoding="async">`; };
+// Pip lleva la ropa de cada ciudad; Nuska es la misma en todas
+export const DE = n => /^(?:a-)?(?:pip|t)-/.test(n) ? CIU.pip : 'p';
+export const foto = (n, alt = '', c = '') => { const [w, h] = TAM[n.split('-')[0]]; return `<img class="${c}" src="app/img/${DE(n)}/${n}.webp" alt="${alt}" width="${w}" height="${h}" decoding="async">`; };
 export const TRAMOS = [0, 20, 40, 60, 75];
 export const tramo = n => TRAMOS.filter(x => n >= x).length - 1;

@@ -3,6 +3,9 @@
 const { chromium } = require('playwright');
 const URL0 = process.argv[2] || 'http://127.0.0.1:8767/', NADA = /No tengo nada|Nemam ništa/, FALLO = /undefined|NaN|\bde el\b|\ba el\b|\.\./;
 const P = [
+  // con una alergia no se recomienda ningún plato: se dice que hay que preguntar en el sitio
+  ['es', [['soy alérgico al marisco, ¿dónde ceno?', /alerg|sitio/i, /viralómetro|a \d+ min andando/], ['tengo alergia a los frutos secos', /alerg|sitio/i, /viralómetro|a \d+ min andando/]]],
+  ['hr', [['alergična sam na plodove mora, gdje večerati', /alergi/i, /viralometr|\d+ min pješice/], ['imam alergiju na orašaste plodove', /alergi/i, /viralometr|\d+ min pješice/]]],
   // la ruta con preguntas: pregunta lo que falta y al final la monta donde y cuando han dicho
   ['es', [['mañana quiero desayunar e ir de shopping cerca de tribunal', /Qué desayuno os apetece/], ['churros con chocolate', /Qué queréis comprar/], ['ropa y vintage', /Para quién/], ['para los dos', /Cuánto rato/], ['un par de horas', /ruta de [2345] paradas para el /]]],
   ['hr', [['sutra želim doručkovati i ići u shopping blizu stanice Tribunal', /Kakav doručak/], ['svejedno', /Što želite kupiti/], ['satovi', /Koliko vremena/], ['pola dana', /Složio sam rutu za /]]],
@@ -41,8 +44,8 @@ const P = [
 (async () => {
   const b = await chromium.launch(); let mal = 0, n = 0;
   await Promise.all(P.map(async ([lq, F]) => { const [l, con] = lq.split(' ');
-    const c = await b.newContext({ reducedMotion: 'reduce', viewport: { width: 390, height: 844 } }); await c.addInitScript(require('./sinpreguntas.cjs')); const p = await c.newPage(); p.on('pageerror', e => { mal++; console.log('ERROR', e.message); });
-    await p.goto(URL0 + '#pip'); await p.waitForSelector('#cq'); if (l === 'hr') { await p.click('[data-lang=hr]'); await p.waitForSelector('#cq'); }
+    const c = await b.newContext({ reducedMotion: 'reduce', viewport: { width: 390, height: 844 } }); await c.addInitScript(require('./sinpreguntas.cjs')); await c.addInitScript(l => localStorage.setItem('lon-lang', l), l); const p = await c.newPage(); p.on('pageerror', e => { mal++; console.log('ERROR', e.message); });
+    await p.goto(URL0 + '#pip'); await p.waitForSelector('#cq');
     if (con) { await p.click(`[data-con="${con}"]`); await p.waitForTimeout(150); }
     for (const [q, si, no] of F) {
       const a = await p.locator('#charla > li.yo').count(); await p.fill('#cq', q); await p.press('#cq', 'Enter'); await p.waitForFunction(a => document.querySelectorAll('#charla > li.yo').length > a && !document.querySelector('.pens'), a);

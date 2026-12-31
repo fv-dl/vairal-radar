@@ -1,6 +1,7 @@
 // Pip contra Nuska: cada uno propone un sitio de la lista que se está viendo. Pip tira a lo barato y divertido; Nuska, a lo elegante.
 const DE = { p: new Set(['callejera', 'pasteleria', 'helado', 'mercado', 'friki', 'gadgets', 'fotos', 'secreto', 'parque', 'vintage', 'streetwear', 'hamburguesa', 'asiatico', 'libros', 'cafe', 'pizza', 'montana', 'mirador']), n: new Set(['joyas', 'relojes', 'bolsas', 'perfume', 'belleza', 'restaurante', 'copas', 'museo', 'ropa', 'zapatos', 'experiencia', 'brunch', 'matcha', 'espanola', 'regalos', 'evento']) };
 export const deQuien = p => (p.pr >= 3 || (p.dif?.[0] ?? 0) >= 3 || (DE.n.has(p.t) && !(p.pr === 1))) ? 'n' : 'p';
+import { DE as DE_ } from './arte.js';
 export function elige(L, q, { abierto, gusto, visto, vuelta = 0, menos }) {
   const nota = p => (p.esp?.[0] ?? 1) * 16 + (p.vx ?? 26) * 0.22 + (abierto(p) ? 26 : 0) + (gusto?.(p) || 0) - (visto(p.id) ? 40 : 0) - Math.min(40, p.m / 90) + (DE[q].has(p.t) ? 14 : 0) + (q === 'n' ? (p.pr >= 3 ? 18 : p.pr === 1 ? -18 : 0) + ((p.dif?.[0] ?? 0) >= 3 ? 8 : 0) : (p.pr >= 3 ? -24 : p.pr === 1 ? 12 : 0));
   const Y = L.filter(p => p.id !== menos).map(p => [nota(p), p]).sort((a, b) => b[0] - a[0]); return Y.length ? Y[vuelta % Math.min(Y.length, 12)][1] : null;
@@ -9,12 +10,12 @@ export function elige(L, q, { abierto, gusto, visto, vuelta = 0, menos }) {
 // Cada movimiento es una tira de fotogramas del mismo muñeco. Con otro traje no hay tira y Pip da saltitos.
 const quieto = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const TIRA = { 'pip-anda': 8, 'pip-saluda': 4, 'pip-vuelta': 12, 'pip-vuela': 4, 'nus-anda': 8, 'nus-saluda': 3, 'nus-gafas': 4, 'nus-vuelta': 12 }, traidas = {};
-const trae = n => traidas[n] ||= (() => { const i = new Image(); i.src = `app/img/p/a-${n}.webp`; return i.decode().then(() => n, e => { delete traidas[n]; throw e; }); })();
+const trae = n => traidas[n] ||= (() => { const i = new Image(); i.src = `app/img/${DE_('a-' + n)}/a-${n}.webp`; return i.decode().then(() => n, e => { delete traidas[n]; throw e; }); })();
 const quien = e => e.classList.contains('nus') ? 'nus' : 'pip', conTira = e => quien(e) === 'nus' ? !!e.querySelector('[src*="nus-calma"], [src*="nus-bolsas"]') : !!e.querySelector('[src*="/pip-"]');
 // F: orden de los fotogramas. ms: lo que dura cada uno
 async function tira(e, n, F, ms, { espejo, veces = 1 } = {}) {
   if (!e || quieto() || !conTira(e)) return; const yo = e.turno = (e.turno || 0) + 1, t0 = performance.now(), k = `${quien(e)}-${n}`, N = TIRA[k], total = F.length * ms * veces; try { await trae(k); } catch { return; } const queda = total - (performance.now() - t0); if (!e.isConnected || e.turno !== yo || queda < ms) return;
-  const c = document.createElement('span'), i = new Image(); i.src = `app/img/p/a-${k}.webp`; await i.decode().catch(() => {}); if (!e.isConnected || e.turno !== yo) return; e.querySelector('.an')?.remove(); c.className = 'an'; i.alt = ''; i.style.width = N * 100 + '%'; if (espejo) c.style.transform = 'scaleX(-1)'; c.append(i); e.append(c); e.classList.add('mov');
+  const c = document.createElement('span'), i = new Image(); i.src = `app/img/${DE_('a-' + k)}/a-${k}.webp`; await i.decode().catch(() => {}); if (!e.isConnected || e.turno !== yo) return; e.querySelector('.an')?.remove(); c.className = 'an'; i.alt = ''; i.style.width = N * 100 + '%'; if (espejo) c.style.transform = 'scaleX(-1)'; c.append(i); e.append(c); e.classList.add('mov');
   const K = F.map((f, j) => ({ transform: `translateX(${-f / N * 100}%)`, offset: j / F.length, easing: 'steps(1, end)' })); K.push({ transform: `translateX(${-F.at(-1) / N * 100}%)`, offset: 1 });
   try { await i.animate(K, { duration: F.length * ms, iterations: Math.max(0.1, queda / (F.length * ms)) }).finished; } catch {} if (c.isConnected) c.remove(); if (e.turno === yo) e.classList.remove('mov');
 }

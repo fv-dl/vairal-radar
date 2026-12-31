@@ -1,5 +1,6 @@
-// Horarios y fechas, siempre en hora de Madrid
-const FMT = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
+// Horarios y fechas, siempre en la hora de la ciudad
+import { CIU } from './ciudad.js';
+const FMT = new Intl.DateTimeFormat('en-CA', { timeZone: CIU.tz, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
 const prueba = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) && new URLSearchParams(location.search).get('ahora'); // solo para pruebas: ?ahora=2027-01-06T12:00
 export function ahora() {
   let f, h, m;
@@ -17,9 +18,9 @@ export function tramos(s) {
   return s.split(',').map(x => { const [a, b] = x.trim().split('-').map(aMin); return [a, b <= a ? b + 1440 : b]; });
 }
 const hh = m => { m %= 1440; return `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`; };
-// Festivos: { fecha: nombre }. En los tres grandes las tiendas cierran salvo que se sepa otra cosa (p.hx)
+// Festivos: { fecha: nombre }. En los grandes las tiendas cierran salvo que se sepa otra cosa (p.hx)
 let FEST = {}; export const ponFestivos = f => { FEST = f || {}; };
-const grande = f => /-(01-01|01-06|12-25)$/.test(f) && !!FEST[f];
+const grande = f => CIU.cierran.test(f) && !!FEST[f];
 // Horario de un día concreto, contando los días especiales
 export const deDia = (p, f) => p.hx?.[f] ?? p.h?.[diaDe(f)];
 // Estado de un sitio ahora: {e:'abierto'|'pronto'|'cerrado'|'siempre'|'nose', hasta, abre, en}

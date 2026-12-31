@@ -1,2 +1,2 @@
-// Para las pruebas que no van del cuestionario del principio: deja dicho que ya se ha saltado
-module.exports = () => { try { const m = JSON.parse(localStorage.getItem('vr-mad') || '{}') || {}; if (!m.pf) { m.pf = { no: 1 }; localStorage.setItem('vr-mad', JSON.stringify(m)); } } catch {} };
+// Para las pruebas que no van del cuestionario del principio: deja dicho que ya se ha saltado, y que la página está en español y en Madrid si la prueba no pide otra cosa
+module.exports = () => { try { if (!localStorage.getItem('lon-lang')) localStorage.setItem('lon-lang', 'es'); if (!localStorage.getItem('vr-ciudad')) localStorage.setItem('vr-ciudad', 'madrid'); const m = JSON.parse(localStorage.getItem('vr-mad') || '{}') || {}; if (!m.pf) { m.pf = { no: 1 }; localStorage.setItem('vr-mad', JSON.stringify(m)); } } catch {} };
