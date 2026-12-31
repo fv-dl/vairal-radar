@@ -1,7 +1,7 @@
 // Prueba de la conversación con Pip: node herramientas/charla.cjs [url]
-// Cada grupo es una charla nueva: [idioma, [[frase, lo que debe salir, lo que no debe salir], ...]]
+// Cada grupo es una charla nueva: ['idioma n lon', [[frase, lo que debe salir, lo que no debe salir], ...]]. Con n habla Nuska y con lon es en Londres; si no, es Pip en Madrid. Con VER=1 se ven todas las respuestas y con SOLO=en, solo ese idioma
 const { chromium } = require('playwright');
-const URL0 = process.argv[2] || 'http://127.0.0.1:8767/', NADA = /No tengo nada|Nemam ništa/, FALLO = /undefined|NaN|\bde el\b|\ba el\b|\.\./;
+const URL0 = process.argv[2] || 'http://127.0.0.1:8767/', NADA = /No tengo nada|Nemam ništa|I don't have anything/, FALLO = /undefined|NaN|\bde el\b|\ba el\b|\.\./;
 const P = [
   // con una alergia no se recomienda ningún plato: se dice que hay que preguntar en el sitio
   ['es', [['soy alérgico al marisco, ¿dónde ceno?', /alerg|sitio/i, /viralómetro|a \d+ min andando/], ['tengo alergia a los frutos secos', /alerg|sitio/i, /viralómetro|a \d+ min andando/]]],
@@ -28,7 +28,7 @@ const P = [
   ['es n', [['un regalo elegante', /./], ['¿abre el Prado mañana?', /^Museo del Prado/], ['ropa de chica', /./], ['un sitio único', /./]]],
   ['es', [['¿se puede ir con niños al Prado?', /^Museo del Prado: la guía no lo dice/], ['un reloj antiguo para mi padre', /Reloj/], ['me duele la cabeza', /112/], ['dónde ver el atardecer', /./], ['mercadillos navideños', /Navid/], ['cenar mirando la ciudad', /./, /Mi Ciudad/]]],
   ['es', [['algo de Prada', /./, /^Museo del Prado/], ['dónde está la comisaría', /comisaría/], ['me queda una hora, un café', /./, /ruta de/], ['¿cuánto se tarda al Prado si tenemos una hora?', /^Museo del Prado/]]], ['hr', [['kako do Prada', /^Museo del Prado/], ['gdje je ljekarna', /112/], ['što nam preporučuješ za dva sata', /Što biste htjeli raditi/], ['složi odmah', /rutu/], ['za dva sata idemo na večeru', /./, /rutu/]]],
-  ['es', [['tenemos dos horas libres', /Qué os apetece hacer/], ['café y ropa', /./], ['hacedla ya', /ruta de [234] paradas/]]], ['hr', [['ima li negdje božićni sajam', /Navid/], ['najbolja tortilja', /tortill/], ['gdje gledati zalazak sunca', /./], ['imamo sat vremena', /Što biste htjeli raditi/], ['složi odmah', /rutu/]]],
+  ['es', [['tenemos dos horas libres', /Qué os apetece hacer/], ['café y ropa', /./], ['hacedla ya', /ruta de [234] paradas/]]], ['hr', [['ima li negdje božićni sajam', /Navid/], ['najbolja tortilja', /tortil[lj]/], ['gdje gledati zalazak sunca', /./], ['imamo sat vremena', /Što biste htjeli raditi/], ['složi odmah', /rutu/]]],
   ['es', [['¿abre el Prado el 31?', /^Museo del Prado.*31 de diciembre/], ['¿y mañana?', /^Museo del Prado/], ['¿cómo vamos al aeropuerto?', /aeropuerto|Barajas/i, /Prado/], ['cuánto es la propina', /propina/i], ['un bar de tapas', /./], ['¿podemos entrar al Prado gratis esta tarde?', /^Museo del Prado/], ['comer cerca del Prado', /andando de allí/], ['¿cuándo es la cabalgata de Reyes?', /5 de enero/]]],
   ['hr', [['radi li Kraljevska palača sutra?', /^Palacio Real/], ['složi mi rutu od 2 sata', /Što biste htjeli raditi/, /14:00/], ['gdje su božićna svjetla', /^Luces de Navidad/], ['kako do zračne luke?', /zračn/i], ['a sutra?', /./], ['restoran blizu Prada', /hoda odande/]]],
   ['hr n', [['muška odjeća', /./], ['je li teško rezervirati Caja de Cerillas', /^Caja de Cerillas/], ['zašto je Lhardy poseban', /^Lhardy/], ['nešto otmjeno za večeru', /./]]],
@@ -40,17 +40,37 @@ const P = [
   ['hr', [['složi mi rutu', /Što biste htjeli raditi/], ['muzej i kava', /Kada/], ['2.1.', /U kojem dijelu/], ['samo ne Sol', /U koje doba/], ['pola 12', /Koliko vremena|Složio sam rutu za 2. siječnja/], ['kraća', /^U redu, mijenjam/]]],
   ['hr', [['kava i muzej sutra u jedanaest i pol kod Santa Ane, složi rutu', /Koliko vremena/, /pol/], ['sat i pol', /Složio sam rutu/]]],
   ['hr', [['radi li Prado 2.1.?', /^Museo del Prado/], ['kada radi Prado drugog siječnja', /^Museo del Prado/], ['odjeća u Chueci', /./], ['u četvrti Salamanca', /./, /najsličnije|manje mjesta/]]],
+  // ---------- en inglés: una charla entera que acaba en ruta, preguntas a mitad, cambios y lo que no gusta ----------
+  ['en', [['hi', /^Hi, I'm Pip/], ['who are you?', /I'm Pip.*places in Madrid/, /London/], ['make me a route', /What do you fancy doing/], ['a coffee and then watches', /^When/], ['tomorrow at 11', /Which area/], ['is the Prado open tomorrow?', /^Museo del Prado\. Tomorrow/], ['near Tribunal station', /How long have you got/], ['3 hours', /route with [2-6] stops for/], ['shorter', /route with [1234] stops/], ['make it cheaper', /route with|can't make/], ['change the second one', /Open the route and tap/], ['what time is it?', /^It's \d\d:\d\d in Madrid/]]],
+  ['en', [['plan me an afternoon in Malasaña with vintage shops and something sweet', /Who for/], ['for both of us', /When|How long|What day/], ['tomorrow', /How long|route with/], ['just plan it', /route with/]]],
+  ['en', [['make me a route', /What do you fancy doing/], ["I don't want museums", /^When/], ['the day after tomorrow', /Which area/], ["I don't mind", /How long|What time|route with/], ['better in the afternoon', /change it.*route with/], ['in Chueca instead', /change it.*route with/]]],
+  ['en', [['make me a route', /What do you fancy doing/], ['I want to buy trainers and have a coffee', /^When/], ['Saturday morning', /Which area/], ['near Gran Vía', /Who for/, /What do you want to buy/], ['for him', /How long|route with/], ['a couple of hours', /route with/], ['another route', /route with/]]],
+  ['en', [['make me a route', /What do you fancy doing/], ['forget it', /^Okay, no route/], ['cheap dinner in La Latina tonight', /./], ['another one', /./], ['is it open tomorrow?', /Tomorrow/, /yo iría|For tomorrow/], ['how much is it?', /./], ['do I need to book?', /./, /What do you fancy/], ['how do I get there?', / is at /], ['tell me more', /./]]],
+  ['en', [['a quiet café to read', /./], ['cheaper', /./], ['a coffee near Sol', /./], ['compare the first two', /I'd pick/], ["I hate sushi", /^(OK|Got it|Noted)/], ['thank you', /./, /nothing for/], ['bye', /^Bye/]]],
+  // con una alergia no se recomienda ningún plato ni ningún sitio
+  ['en', [["I'm allergic to nuts, where can I eat?", /allergy.*ask the place/i, /I'd go to|My favourite|Make a note of/], ['I have a shellfish allergy', /allergy.*ask the place/i, /I'd go to|My favourite|Make a note of/], ["dinner tonight, I can't eat gluten because I'm coeliac and allergic", /allergy.*ask the place/i, /I'd go to|My favourite/]]],
+  ['en lon', [["my girlfriend is allergic to peanuts, where can we have dinner?", /allergy.*ask the place/i, /I'd go to|My favourite|Make a note of/], ['best burger in Soho', /./, /undefined/], ["I'm lactose intolerant, what should I order?", /allergy.*ask the place/i, /Order the|I'd go to/]]],
+  // ---------- Londres: lo de cada ciudad es de esa ciudad ----------
+  ['en lon', [['who are you', /I'm Pip.*places in London/, /Madrid/], ['what time does the tube close?', /5:30 to midnight.*Fridays and Saturdays.*tfl\.gov\.uk/, /1:30/], ['how do I pay for the tube?', /bank card or phone/], ['how do I get to Heathrow?', /Piccadilly line/, /Barajas/], ['how do we get to Gatwick?', /Victoria/], ['do you have to tip?', /12\.5%/], ['can I drink the tap water?', /London/], ['what plug do I need?', /type G/], ['where can I leave my luggage?', /left luggage/i], ['can I get the VAT back?', /2021/], ['where is the nearest toilet?', /Museums and galleries/], ['do places take cards?', /cash/], ['where can I park?', /£18/, /€/], ['my phone was stolen', /999/], ['I need a doctor', /111/], ['is 6 January a bank holiday?', /isn't a public holiday in London/, /Epiphany|Reyes/], ['is 1 January a bank holiday?', /New Year/], ['what time is it?', /in London/]]],
+  ['es lon', [['quién eres', /sitios comprobados en Londres/, /Madrid/], ['a qué hora cierra el metro', /5:30 a medianoche.*tfl\.gov\.uk/, /1:30/], ['cómo vamos al aeropuerto', /Heathrow/, /Barajas/], ['hay que dejar propina', /12,5/], ['qué enchufe necesito', /adaptador/], ['dónde dejamos las maletas', /consigna/], ['me devuelven el IVA', /2021/], ['me han robado el móvil', /999/], ['necesito un médico', /111/], ['a qué hora cierra el parque', /./, /Retiro/], ['qué hora es', /^En Londres son las/], ['el 6 de enero es festivo', /no es festivo en Londres/]]],
+  ['hr lon', [['tko si', /u Londonu/, /Madrid/], ['kada zatvara podzemna', /5:30 do ponoći/], ['kako do zračne luke', /Heathrow/], ['treba li ostaviti napojnicu', /12,5/], ['ukrali su mi mobitel', /999/], ['koliko je sati', /U Londonu je/]]],
+  // la cena sin hora es la de esta noche, a la hora en que se cena en cada ciudad
+  ['en lon', [['dinner in Covent Garden', /./, /Not much is open|Kanada-Ya Covent Garden. Ramen/], ['make me a route', /What do you fancy doing/], ['shopping for watches then dinner', /^When/], ['tomorrow afternoon', /Which area/], ['Mayfair', /Who for|How long/], ['just do it', /route with/]]],
+  ['en n lon', [['who are you', /Nuska, the squirrel.*London/], ['dinner for two in Mayfair', /^(I'd choose|My favourite is|With class)/], ['somewhere cheaper', /./], ['plan us a day in Greenwich', /What do you fancy|When/], ['forget it', /no route/], ['clothes in Covent Garden', /./, /Kanada/], ['a museum in South Kensington', /Museum|War Rooms|V&A/, /Supernova/]]],
 ];
 (async () => {
   const b = await chromium.launch(); let mal = 0, n = 0;
-  await Promise.all(P.map(async ([lq, F]) => { const [l, con] = lq.split(' ');
-    const c = await b.newContext({ reducedMotion: 'reduce', viewport: { width: 390, height: 844 } }); await c.addInitScript(require('./sinpreguntas.cjs')); await c.addInitScript(l => localStorage.setItem('lon-lang', l), l); const p = await c.newPage(); p.on('pageerror', e => { mal++; console.log('ERROR', e.message); });
-    await p.goto(URL0 + '#pip'); await p.waitForSelector('#cq');
+  const uno = async ([lq, F]) => { const [l, ...Y] = lq.split(' '), con = Y.find(x => x !== 'lon'), lon = Y.includes('lon');
+    const c = await b.newContext({ reducedMotion: 'reduce', viewport: { width: 390, height: 844 } }); await c.addInitScript(require('./sinpreguntas.cjs')); await c.addInitScript(([l, lon]) => { localStorage.setItem('lon-lang', l); if (lon) localStorage.setItem('vr-ciudad', 'londres'); }, [l, lon]); const p = await c.newPage(); p.on('pageerror', e => { mal++; console.log('ERROR', e.message); });
+    await p.goto(URL0 + (l === 'en' || lon ? '?ahora=2026-12-29T12:00' : '') + '#pip'); // en inglés y en Londres, siempre a la misma hora, para que lo abierto no cambie la prueba
+    await p.waitForSelector('#cq');
     if (con) { await p.click(`[data-con="${con}"]`); await p.waitForTimeout(150); }
     for (const [q, si, no] of F) {
       const a = await p.locator('#charla > li.yo').count(); await p.fill('#cq', q); await p.press('#cq', 'Enter'); await p.waitForFunction(a => document.querySelectorAll('#charla > li.yo').length > a && !document.querySelector('.pens'), a);
       const r = await p.locator('#charla > li:last-child p').first().textContent(); n++; if (!si.test(r) || no?.test(r) || NADA.test(r) || FALLO.test(r)) { mal++; console.log(`MAL [${lq}] ${q}\n    ${r}`); } if (process.env.VER) console.log(`[${lq}] ${q}\n    ${r}`);
     } await c.close();
-  }));
+  };
+  // de ocho en ocho: con todas las charlas a la vez el ordenador no da abasto y alguna caduca
+  const Q = P.filter(x => !process.env.SOLO || x[0].startsWith(process.env.SOLO)); await Promise.all(Array.from({ length: 8 }, async () => { while (Q.length) { const g = Q.shift(); try { await uno(g); } catch (e) { mal++; console.log(`FALLA [${g[0]}] ${g[1][0][0]}: ${e.message.split('\n')[0]}`); } } }));
   await b.close(); console.log(mal ? `Fallos: ${mal} de ${n}` : `Todo bien: ${n} frases`); process.exit(mal ? 1 : 0);
 })();

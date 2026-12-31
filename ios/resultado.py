@@ -45,8 +45,12 @@ fallos = {}
 for linea, paso, dice in re.findall(r'(?:\.swift|<unknown>):(\d+): error: -\[\S+ (\w+)\] : (.*)', prueba):
     fallos.setdefault(paso, []).append('línea %s: %s' % (linea, dice))
 
-bien = [p for p, como, _ in pasos if como == 'passed']
-tabla = '\n'.join('%s %s (%s s)' % ({'passed': 'bien', 'failed': 'MAL', 'skipped': 'saltada'}[como], p, round(float(s))) for p, como, s in pasos)
-avisa('iOS: %d de %d pruebas bien' % (len(bien), len(pasos)), tabla or 'Las pruebas no han arrancado\n' + prueba[-1500:])
+# El simulador a veces no arranca a tiempo: cada prueba que falla se repite una vez, y aquí se dice cuál ha necesitado repetirse
+veces = {}
+for p, como, s in pasos:
+    veces.setdefault(p, []).append((como, round(float(s))))
+bien = [p for p, v in veces.items() if v[-1][0] == 'passed']
+tabla = '\n'.join('%s %s (%s s)%s' % ({'passed': 'bien', 'failed': 'MAL', 'skipped': 'saltada'}[v[-1][0]], p, v[-1][1], ', a la segunda' if len(v) > 1 and v[-1][0] == 'passed' else '') for p, v in veces.items())
+avisa('iOS: %d de %d pruebas bien' % (len(bien), len(veces)), tabla or 'Las pruebas no han arrancado\n' + prueba[-1500:])
 for paso, dicen in list(fallos.items())[:7]:
     avisa('iOS: falla ' + paso, '\n'.join(sin_repetir(dicen)))

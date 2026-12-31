@@ -27,33 +27,27 @@ final class Recorrido: XCTestCase {
         abre()
         eligeComer()
         toca("Mapa")
-        let primera = try espera(12, hasta: { try self.tarjeta() })
-        foto("2 mapa, primera tarjeta")
-        guard var actual = primera else { return XCTFail("El mapa no enseña ninguna tarjeta abajo") }
-        XCTAssertTrue(sitio(actual).isHittable, "La primera tarjeta no se puede tocar: \(actual)")
-        var vistas = [actual]
+        guard let fila = try espera(20, hasta: { try self.fila() }) else { return XCTFail("El mapa no enseña ninguna tarjeta abajo") }
+        RunLoop.current.run(until: Date().addingTimeInterval(2)) // el mapa termina de encajar
+        // La app cuenta por dónde va la fila («3 de 103») a partir de lo que se ha deslizado de verdad, y la foto dice si se ve otra cosa.
+        // Los marcos de VoiceOver no valen para esto: WebKit no los mueve cuando se desliza una fila de dentro de la página
+        guard var van = try cuenta() else { return XCTFail("No se ve por qué tarjeta va") }
+        XCTAssertEqual(van.0, 1, "La fila no empieza por la primera")
+        var antes = recorte(fila)
         for vez in 1...6 {
             // Unas veces rápido y otras despacio, como lo haría una persona
-            if vez % 2 == 1 { sitio(actual).swipeLeft() } else { arrastra(sitio(actual)) }
-            let antes = actual
-            let cambio = try espera(5, hasta: { () -> String? in
-                let t = try self.tarjeta()
-                return t == antes ? nil : t
-            })
-            foto("2 mapa, después de deslizar \(vez)")
-            guard let nueva = cambio else { return XCTFail("Al deslizar por vez \(vez) la tarjeta no cambia. Sigue: \(antes)") }
-            XCTAssertTrue(sitio(nueva).isHittable, "La tarjeta nueva no se puede tocar: \(nueva)")
-            XCTAssertFalse(sitio(antes).isHittable, "La tarjeta anterior sigue en medio: \(antes)")
-            XCTAssertFalse(vistas.contains(nueva), "Ha vuelto a salir una tarjeta que ya había pasado: \(nueva)")
-            vistas.append(nueva)
-            actual = nueva
+            desliza(fila, derecha: false, rapido: vez % 2 == 1)
+            guard let c = try espera(6, hasta: { () -> (Int, Int)? in try self.cuenta().flatMap { $0.0 > van.0 ? $0 : nil } }) else { return XCTFail("Al deslizar por vez \(vez) la tarjeta no cambia. Sigue en \(van)") }
+            RunLoop.current.run(until: Date().addingTimeInterval(0.8))
+            let ahora = recorte(fila)
+            XCTAssertGreaterThan(distintos(antes, ahora), 0.02, "Al deslizar por vez \(vez) se ve la misma tarjeta")
+            van = c
+            antes = ahora
         }
-        sitio(actual).swipeRight()
-        let atras = try espera(5, hasta: { () -> String? in
-            let t = try self.tarjeta()
-            return t == actual ? nil : t
-        })
-        XCTAssertEqual(atras, vistas[vistas.count - 2], "Al deslizar hacia la derecha no vuelve la tarjeta anterior")
+        XCTAssertGreaterThanOrEqual(van.0, 7, "Seis veces deslizando y solo va por la \(van.0)")
+        desliza(fila, derecha: true, rapido: true)
+        XCTAssertNotNil(try espera(6, hasta: { try self.cuenta().flatMap { $0.0 < van.0 ? $0 : nil } }), "Al deslizar hacia la derecha no vuelve la anterior")
+        foto("2 mapa, después de deslizar")
     }
 
     @MainActor func testLaFichaSeAbreYSeCierra() throws {
@@ -69,7 +63,7 @@ final class Recorrido: XCTestCase {
         // Y también deslizando desde el borde, como en cualquier app
         sitio(primero).tap()
         XCTAssertTrue(llegar.waitForExistence(timeout: 10), "La ficha no se abre la segunda vez")
-        let borde = app.coordinate(withNormalizedOffset: CGVector(dx: 0.005, dy: 0.5)), lejos = app.coordinate(withNormalizedOffset: CGVector(dx: 0.9, dy: 0.5))
+        let borde = app.coordinate(withNormalizedOffset: CGVector(dx: 0.01, dy: 0.5)), lejos = app.coordinate(withNormalizedOffset: CGVector(dx: 0.8, dy: 0.5))
         borde.press(forDuration: 0.05, thenDragTo: lejos)
         XCTAssertTrue(seVa(llegar), "La ficha no se cierra al deslizar desde el borde")
         foto("3 lista después de volver")
@@ -178,9 +172,47 @@ final class Recorrido: XCTestCase {
         web.buttons.matching(NSPredicate(format: "label == %@", nombre)).firstMatch
     }
 
-    @MainActor private func arrastra(_ e: XCUIElement) {
-        let desde = e.coordinate(withNormalizedOffset: CGVector(dx: 0.85, dy: 0.5)), hasta = e.coordinate(withNormalizedOffset: CGVector(dx: 0.05, dy: 0.45))
-        desde.press(forDuration: 0.05, thenDragTo: hasta)
+    /// Desliza sobre un trozo de la pantalla, no sobre un elemento
+    @MainActor private func desliza(_ r: CGRect, derecha: Bool, rapido: Bool) {
+        let p = app.frame
+        let a = app.coordinate(withNormalizedOffset: CGVector(dx: 0.8, dy: r.midY / p.height)), b = app.coordinate(withNormalizedOffset: CGVector(dx: 0.2, dy: r.midY / p.height))
+        (derecha ? b : a).press(forDuration: 0.05, thenDragTo: derecha ? a : b, withVelocity: rapido ? .fast : .slow, thenHoldForDuration: rapido ? 0 : 0.1)
+    }
+
+    /// El trozo de pantalla de la fila de tarjetas, donde sale la primera
+    @MainActor private func fila() throws -> CGRect? {
+        let p = app.frame
+        for s in try todo() where s.elementType == .button && s.label.contains("min a pie") {
+            if s.frame.minX >= 0, s.frame.minX < p.width / 2, s.frame.midY > p.midY { return CGRect(x: 0, y: s.frame.minY, width: p.width, height: s.frame.height) }
+        }
+        return nil
+    }
+
+    /// «3 de 103»: por cuál va y cuántas hay
+    @MainActor private func cuenta() throws -> (Int, Int)? {
+        for s in try todo() {
+            let n = s.label.components(separatedBy: " de ").compactMap { Int($0) }
+            if n.count == 2, s.label == "\(n[0]) de \(n[1])" { return (n[0], n[1]) }
+        }
+        return nil
+    }
+
+    /// Los puntos de un trozo de la pantalla, en gris y en pequeño
+    @MainActor private func recorte(_ r: CGRect) -> [UInt8] {
+        let foto = app.screenshot().image, k = foto.scale, w = 120, h = 40
+        guard let c = foto.cgImage?.cropping(to: CGRect(x: r.minX * k, y: r.minY * k, width: r.width * k, height: r.height * k)) else { return [] }
+        var puntos = [UInt8](repeating: 0, count: w * h)
+        puntos.withUnsafeMutableBytes { b in
+            let t = CGContext(data: b.baseAddress, width: w, height: h, bitsPerComponent: 8, bytesPerRow: w, space: CGColorSpaceCreateDeviceGray(), bitmapInfo: CGImageAlphaInfo.none.rawValue)
+            t?.draw(c, in: CGRect(x: 0, y: 0, width: w, height: h))
+        }
+        return puntos
+    }
+
+    /// Qué parte de los puntos ha cambiado, de 0 a 1
+    private func distintos(_ a: [UInt8], _ b: [UInt8]) -> Double {
+        guard a.count == b.count, !a.isEmpty else { return 0 }
+        return Double(zip(a, b).filter { abs(Int($0) - Int($1)) > 40 }.count) / Double(a.count)
     }
 
     /// Una foto de lo que hay en la página, de una sola vez: es mucho más rápido que preguntar elemento por elemento
@@ -196,16 +228,6 @@ final class Recorrido: XCTestCase {
     /// Los sitios de la pantalla, por su nombre completo. Los de cerca dicen siempre cuántos minutos hay a pie
     @MainActor private func sitios() throws -> [String] {
         try todo().filter { $0.elementType == .button && $0.label.contains("min a pie") }.map { $0.label }
-    }
-
-    /// La tarjeta que se ve abajo en el mapa: la que empieza en el lado izquierdo de la pantalla
-    @MainActor private func tarjeta() throws -> String? {
-        let pantalla = app.frame
-        let abajo = CGRect(x: -4, y: pantalla.midY, width: pantalla.width / 2, height: pantalla.height / 2)
-        for s in try todo() where s.elementType == .button && s.label.contains("min a pie") {
-            if abajo.contains(CGPoint(x: s.frame.minX, y: s.frame.midY)) { return s.label }
-        }
-        return nil
     }
 
     @MainActor private func textos() throws -> [String] {

@@ -13,6 +13,7 @@ final class Navegador: NSObject, ObservableObject {
     private let puente = Puente()
     private var limite: Task<Void, Never>?
     private var bajadas: [ObjectIdentifier: URL] = [:]
+    private var haVuelto = false
 
     override init() {
         let c = WKWebViewConfiguration()
@@ -40,7 +41,12 @@ final class Navegador: NSObject, ObservableObject {
         web.scrollView.backgroundColor = .clear
         web.scrollView.bounces = false
         web.scrollView.contentInsetAdjustmentBehavior = .never
-        web.allowsBackForwardNavigationGestures = true // deslizar desde el borde es «atrás», también dentro de la página
+        // Deslizar desde el borde es «atrás». El gesto de WebKit no salta con las pantallas que cambian dentro de la misma página
+        web.allowsBackForwardNavigationGestures = false
+        let borde = UIPanGestureRecognizer(target: self, action: #selector(desdeElBorde))
+        borde.maximumNumberOfTouches = 1
+        borde.delegate = self
+        web.addGestureRecognizer(borde)
         web.allowsLinkPreview = false
         #if DEBUG
         web.isInspectable = true
@@ -58,6 +64,15 @@ final class Navegador: NSObject, ObservableObject {
         if web.url == nil { web.load(URLRequest(url: URL(string: Direcciones.dentro)!)) } else { web.reload() }
     }
 
+    @objc private func desdeElBorde(_ g: UIPanGestureRecognizer) {
+        if g.state == .began { haVuelto = false }
+        guard !haVuelto, g.state == .changed || g.state == .ended else { return }
+        let d = g.translation(in: web)
+        guard d.x > 70, d.x > abs(d.y) * 1.5 else { return }
+        haVuelto = true // una vez por gesto
+        web.evaluateJavaScript("history.back()", completionHandler: nil)
+    }
+
     private func abreFuera(_ url: URL) {
         guard let destino = URL(string: Direcciones.haciaFuera(url.absoluteString)),
               ["https", "http", "tel", "mailto", "maps"].contains(destino.scheme?.lowercased() ?? "") else { return }
@@ -69,6 +84,22 @@ final class Navegador: NSObject, ObservableObject {
         while let otra = arriba?.presentedViewController, !otra.isBeingDismissed { arriba = otra }
         arriba?.present(hoja, animated: true)
     }
+}
+
+// MARK: volver desde el borde
+
+extension Navegador: UIGestureRecognizerDelegate {
+    /// Solo cuenta si el dedo empieza pegado al borde izquierdo y hay una pantalla a la que volver
+    func gestureRecognizer(_ g: UIGestureRecognizer, shouldReceive touch: UITouch) -> Bool {
+        touch.location(in: web).x < 24 && web.canGoBack
+    }
+
+    func gestureRecognizerShouldBegin(_ g: UIGestureRecognizer) -> Bool {
+        guard let v = (g as? UIPanGestureRecognizer)?.velocity(in: web) else { return true }
+        return v.x > abs(v.y)
+    }
+
+    func gestureRecognizer(_ g: UIGestureRecognizer, shouldRecognizeSimultaneouslyWith otro: UIGestureRecognizer) -> Bool { true }
 }
 
 // MARK: qué se abre dentro y qué fuera

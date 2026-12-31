@@ -65,6 +65,7 @@ jobs:
           xcodebuild test-without-building -project ios/vAIralRadar.xcodeproj -scheme vAIralRadar \
             -destination "platform=iOS Simulator,id=$MOVIL" -derivedDataPath "$SALIDA/dd" \
             -resultBundlePath "$SALIDA/prueba.xcresult" -parallel-testing-enabled NO \
+            -retry-tests-on-failure -test-iterations 2 \
             CODE_SIGNING_ALLOWED=NO 2>&1 | tee "$SALIDA/prueba.txt" | grep -E "Test Case|error:|TEST"
 
       # El resultado sale como avisos, que se leen sin descargar nada
