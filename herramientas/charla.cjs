@@ -6,6 +6,9 @@ const P = [
   // con una alergia no se recomienda ningún plato: se dice que hay que preguntar en el sitio
   ['es', [['soy alérgico al marisco, ¿dónde ceno?', /alerg|sitio/i, /viralómetro|a \d+ min andando/], ['tengo alergia a los frutos secos', /alerg|sitio/i, /viralómetro|a \d+ min andando/]]],
   ['hr', [['alergična sam na plodove mora, gdje večerati', /alergi/i, /viralometr|\d+ min pješice/], ['imam alergiju na orašaste plodove', /alergi/i, /viralometr|\d+ min pješice/]]],
+  // lo que no se quiere, dicho de otra manera
+  ['es', [['no quiero ir a un museo', /./, /[Mm]useo/], ['el queso no me gusta, algo para picar', /./, /[Qq]ueso|[Qq]uesería/]]],
+  ['hr', [['ne želim ići u muzej', /./, /[Mm]uzej|[Mm]useo/]]],
   // la ruta con preguntas: pregunta lo que falta y al final la monta donde y cuando han dicho
   ['es', [['mañana quiero desayunar e ir de shopping cerca de tribunal', /Qué desayuno os apetece/], ['churros con chocolate', /Qué queréis comprar/], ['ropa y vintage', /Para quién/], ['para los dos', /Cuánto rato/], ['un par de horas', /ruta de [2345] paradas para el /]]],
   ['hr', [['sutra želim doručkovati i ići u shopping blizu stanice Tribunal', /Kakav doručak/], ['svejedno', /Što želite kupiti/], ['satovi', /Koliko vremena/], ['pola dana', /Složio sam rutu za /]]],
