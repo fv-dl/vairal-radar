@@ -62,7 +62,7 @@ const P = [
   const b = await chromium.launch(); let mal = 0, n = 0;
   const uno = async ([lq, F]) => { const [l, ...Y] = lq.split(' '), con = Y.find(x => x !== 'lon'), lon = Y.includes('lon');
     const c = await b.newContext({ reducedMotion: 'reduce', viewport: { width: 390, height: 844 } }); await c.addInitScript(require('./sinpreguntas.cjs')); await c.addInitScript(([l, lon]) => { localStorage.setItem('lon-lang', l); if (lon) localStorage.setItem('vr-ciudad', 'londres'); }, [l, lon]); const p = await c.newPage(); p.on('pageerror', e => { mal++; console.log('ERROR', e.message); });
-    await p.goto(URL0 + (l === 'en' || lon ? '?ahora=2026-12-29T12:00' : '') + '#pip'); // en inglés y en Londres, siempre a la misma hora, para que lo abierto no cambie la prueba
+    await p.goto(URL0 + `?ahora=${process.env.HORA || '2026-12-29T12:00'}#pip`); // siempre a la misma hora, para que lo abierto no cambie la prueba. Con HORA=2026-12-31T14:30 se mira otra
     await p.waitForSelector('#cq');
     if (con) { await p.click(`[data-con="${con}"]`); await p.waitForTimeout(150); }
     for (const [q, si, no] of F) {
