@@ -74,7 +74,10 @@ export function prepara(sitios, li) {
   D.forEach(p => (p.bn + ' ' + p.bk0).split(' ').forEach(w => w.length > 3 && VOZ.add(w))); for (const f of DIC.keys()) if (!f.includes(' ') && f.length > 3) VOZ.add(f); for (const w of IGUAL.keys()) if (!w.includes(' ') && w.length > 3) VOZ.add(w);
 }
 const SUENAN = ['ckq', 'bv', 'gj', 'zsc', 'yi', 'mn']; // letras que se confunden al escribir de oído
+// como suena: «crosant», «matxa»
+const suen = new Map(), oido = w => { let x = suen.get(w); if (x === undefined) suen.set(w, x = w.replace(/tx|tch/g, 'ch').replace(/(.)\1/g, '$1').replace(/(^|[^cs])h/g, '$1')); return x; };
 function lejos(a, b, max) { // cuántas letras cambian
+  a = oido(a); b = oido(b);
   if (Math.abs(a.length - b.length) > max) return 9; let v = Array.from({ length: b.length + 1 }, (_, i) => i), u = null;
   for (let i = 1; i <= a.length; i++) { const w = [i]; for (let j = 1; j <= b.length; j++) { w[j] = Math.min(v[j] + 1, w[j - 1] + 1, v[j - 1] + (a[i - 1] === b[j - 1] ? 0 : SUENAN.some(x => x.includes(a[i - 1]) && x.includes(b[j - 1])) ? 0.4 : 1.3)); if (u && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) w[j] = Math.min(w[j], u[j - 2] + 1); } u = v; v = w; }
   return v[b.length];
@@ -98,7 +101,7 @@ export function entiende(crudo) {
     let n = 0; for (let k = Math.min(4, W.length - i); k > 0; k--) { const f = W.slice(i, i + k).join(' '), v = DIC.get(f); if (v && mete(v, f)) { n = k; break; } } if (n) { i += n; continue; }
     const w = W[i++], ma = MARCA.get(w) || MARCA.get(w + ' ' + W[i]); if (ma && !D.some(p => p.kn.includes(w))) { if (!MARCA.has(w)) r.pals.push(w, W[i++]); else r.pals.push(w); const [c] = Object.keys(ma); if (!r.f.k && !r.f.t) r.f[c] = ma[c]; continue; } if (VACIAS.has(w) || (w.length < 2 && W.length > 1)) continue; if (w.length < 4 || D.some(p => suena(p, w))) { r.pals.push(w); continue; }
     const max = w.length > 8 ? 2.3 : w.length > 6 ? 1.3 : 1.1; let mej = null, d0 = 9; for (const x of VOZ) { const d = lejos(w, x, max); if (d < d0 || (d === d0 && mej && x[0] === w[0] && mej[0] !== w[0])) { d0 = d; mej = x; } }
-    if (mej && d0 <= max) { r.cor.push(mej); const v = DIC.get(mej); if (!(v && mete(v, w))) r.pals.push(mej); } else r.pals.push(w);
+    if (mej && d0 <= max) { if (mej === 'kroasan' && LI === 0) mej = 'croissant'; r.cor.push(mej); const v = DIC.get(mej); if (!(v && mete(v, w))) r.pals.push(mej); } else r.pals.push(w);
   }
   if (r.pals.length && !r.f.k && !r.f.t) { const w = entero.match(/(^| )(comprar|comprarme|comprarnos|compro|compramos|kupiti|kupim|kupimo|kupujem|kupujemo)( |$)/); if (w && D.some(p => p.k === 'shop' && puntos(p, r.pals) > 22)) { r.f.k = 'g1'; r.trozos.push({ txt: w[2], v: { k: 'g1' } }); } } // «comprar zapatillas»: tiendas, no el bar del bocadillo zapatilla
   if (exacto) r.pals = W.filter(w => !VACIAS.has(w)); if (Q) { const v = Q.fin(r.f); if (v) { Object.assign(r.f, v); Q.T.forEach(txt => r.trozos.push({ txt, v: { w: v.w } })); } } if (r.f.w) r.f.A = true;
