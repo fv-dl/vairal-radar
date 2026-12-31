@@ -69,7 +69,7 @@ function sitio(p, F, C, e, v) {
 function ciudad(C) {
   const mio = x => mal.push(`${C.id}, ${x}`), avi = x => ojo.push(`${C.id}, ${x}`), D = lee(C.datos + '.json'), EN = lee(C.datos + '-en.json'); if (!D || !EN) return mio('faltan los datos o su inglés'); const S = D.sitios, ids = new Set();
   // Cabecera: fechas, festivos, avisos, zonas y metros
-  { const { sitios, ...cab } = D, e = x => mio('cabecera: ' + x); raro(cab, e); for (const k of Object.keys(cab)) if (!['primera', 'actualizado', 'festivos', 'avisos', 'zonas', 'metros'].includes(k)) e('campo desconocido ' + k); if (!FE(D.actualizado) || !FE(D.primera) || D.primera > D.actualizado) e('fechas');
+  { const { sitios, ...cab } = D, e = x => mio('cabecera: ' + x); raro(cab, e); for (const k of Object.keys(cab)) if (!['primera', 'actualizado', 'cifras', 'festivos', 'avisos', 'zonas', 'metros'].includes(k)) e('campo desconocido ' + k); if (!FE(D.actualizado) || !FE(D.primera) || D.primera > D.actualizado) e('fechas');
     for (const k of ['festivos', 'avisos']) { for (const [d, x] of Object.entries(D[k] || {})) if (!FE(d) || !dos2(x)) e(`${k}: ${d}`); else tri([...x, EN[k]?.[d]], `${k} ${d}`, e, avi); for (const d of Object.keys(EN[k] || {})) if (!D[k]?.[d]) e(`${k} ${d}: solo en inglés`); }
     for (const k of ['zonas', 'metros']) { const V = new Set(); for (const x of D[k] || []) { const [a, b] = C.caja; if (typeof x[0] !== 'string' || !x[0].trim() || !Number.isFinite(x[1]) || !Number.isFinite(x[2]) || x[1] < a[0] || x[1] > b[0] || x[2] < a[1] || x[2] > b[1] || k === 'zonas' && x[3] !== undefined && ![0, 1].includes(x[3])) e(`${k}: ${JSON.stringify(x)}`); if (V.has(x[0])) e(`${k}: ${x[0]} está dos veces`); V.add(x[0]); } } }
   for (const p of S) {

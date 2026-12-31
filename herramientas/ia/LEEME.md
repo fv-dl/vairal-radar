@@ -41,7 +41,7 @@ Se probó a adivinar la nota viral de un sitio sin mirar sus vídeos, con los 97
 | texto, tipo, precio, rasgos y edad | 0,25 a 0,28 | 17,5 |
 | receta elegida sin ver el examen | 0,30 (de 0,24 a 0,36) | 17,5 |
 
-No basta para dar una nota: no se enseña ninguna. Lo que se enseña son sitios parecidos con cifras de verdad y entre qué notas se mueve el 60 % central de los quince más parecidos. Con sitios que sí tienen nota, la suya cae en esa horquilla 58 de cada 100 veces. En Londres los sitios parecidos son de Madrid, porque allí no hay notas todavía, y hay que decirlo.
+No basta para dar una nota: no se enseña ninguna. Lo que se enseña son sitios parecidos con cifras de verdad y entre qué notas se mueve el 60 % central de los quince más parecidos. Con sitios que sí tienen nota, la suya cae en esa horquilla 59 de cada 100 veces. En Londres los sitios parecidos son de Madrid, porque allí no hay notas todavía, y hay que decirlo.
 
 El número de cuentas (`vc`) no se pudo usar: solo lo tienen los sitios sin nota.
 
@@ -55,12 +55,29 @@ Hace falta Python 3.11 o más con `numpy jax optax onnxruntime tokenizers wordfr
     python prepara.py               junta frases, plantillas y textos con los vectores del maestro
     python alumno.py a1 pasos=6000 d=128 ff=384
     python alumno.py b1 desde=a1.pkl pasos=5000 lr=1.5e-3 pr=3 q4=1 d=128 ff=384
-    python frases.py b1.pkl && python exporta.py b1.pkl 1
+    python alumno.py b2 desde=b1.pkl pasos=5000 lr=1.2e-3 pr=4 q4=1 semilla=2 d=128 ff=384
+    python frases.py b2.pkl && python exporta.py b2.pkl 1
     node ../ia.mjs
 
 `alumno.py` guarda cada mil pasos y dice cuánto acierta con las frases de ajuste. En cuatro núcleos compartidos tarda entre 20 y 35 minutos por vuelta. `ejes.npy` (los 128 ejes del maestro) se calcula una vez: si se borra, hay que empezar de cero o pasar `rota.py`.
 
-Para medir: `node mia.mjs prueba`, `node kapa.mjs prueba`, `node rechazo.mjs` y `node horquilla.mjs`. Las frases de `pruebas/` no entran nunca en el entrenamiento: `prepara.py` quita las iguales y las que comparten siete de cada diez palabras. No las uséis para decidir nada: para eso están las de `ajuste.tsv`.
+Para medir: `node mia.mjs prueba`, `node kapa.mjs prueba`, `node rechazo.mjs`, `node rasgos240.mjs` y `node horquilla.mjs`. Las frases de `pruebas/` no entran nunca en el entrenamiento: `prepara.py` quita las iguales y las que comparten siete de cada diez palabras. No las uséis para decidir nada: para eso están las de `ajuste.tsv`.
+
+## Cuánto acierta
+
+Con 150 peticiones que la red no ha visto (50 significados en tres idiomas). Las respuestas buenas las marcó, ficha por ficha, la misma IA que hizo la red, no una persona de fuera:
+
+| Motor | Uno bueno entre los cinco primeros | MRR |
+|---|---|---|
+| palabras (`busca.js`) | 0,79 | 0,71 |
+| motor anterior (`app/voz`) | 0,43 (0 en inglés) | 0,34 |
+| lector solo | 0,95 | 0,85 |
+| lector y rasgos, lo que usa Pip | 0,96 | 0,92 |
+| lector, rasgos y palabras | 0,97 | 0,90 |
+
+El peso del significado frente a los rasgos (`PESO` en `app/ia.js`) se eligió mirando las frases de ajuste y también el examen de 240, así que ese examen ya no es del todo ciego.
+
+En el examen de 240 frases en español y croata, los rasgos pasan de 0,638 a 0,724. Con las 156 frases que no se parecen a ninguna de entrenamiento, de 0,610 a 0,690.
 
 ## De dónde sale y con qué licencia
 

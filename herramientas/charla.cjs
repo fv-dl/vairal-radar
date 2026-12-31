@@ -40,6 +40,11 @@ const P = [
   ['hr', [['složi mi rutu', /Što biste htjeli raditi/], ['muzej i kava', /Kada/], ['2.1.', /U kojem dijelu/], ['samo ne Sol', /U koje doba/], ['pola 12', /Koliko vremena|Složio sam rutu za 2. siječnja/], ['kraća', /^U redu, mijenjam/]]],
   ['hr', [['kava i muzej sutra u jedanaest i pol kod Santa Ane, složi rutu', /Koliko vremena/, /pol/], ['sat i pol', /Složio sam rutu/]]],
   ['hr', [['radi li Prado 2.1.?', /^Museo del Prado/], ['kada radi Prado drugog siječnja', /^Museo del Prado/], ['odjeća u Chueci', /./], ['u četvrti Salamanca', /./, /najsličnije|manje mjesta/]]],
+  // lo que no va de la guía, y lo que no quieren
+  ['es', [['¿cuánto es 2+2?', /^Eso no lo sé/], ['¿cuál es la capital de Francia?', /^Eso no lo sé/], ['cuéntame un chiste', /^Eso no lo sé/], ['otro museo no', /./, /[Mm]useo/], ['¿es viral La Bobia?', /no está en la guía/], ['¿es viral San Fries?', /^San Fries tiene un \d+/], ['un cóctel', /./, /caña|La Dolores/], ['¿cuánto cuesta el billete de metro?', /1,50/]]],
+  ['hr', [['tko je predsjednik', /^To ne znam/], ['ispričaj mi vic', /^To ne znam/], ['ne još jedan muzej', /./, /[Mm]uzej|Museo/], ['večera ali ne sushi', /./, /[Ss]ushi/]]],
+  ['en', [['write me a poem', /^I don't know that/], ['metro ticket price', /1\.50/], ['who won the football?', /^I don't know that/]]],
+  ['en lon', [['what is the capital of France?', /^I don't know that/], ['not a pub, somewhere without alcohol', /./, /Lamb|pint|Drinks/], ['is Hamleys viral?', /isn't in the guide/]]],
   // ---------- en inglés: una charla entera que acaba en ruta, preguntas a mitad, cambios y lo que no gusta ----------
   ['en', [['hi', /^Hi, I'm Pip/], ['who are you?', /I'm Pip.*places in Madrid/, /London/], ['make me a route', /What do you fancy doing/], ['a coffee and then watches', /^When/], ['tomorrow at 11', /Which area/], ['is the Prado open tomorrow?', /^Museo del Prado\. Tomorrow/], ['near Tribunal station', /How long have you got/], ['3 hours', /route with [2-6] stops for/], ['shorter', /route with [1234] stops/], ['make it cheaper', /route with|can't make/], ['change the second one', /Open the route and tap/], ['what time is it?', /^It's \d\d:\d\d in Madrid/]]],
   ['en', [['plan me an afternoon in Malasaña with vintage shops and something sweet', /Who for/], ['for both of us', /When|How long|What day/], ['tomorrow', /How long|route with/], ['just plan it', /route with/]]],
@@ -56,7 +61,7 @@ const P = [
   ['hr lon', [['tko si', /u Londonu/, /Madrid/], ['kada zatvara podzemna', /5:30 do ponoći/], ['kako do zračne luke', /Heathrow/], ['treba li ostaviti napojnicu', /12,5/], ['ukrali su mi mobitel', /999/], ['koliko je sati', /U Londonu je/]]],
   // la cena sin hora es la de esta noche, a la hora en que se cena en cada ciudad
   ['en lon', [['dinner in Covent Garden', /./, /Not much is open|Kanada-Ya Covent Garden. Ramen/], ['make me a route', /What do you fancy doing/], ['shopping for watches then dinner', /^When/], ['tomorrow afternoon', /Which area/], ['Mayfair', /Who for|How long/], ['just do it', /route with/]]],
-  ['en n lon', [['who are you', /Nuska, the squirrel.*London/], ['dinner for two in Mayfair', /^(I'd choose|My favourite is|With class)/], ['somewhere cheaper', /./], ['plan us a day in Greenwich', /What do you fancy|When/], ['forget it', /no route/], ['clothes in Covent Garden', /./, /Kanada/], ['a museum in South Kensington', /Museum|War Rooms|V&A/, /Supernova/]]],
+  ['en n lon', [['who are you', /Nuska, the squirrel.*London/], ['dinner for two in Mayfair', /^(I'd choose|My favourite is|A classy choice)/], ['somewhere cheaper', /./], ['plan us a day in Greenwich', /What do you fancy|When/], ['forget it', /no route/], ['clothes in Covent Garden', /./, /Kanada/], ['a museum in South Kensington', /Museum|War Rooms|V&A/, /Supernova/]]],
 ];
 (async () => {
   const b = await chromium.launch(); let mal = 0, n = 0;

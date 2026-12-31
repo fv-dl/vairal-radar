@@ -2,8 +2,8 @@
 import * as L from '../lib/leaflet.mjs';
 import { CIU, li } from './ciudad.js';
 // OpenStreetMap trae los nombres de Londres en español: para quien usa croata o inglés, los de allí
-const RO = { Londres: 'London', 'Ciudad de Westminster': 'City of Westminster', 'City de Londres': 'City of London', 'Isla de los Perros': 'Isle of Dogs', 'Barrio de Ealing': 'Ealing', 'península de Greenwich': 'Greenwich Peninsula', 'suburbio de Hampstead Garden': 'Hampstead Garden Suburb', 'Plaza Brunswick': 'Brunswick Square', 'Estaciones de Bank y Monument': 'Bank and Monument' };
-const rot = s => li && CIU.id === 'londres' ? RO[s] || s.replace(/^estación de /i, '') : s;
+const RO = { Londres: 'London', 'Ciudad de Westminster': 'City of Westminster', 'City de Londres': 'City of London', 'Isla de los Perros': 'Isle of Dogs', 'Barrio de Ealing': 'Ealing', 'península de Greenwich': 'Greenwich Peninsula', 'suburbio de Hampstead Garden': 'Hampstead Garden Suburb', 'Plaza Brunswick': 'Brunswick Square', 'Estaciones de Bank y Monument': 'Bank and Monument', 'Estación de la Plaza Russell': 'Russell Square' };
+const rot = s => li && CIU.id === 'londres' ? RO[s] || s.replace(/^(estación|apeadero)( de tren| ferroviaria)?( de)? /i, '') : s;
 const N64 = new Uint8Array(128); [...'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_'].forEach((c, i) => { N64[c.charCodeAt(0)] = i; });
 // cada camino es una lista de pasos cortos; un espacio separa un camino del siguiente
 function caminos(s) { const R = []; let i = 0; const n = s.length; while (i < n) { const P = []; let x = 0, y = 0, k = 0; while (i < n && s.charCodeAt(i) !== 32) { let v = 0, b = 0, d; do { d = N64[s.charCodeAt(i++)]; v |= (d & 31) << b; b += 5; } while (d & 32); v = v & 1 ? -(v + 1) / 2 : v / 2; if (k++ & 1) { y += v; P.push(x, y); } else x += v; } R.push(P); i++; } return R; }

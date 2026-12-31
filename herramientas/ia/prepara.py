@@ -1,6 +1,6 @@
 # Junta todo lo que aprende el alumno: frases con el mismo sentido en los tres idiomas y su vector del maestro (en inglés), etiquetas de rasgos y palabras sueltas
 import json,re,pickle,random,unicodedata,numpy as np,collections; from textos import *; from maestro import *
-rnd=random.Random(7); R,KR=sitios(); RJ=json.load(open(A+'/../../app/voz/red.json')); K,TI=RJ['rasgos'],RJ['tipos']; TS=open(A+'/../../app/textos.js').read()
+rnd=random.Random(7); R,KR=sitios(); RJ=json.load(open(next(f for f in(A+'/../../app/ia/lector.json',A+'/../../app/voz/red.json') if os.path.exists(f)))); K,TI=RJ['rasgos'],RJ['tipos']; TS=open(A+'/../../app/textos.js').read()
 TN={m[0]:m[1:] for m in re.findall(r"(\w+): \['\w+', '([^']*)', '([^']*)', '([^']*)'\]",TS)}; ET={m[0] or m[1]:m[2:] for m in re.findall(r"(?:'([\w ]+)'|(\w+)): \['([^']*)', '([^']*)', '([^']*)'\]",TS[TS.find('export const ETIQ'):])}
 def pl(s): s=s.lower().replace('€',' euro ').replace('£',' pound ').replace('’','').replace("'",''); return re.sub(r'[^a-z0-9]+',' ',''.join(c for c in unicodedata.normalize('NFD',s) if not unicodedata.combining(c)).replace('đ','d')).strip()
 # --- lo del examen no puede entrar en el entrenamiento

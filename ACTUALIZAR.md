@@ -15,7 +15,7 @@ Cada semana se repasa Madrid entero y los pop-ups de las dos ciudades. Londres, 
 
 ## Qué se hace cada semana
 
-1. **Preparar.** `git pull`. Mirar la fecha con `date`. La semana nueva lleva en `actualizado` la fecha de hoy.
+1. **Preparar.** `git pull`. Mirar la fecha con `date`. La semana nueva lleva en `actualizado` la fecha de hoy. `cifras` es el día en que se leyeron las cifras de TikTok: solo cambia si se vuelven a leer.
 2. **Quitar lo que ya no vale.** Fuera los sitios y los pop-ups con `un` (fecha de fin) anterior a hoy, los días de `hx` ya pasados y los `ex` con `xu` pasado. Buscar si alguno ha cerrado o se ha mudado: cada semana se repasa una cuarta parte de la lista, por orden de `id`, y siempre los que abrieron hace menos de un año.
 3. **Buscar lo nuevo.** Búsquedas en la web, en español, de los últimos 10 días:
    - cafeterías, comida, pastelerías, restaurantes y copas que acaban de abrir o que se mueven en TikTok e Instagram;
