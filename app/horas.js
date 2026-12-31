@@ -22,19 +22,19 @@ const hh = m => { m %= 1440; return `${String(Math.floor(m / 60)).padStart(2, '0
 let FEST = {}; export const ponFestivos = f => { FEST = f || {}; };
 const grande = f => CIU.cierran.test(f) && !!FEST[f];
 // Horario de un día concreto, contando los días especiales
-export const deDia = (p, f) => p.de > f ? 'cerrado' : p.hx?.[f] ?? p.h?.[diaDe(f)];
+export const deDia = (p, f) => p.de > f || p.un && f > p.un ? 'cerrado' : p.hx?.[f] ?? p.h?.[diaDe(f)];
 // Estado de un sitio ahora: {e:'abierto'|'pronto'|'cerrado'|'siempre'|'nose', hasta, abre, en}
 export function estado(p, A) {
   if (p.un && A.f > p.un) return { e: 'cerrado' };
   if (p.de > A.f) { const t = tramos(deDia(p, p.de)); return { e: 'cerrado', hoy: true, de: p.de, ...(t?.length ? { en: entre(A.f, p.de), f: p.de, d: diaDe(p.de), abre: hh(t[0][0]) } : {}) }; } // aún no ha empezado
-  const H0 = p.h; if (!H0 || !H0.some(Boolean)) return { e: 'nose' }; if (H0.every(x => x === '00:00-24:00') && !p.hx) return { e: 'siempre' };
+  const H0 = p.h; if (!H0?.some(Boolean) && !p.hx?.[A.f]) return { e: 'nose' }; if (H0?.every(x => x === '00:00-24:00') && !p.hx) return { e: 'siempre' };
   const visp = /-12-(24|31)$/.test(A.f) && p.hx?.[A.f] === undefined, [tC, tA] = p.k === 'spot' ? [840, 900] : [1020, 1080], fest = !!FEST[A.f] && p.hx?.[A.f] === undefined; // Nochebuena y Nochevieja: por la tarde nada es seguro, y los museos cierran antes
   if (fest && grande(A.f) && p.k === 'shop') return { e: 'nose', fest }; const vt = visp && p.k === 'shop'; // las tiendas cierran antes en Nochebuena y Nochevieja
   const fa = masDias(A.f, -1), ayD = p.hx?.[fa] === undefined && (/-12-(24|31)$/.test(fa) || !!FEST[fa]);
   const de = i => tramos(deDia(p, masDias(A.f, i))); // cada fecha con sus días especiales, también dentro de semanas
-  const sigue = b => { let q = b; for (let i = 1; q % 1440 === 0 && i < 7; i++) { const s = (de(i) || [])[0]; if (!s || s[0] !== 0) break; q = i * 1440 + s[1]; } return q; }; // abierto de un día para otro
+  const sigue = b => { let q = b; const m = b > 1440 && (de(1) || []).find(([a, z]) => a <= b - 1440 && z > b - 1440); if (m) q = 1440 + m[1]; for (let i = 1; q % 1440 === 0 && i < 7; i++) { const s = (de(i) || [])[0]; if (!s || s[0] !== 0) break; q = i * 1440 + s[1]; } return q; }; // abierto de un día para otro
   const ay = de(-1) || [], hoy = de(0);
-  for (const [, b] of ay) if (b > 1440 && A.min < b - 1440) return { e: 'abierto', hasta: hh(b), q: b - 1440 - A.min, fest: ayD, visp: ayD && /-12-(24|31)$/.test(fa) };
+  for (const [, b] of ay) if (b > 1440 && A.min < b - 1440 && !hoy?.some(([a, z]) => A.min >= a && z > b - 1440)) return { e: 'abierto', hasta: hh(b), q: b - 1440 - A.min, fest: ayD, visp: ayD && /-12-(24|31)$/.test(fa) };
   if (hoy) { if (vt && A.min >= 1140 && hoy.some(([a, b]) => A.min < b)) return { e: 'nose', fest: true, visp };
     for (const [a, b] of hoy) if (A.min >= a && A.min < b) { const c = sigue(b); return { e: 'abierto', hasta: hh(c), q: c - A.min, noche: c !== b, fest: fest || visp && A.min >= tC, visp }; }
     const s = hoy.find(([a]) => a > A.min); if (s) return { e: 'pronto', abre: hh(s[0]), q: s[0] - A.min, fest: fest || visp && s[0] >= tA, visp };

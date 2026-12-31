@@ -17,6 +17,8 @@
   });
   pon(window, 'vairalPunto', d => { for (const [si, no] of [...siguen.values()]) reparte(d, si, no); }); // la llama la app cada vez que os movéis
 
+  addEventListener('pageshow', e => { if (e.persisted && siguen.size) pide('sigue', { si: true }); }); // al volver de los créditos o la privacidad, la app había dejado de seguiros
+
   const permisos = navigator.permissions, pregunta = permisos?.query.bind(permisos);
   pon(Navigator.prototype, 'permissions', { query: d => d?.name === 'geolocation' ? pide('permiso').then(state => ({ name: d.name, state, onchange: null, addEventListener() {}, removeEventListener() {} })) : pregunta ? pregunta(d) : Promise.reject(new TypeError()) });
 

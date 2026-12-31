@@ -2,6 +2,7 @@ import Combine
 import EventKit
 import EventKitUI
 import UIKit
+import UIKit.UIGestureRecognizerSubclass
 import WebKit
 
 /// La vista web y todo lo que decide la app por ella: qué se abre dentro, qué fuera, los archivos y el calendario.
@@ -13,7 +14,6 @@ final class Navegador: NSObject, ObservableObject {
     private let puente = Puente()
     private var limite: Task<Void, Never>?
     private var bajadas: [ObjectIdentifier: URL] = [:]
-    private var haVuelto = false
 
     override init() {
         let c = WKWebViewConfiguration()
@@ -22,7 +22,8 @@ final class Navegador: NSObject, ObservableObject {
         c.allowsInlineMediaPlayback = true
         c.mediaTypesRequiringUserActionForPlayback = .audio // como Safari: solo empieza solo un vídeo sin sonido
         if Pruebas.activas { c.websiteDataStore = .nonPersistent() }
-        web = WKWebView(frame: .zero, configuration: c)
+        let vista = VistaConBorde(frame: .zero, configuration: c)
+        web = vista
         super.init()
 
         if let u = Bundle.main.url(forResource: "puente", withExtension: "js"), let js = try? String(contentsOf: u, encoding: .utf8) {
@@ -43,10 +44,9 @@ final class Navegador: NSObject, ObservableObject {
         web.scrollView.contentInsetAdjustmentBehavior = .never
         // Deslizar desde el borde es «atrás». El gesto de WebKit no salta con las pantallas que cambian dentro de la misma página
         web.allowsBackForwardNavigationGestures = false
-        let borde = UIPanGestureRecognizer(target: self, action: #selector(desdeElBorde))
-        borde.maximumNumberOfTouches = 1
-        borde.delegate = self
-        web.addGestureRecognizer(borde)
+        vista.borde.cancelsTouchesInView = false
+        vista.borde.delaysTouchesEnded = false
+        vista.borde.alVolver = { [weak self] in self?.vuelve() }
         web.allowsLinkPreview = false
         #if DEBUG
         web.isInspectable = true
@@ -64,14 +64,8 @@ final class Navegador: NSObject, ObservableObject {
         if web.url == nil { web.load(URLRequest(url: URL(string: Direcciones.dentro)!)) } else { web.reload() }
     }
 
-    @objc private func desdeElBorde(_ g: UIPanGestureRecognizer) {
-        if g.state == .began { haVuelto = false }
-        guard !haVuelto, g.state == .changed || g.state == .ended else { return }
-        let d = g.translation(in: web)
-        guard d.x > 70, d.x > abs(d.y) * 1.5 else { return }
-        haVuelto = true // una vez por gesto
-        web.evaluateJavaScript("history.back()", completionHandler: nil)
-    }
+    /// Si no hay a dónde volver, la página no hace nada
+    private func vuelve() { web.evaluateJavaScript("history.back()", completionHandler: nil) }
 
     private func abreFuera(_ url: URL) {
         guard let destino = URL(string: Direcciones.haciaFuera(url.absoluteString)),
@@ -88,18 +82,74 @@ final class Navegador: NSObject, ObservableObject {
 
 // MARK: volver desde el borde
 
-extension Navegador: UIGestureRecognizerDelegate {
-    /// Solo cuenta si el dedo empieza pegado al borde izquierdo y hay una pantalla a la que volver
-    func gestureRecognizer(_ g: UIGestureRecognizer, shouldReceive touch: UITouch) -> Bool {
-        touch.location(in: web).x < 24 && web.canGoBack
+/// El gesto va en la ventana y no en la vista web. A todo gesto puesto en la vista web o dentro de ella, WebKit lo hace esperar
+/// a que la página conteste al primer movimiento del dedo, y si la página está ocupada contesta cuando el dedo ya se ha levantado.
+private final class VistaConBorde: WKWebView {
+    let borde = GestoDelBorde(target: nil, action: nil)
+
+    override func didMoveToWindow() {
+        super.didMoveToWindow()
+        guard borde.view !== window else { return }
+        borde.view?.removeGestureRecognizer(borde)
+        window?.addGestureRecognizer(borde)
+    }
+}
+
+/// Un dedo que empieza pegado al borde izquierdo y va hacia la derecha. Avisa él mismo desde los toques, una vez por gesto:
+/// no depende de velocidades ni de estados, no espera a ningún otro gesto y no quita ni retrasa ningún toque a la página.
+private final class GestoDelBorde: UIGestureRecognizer {
+    var alVolver: (() -> Void)?
+    private var dedo: UITouch?
+    private var origen = CGPoint.zero
+
+    override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+        super.touchesBegan(touches, with: event)
+        guard dedo == nil, touches.count == 1, let toque = touches.first, let ventana = view as? UIWindow,
+              ventana.rootViewController?.presentedViewController == nil, // con el calendario o compartir encima, no
+              toque.location(in: ventana).x < ventana.safeAreaInsets.left + 24 else { // tumbado, la muesca queda a la izquierda
+            state = .failed // tampoco con un segundo dedo
+            return
+        }
+        dedo = toque
+        origen = toque.location(in: ventana)
     }
 
-    func gestureRecognizerShouldBegin(_ g: UIGestureRecognizer) -> Bool {
-        guard let v = (g as? UIPanGestureRecognizer)?.velocity(in: web) else { return true }
-        return v.x > abs(v.y)
+    override func touchesMoved(_ touches: Set<UITouch>, with event: UIEvent) {
+        super.touchesMoved(touches, with: event)
+        mira(touches)
     }
 
-    func gestureRecognizer(_ g: UIGestureRecognizer, shouldRecognizeSimultaneouslyWith otro: UIGestureRecognizer) -> Bool { true }
+    override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent) {
+        super.touchesEnded(touches, with: event)
+        mira(touches) // en un gesto muy rápido lo último puede llegar aquí
+        if state == .possible { state = .failed }
+    }
+
+    override func touchesCancelled(_ touches: Set<UITouch>, with event: UIEvent) {
+        super.touchesCancelled(touches, with: event)
+        if state == .possible { state = .failed }
+    }
+
+    override func reset() {
+        super.reset()
+        dedo = nil
+    }
+
+    private func mira(_ touches: Set<UITouch>) {
+        guard state == .possible, let dedo, touches.contains(dedo) else { return }
+        let p = dedo.location(in: view), x = p.x - origen.x, y = abs(p.y - origen.y)
+        if x > 70, x > y * 1.5 {
+            state = .failed // ya está: así no se repite, y ningún otro gesto se entera
+            alVolver?()
+        } else if x < -12 || (y > 12 && y > x) {
+            state = .failed // sube, baja o va hacia la izquierda: es de la página
+        }
+    }
+
+    override func canPrevent(_ preventedGestureRecognizer: UIGestureRecognizer) -> Bool { false }
+    override func canBePrevented(by preventingGestureRecognizer: UIGestureRecognizer) -> Bool { false }
+    override func shouldRequireFailure(of otherGestureRecognizer: UIGestureRecognizer) -> Bool { false }
+    override func shouldBeRequiredToFail(by otherGestureRecognizer: UIGestureRecognizer) -> Bool { false }
 }
 
 // MARK: qué se abre dentro y qué fuera
