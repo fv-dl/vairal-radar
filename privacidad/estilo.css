@@ -1,0 +1,42 @@
+/* Páginas de alrededor: privacidad/, creditos/ y 404.html. Colores y letras, de app/tokens.css. Sin animaciones: aquí se viene a leer. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--papel); }
+body { margin: 0; background: var(--fondo); color: var(--texto); font: 400 1.0625rem/1.5 var(--letra); padding-bottom: env(safe-area-inset-bottom); -webkit-font-smoothing: antialiased; }
+h1, h2, p, ul, ol, dl, dd { margin: 0; padding: 0; } img { display: block; }
+h1, h2 { font-weight: 900; font-stretch: var(--estrecha); line-height: 1.04; text-wrap: balance; overflow-wrap: break-word; } h1 { font-size: 2.75rem; } h2 { font-size: var(--t-xl); }
+a { color: var(--cobalto); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; } a:hover { color: var(--tinta); }
+:focus-visible { outline: 3px solid var(--foco); outline-offset: 2px; } ::selection { background: var(--cobalto); color: var(--blanco); }
+
+/* cabecera azul cielo, como la de la app. Sirve también para volver */
+.barra { background: var(--cielo); border-bottom: var(--borde); padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left); }
+.barra-in { max-width: 900px; min-height: var(--barrah); margin-inline: auto; padding: 0 var(--s4); display: flex; align-items: center; justify-content: space-between; gap: var(--s3); }
+.marca { display: flex; align-items: center; gap: var(--s2); min-height: 44px; color: var(--marino); font-weight: 900; font-stretch: var(--estrecha); font-size: 1.5rem; line-height: 1; text-decoration: none; white-space: nowrap; } .marca img { width: 40px; height: 40px; border: var(--borde); } .marca:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+
+/* Idiomas sin JavaScript: se ve la parte que dice la dirección (#hr, #en) y, si no dice nada, la española, que por eso va la última */
+main { max-width: 900px; margin-inline: auto; padding: var(--s4) var(--s4) var(--s6); }
+.idi { scroll-margin-top: 100vh; } #hr, #en { display: none; } #hr:target, #en:target { display: block; } #hr:target ~ #es, #en:target ~ #es { display: none; }
+.lenguas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: var(--borde); background: var(--blanco); max-width: 420px; } .lenguas a { display: grid; place-items: center; min-height: 44px; padding: 0 var(--s1); color: var(--tinta); font-size: var(--t-sm); font-weight: 700; text-decoration: none; } .lenguas a + a { border-left: var(--borde); } .lenguas a:hover { background: var(--cielo-2); } .lenguas [aria-current] { background: var(--tinta); color: var(--blanco); } .lenguas [aria-current]:hover { background: var(--tinta); }
+.idi > h1 { margin-top: var(--s5); } .entra { margin-top: var(--s3); font-size: var(--t-lg); line-height: 1.4; max-width: 34em; }
+
+/* cada apartado: título a un lado y texto al otro cuando hay sitio */
+.par { display: grid; gap: var(--s3); margin-top: var(--s5); padding-top: var(--s4); border-top: var(--borde); } .par > div { display: grid; gap: var(--s3); min-width: 0; max-width: 36em; }
+.par ul { list-style: square; padding-left: 1.2em; display: grid; gap: var(--s1); } .par ol { padding-left: 1.4em; display: grid; gap: var(--s2); } .par li::marker { color: var(--cobalto); font-weight: 700; }
+dl { display: grid; } dt { font-weight: 800; } dl > div { padding: var(--s3) 0; border-top: 1px solid var(--raya); } dl > div:first-child { padding-top: 0; border-top: 0; } dl > div:last-child { padding-bottom: 0; }
+.mas { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; margin-right: var(--s4); }
+/* Una fila de enlaces ya tiene aire de sobra: cada uno mide 44 de alto */
+.par > div > p:has(> .mas) { margin-block: calc(var(--s2) * -1); }
+.pie { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s5); align-items: center; margin-top: var(--s5); padding-top: var(--s4); border-top: var(--borde); } .pie p { flex: 1 0 100%; color: var(--texto-2); font-size: var(--t-sm); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--s5); background: var(--cobalto); border: var(--borde); color: var(--blanco); font-weight: 800; text-decoration: none; } .btn:hover { background: var(--tinta); color: var(--blanco); }
+/* Con data-votos="no" en el <body> desaparece lo que habla de enviar votos (lo pone idioma.js si no hay servidor). Los del móvil se siguen contando */
+[data-votos="no"] .voto { display: none; }
+
+/* 404 */
+.no { display: grid; gap: var(--s5); padding-top: var(--s5); } .no img { width: 210px; height: auto; } .no h1 { font-size: 6rem; line-height: 1; padding-bottom: var(--s4); } .no ul { list-style: none; border-top: var(--borde); }
+.no li a { display: grid; gap: 2px; padding: var(--s4) 0; border-bottom: var(--borde); color: var(--tinta); text-decoration: none; } .no li b { font-size: var(--t-xl); font-weight: 900; font-stretch: var(--estrecha); line-height: 1.1; } .no li span { color: var(--cobalto); text-decoration: underline; text-underline-offset: 3px; } .no li a:hover { background: var(--cielo-2); }
+
+@media (min-width: 760px) {
+  main { padding: var(--s5) var(--s5) var(--s7); } .barra-in { padding-inline: var(--s5); } h1 { font-size: 3.5rem; } .idi > h1 { margin-top: var(--s6); }
+  .par { grid-template-columns: 240px minmax(0, 1fr); gap: var(--s5); margin-top: var(--s6); padding-top: var(--s5); } .pie { margin-top: var(--s6); }
+  .no { grid-template-columns: 300px minmax(0, 1fr); align-items: center; gap: var(--s6); padding-top: var(--s6); } .no img { width: 300px; }
+}
+@media print { .lenguas, .barra, .pie a { display: none; } }

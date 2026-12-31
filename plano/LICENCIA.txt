@@ -1,0 +1,17 @@
+Mapa de vAIral Radar: todos los archivos de esta carpeta, plano/ (Madrid) y plano/londres/ (Londres)
+
+Contiene información de OpenStreetMap, © colaboradores de OpenStreetMap, disponible con la licencia Open Database License (ODbL) 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Estos archivos son una base de datos derivada y se comparten con la misma licencia, ODbL 1.0. Podéis copiarlos, usarlos y cambiarlos si decís
+de dónde salen y si compartís con esa licencia la base de datos que saquéis de ellos.
+
+De dónde salen: teselas de OpenFreeMap (https://openfreemap.org), con el esquema de OpenMapTiles, © OpenMapTiles (https://openmaptiles.org).
+El diseño del esquema tiene licencia CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+Cambios: solo están las zonas de Madrid y de Londres que usa la app y las capas que dibuja. Las líneas están simplificadas y las coordenadas,
+guardadas como texto corto dentro de archivos JSON. Se hace con herramientas/plano/baja.py y herramientas/plano/haz.mjs.
+
+This folder contains information from OpenStreetMap, © OpenStreetMap contributors, made available here under the Open Database License (ODbL) 1.0.
+Schema © OpenMapTiles, CC BY 4.0. Tiles from OpenFreeMap. Changes: cropped to Madrid and London, simplified and converted to JSON.

@@ -1,7 +1,31 @@
 {
   "images": [
     {
-      "filename": "icono-1024.png",
+      "filename": "vairal-1024.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "size": "1024x1024"
+    },
+    {
+      "appearances": [
+        {
+          "appearance": "luminosity",
+          "value": "dark"
+        }
+      ],
+      "filename": "vairal-1024-oscuro.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "size": "1024x1024"
+    },
+    {
+      "appearances": [
+        {
+          "appearance": "luminosity",
+          "value": "tinted"
+        }
+      ],
+      "filename": "vairal-1024-tintado.png",
       "idiom": "universal",
       "platform": "ios",
       "size": "1024x1024"

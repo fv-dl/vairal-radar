@@ -1,1 +1,25 @@
-{"name": "vAIral Radar Madrid", "short_name": "vAIral Radar", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#edf0f4", "theme_color": "#a6dcff", "icons": [{"src": "vairal-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "vairal-512.png", "sizes": "512x512", "type": "image/png"}]}
+{
+  "id": "/vairal-radar/",
+  "name": "vAIral Radar",
+  "short_name": "vAIral Radar",
+  "description": "Los sitios virales y únicos de Madrid y Londres que tenéis más cerca. En español, croata e inglés.",
+  "lang": "es",
+  "dir": "ltr",
+  "categories": ["travel", "food", "lifestyle"],
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf0f4",
+  "theme_color": "#a6dcff",
+  "icons": [
+    { "src": "vairal-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "vairal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "vairal-cubre-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Únicos", "description": "Lo que no hay en otra ciudad", "url": "./#especiales", "icons": [{ "src": "vairal-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Hablar", "description": "Preguntad a Pip y Nuska", "url": "./#hablar", "icons": [{ "src": "vairal-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Ruta", "description": "Una ruta a vuestra medida", "url": "./#ruta", "icons": [{ "src": "vairal-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Jugar", "description": "Juegos para descubrir sitios", "url": "./#jugar", "icons": [{ "src": "vairal-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ]
+}

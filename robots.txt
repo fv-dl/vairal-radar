@@ -1,0 +1,3 @@
+# Todo se puede leer. Los buscadores solo miran este archivo en la raíz de un dominio: mientras la app viva en una carpeta (/vairal-radar/) no hace nada. Está listo para cuando tenga dominio propio.
+User-agent: *
+Allow: /

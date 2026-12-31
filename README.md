@@ -1,30 +1,98 @@
 # vAIral Radar
 
-Lo viral y lo único de Madrid: qué tenéis cerca, cuánto suena de verdad y cuándo ir. En español y croata.
+Los sitios virales y los que no hay en otra ciudad, por lo cerca que están: qué tenéis al lado, cuánto suena de verdad y cuándo ir. Es una página web que se usa sobre todo en el móvil y que también funciona sin cobertura.
 
-- **Madrid** es la página principal. Se actualiza cada semana. **Londres** sigue en [`londres/`](londres/).
-- **Tres pasos**: qué, dónde y cuándo. Ocho categorías con el número de sitios que hay cerca, y la lista enseña primero lo que está abierto.
-- **La misma búsqueda, de tres formas**: lista, vídeos de TikTok (con el reproductor oficial) y mapa con el radar encima. La tarjeta y el punto del mapa van siempre juntos.
-- **Pip y Nuska** eligen un sitio cada uno para la hora que es y explican por qué merece la pena. Pip tira a lo barato y divertido; Nuska, a lo elegante y difícil.
-- **Ropa de chico o de chica**, en la lista, en los filtros y en el buscador.
-- **Conseguir mesa**: de fácil a casi imposible, con consejo, y tres sitios parecidos y más fáciles si no hay. Sale de lo que cuenta la prensa o el propio sitio; cuando es una estimación, lo dice. Sin dato no se enseña nada.
-- **Viralómetro**, en la portada y en el mapa: nota de 0 a 100. No mira si hay un vídeo, sino si la gente lo ve, lo guarda o lo manda, si se sale de lo normal para esa cuenta, si lo enseña más de uno y si es reciente. Los anuncios y los vídeos del propio sitio cuentan menos. «Viral» solo sale con nota de 70 o más, 400.000 vistas y dos cuentas ajenas. Las cifras son las públicas de TikTok del 30 y el 31 de diciembre de 2026. Los sitios sin cifras no llevan nota: dicen cuántas cuentas los enseñan.
+- **Dos ciudades**: Madrid y Londres. Se cambia arriba, en la cabecera.
+- **Tres idiomas**: español, croata e inglés. La primera vez usa el del navegador.
+- **Sin cuentas, sin anuncios y sin contar visitas.** Lo que guardáis se queda en el móvil. Está explicado en [`privacidad/`](privacidad/index.html).
+
+## Qué hace
+
+- **Buscar en tres pasos**: qué, dónde y cuándo. La lista enseña primero lo que está abierto. El resultado se ve en lista, en vídeos de TikTok o en el mapa.
+- **Entender frases**: «café en Malasaña abierto ahora», «comer mañana a las 15:00», «metro Tribunal», y también con erratas.
+- **Viralómetro**: una nota de 0 a 100. Cuenta si la gente ve, guarda y manda el vídeo, si se sale de lo normal para esa cuenta, si lo enseña más de una y si es reciente. Un sitio sin cifras no lleva nota.
+- **Ranking viral**: los diez primeros de la ciudad, por la nota del viralómetro. En Londres, que aún no tiene notas, por cuántas cuentas distintas enseñan el sitio.
+- **Votos**: a favor o en contra de cada sitio. Se quedan en el móvil mientras `SERVIDOR` esté vacío en `app/votos.js`. Con servidor, se suman a los de los demás.
+- **Pop-ups de la semana**: lo que abre solo unos días, con su fecha de cierre cuando se sabe.
 - **Únicos**: solo lo que no hay en otra ciudad, con la razón escrita.
-- **Cuándo ir**: el mejor día y la mejor hora de cada sitio, cuándo es mejor no ir y qué va bien ahora mismo. Dice si sale del propio sitio, de la prensa, de reseñas o de un cálculo por el tipo de sitio.
-- **Reservas**: enlace directo a la página de reservas o entradas de cada sitio que la tiene. La reserva la hacéis vosotros en su web. La cita se puede guardar en el calendario.
-- El buscador entiende frases, erratas, metros, calles, días y horas: «café en Malasaña abierto ahora», «comer mañana a las 15:00», «metro Tribunal», «crosant».
-- **Hablar**: Pip y Nuska contestan preguntas, comparan sitios y recomiendan. Los piensa un motor pequeño que funciona dentro del móvil: palabras convertidas en números, una red neuronal pequeña que saca qué pide una frase («algo para quedar bien con mis suegros») y 48 rasgos por sitio. Aprende de lo que abrís, guardáis y visitáis. Nada de lo que escribís sale del móvil, y se puede olvidar todo con un toque. Si algo no lo saben, lo dicen.
-- **Ruta**: con lo que os apetece, tres o cuatro preguntas y los horarios de cada sitio.
-- **Jugar**: cita a ciegas (un sitio secreto y una flecha), paseo con avisos (el móvil avisa al pasar cerca de algo especial) y elegid a dos (cada uno dice sí o no y salen las coincidencias).
-- **Vuestra nota**: después de ir, decís si volveríais. Pip y Nuska aprenden de eso. Con los sitios visitados se hace una postal.
-- Las pantallas se desmontan y se montan por piezas, y Pip y Nuska van andando de una a otra. Con «reducir movimiento» activado en el móvil no se mueve nada.
-- La ruta se juega: sello en cada sitio (dorado si estáis allí de verdad), misiones, preguntas sobre Madrid, medallas, niveles, retos del día y trajes para Pip. Se guarda solo en el móvil.
-- La ubicación se pide solo si pulsáis el botón de ubicación o uno de los dos juegos que la usan, no se guarda y no sale del móvil. Los sitios guardados tampoco.
-- Los horarios se comprueban al añadir cada sitio, pero cambian: en días especiales, llamad antes.
-- Sin cookies propias, ni cuentas, ni seguimiento. Los vídeos vienen del reproductor de TikTok, que no se carga hasta que decís que sí: al verlos, TikTok recibe vuestra dirección de internet y puede usar cookies.
+- **Cuándo ir**: el mejor día y la mejor hora de cada sitio, y de dónde sale el consejo.
+- **Reservas**: el enlace a la página de reservas o entradas del sitio. La reserva la hacéis vosotros en su web.
+- **Hablar**: Pip, un petirrojo, y Nuska, una ardilla, contestan preguntas, comparan y recomiendan. Los mueve un motor pequeño que funciona dentro del móvil y aprende de lo que abrís y guardáis. Nada de lo que escribís sale de ahí.
+- **Ruta y juegos**: una ruta a vuestra medida con los horarios de cada sitio, y juegos para descubrir sitios andando.
 
-El tiempo de ahora sale de [Open-Meteo](https://open-meteo.com), para la Puerta del Sol: no se envía dónde estáis. Pip y Nuska son modelos 3D propios. Letras Archivo y Young Serif, con licencia libre (`app/letra/LICENCIA-OFL.txt`). Las palabras del motor salen de [ConceptNet Numberbatch](https://github.com/commonsense/conceptnet-numberbatch), CC BY-SA 4.0 (`app/voz/LICENCIA.txt`).
+Los horarios se comprueban al añadir cada sitio, pero cambian: en días especiales, llamad antes.
 
-Los sitios están en `datos/madrid.json` y las preguntas del juego en `datos/preguntas.json`. Cómo se actualiza: [ACTUALIZAR.md](ACTUALIZAR.md).
+## Cómo se pone en marcha
 
-Mapa: las calles están dentro de la app, en `plano/`, y se dibujan en un lienzo normal con [Leaflet](https://leafletjs.com). No pide nada a servidores de fuera ni usa la tarjeta gráfica, así que carga en cualquier móvil y también sin cobertura. Se rehacen con `herramientas/plano/` a partir de las teselas de [OpenFreeMap](https://openfreemap.org), esquema © OpenMapTiles, datos © colaboradores de OpenStreetMap.
+No hay nada que instalar ni que compilar. Es HTML, CSS y módulos de JavaScript. Hace falta un servidor, porque los módulos no se cargan abriendo el archivo a mano:
+
+```
+python3 -m http.server 8767
+```
+
+Después abrid `http://127.0.0.1:8767/`. Para probar cosas concretas:
+
+| Dirección | Qué hace |
+|---|---|
+| `?ciudad=londres` o `?ciudad=madrid` | elige la ciudad |
+| `?lang=es`, `?lang=hr` o `?lang=en` | elige el idioma |
+| `?ahora=2027-01-13T12:00` | pone el reloj en ese momento |
+| `#especiales`, `#hablar`, `#ruta`, `#jugar`, `#guardados` | abre esa pantalla |
+| `#s=ID` | abre la ficha de un sitio |
+
+## Cómo se prueba
+
+Con Node 22 o más nuevo, sin nada más:
+
+```
+node herramientas/comprobar.mjs     # los datos: tiene que acabar en «Errores: 0»
+node herramientas/frases.mjs        # lo que entienden Pip y Nuska
+node --test servidor/worker.test.mjs   # el servicio que cuenta los votos
+```
+
+Con Playwright y Chromium instalados, y el servidor de antes en marcha:
+
+```
+node herramientas/probar.cjs        # usa la página como una persona. Es larga: se parte con  URL 1/8 ... URL 8/8
+node herramientas/guia.cjs          # el cuestionario y la ruta con preguntas
+node herramientas/charla.cjs        # lo que se contesta en la charla
+node herramientas/atras.cjs         # el botón de atrás
+node herramientas/recarga.cjs       # recargar a medias
+node herramientas/jugar.cjs         # los juegos, con ubicación simulada
+node herramientas/repaso.cjs        # fallos ya arreglados que no deben volver
+```
+
+Todas deben acabar en «Todo bien».
+
+## Qué hay en cada carpeta
+
+| Carpeta o archivo | Qué es |
+|---|---|
+| `index.html`, `app/` | la app. Los colores y las letras están en `app/tokens.css` y los textos, en `app/textos.js` y `app/textos-pip.js` |
+| `app/ciudad.js` | las dos ciudades y los tres idiomas |
+| `datos/` | los sitios, las preguntas del juego y los rasgos que usa el motor, por ciudad |
+| `plano/` | las calles de las dos ciudades, ya dibujables. No se pide mapa a ningún servidor de fuera |
+| `lib/` | [Leaflet](https://leafletjs.com), que mueve el mapa |
+| `sw.js` | guarda una copia para usar la app sin cobertura |
+| `servidor/` | el servicio que cuenta los votos, para Cloudflare. Cómo se pone en marcha: [servidor/LEEME.md](servidor/LEEME.md) |
+| `ios/` | la misma app para iPhone y iPad. Cómo se compila: [ios/LEEME.md](ios/LEEME.md) |
+| `londres/` | la primera guía de Londres, en su propia página |
+| `privacidad/`, `creditos/`, `404.html` | lo que rodea a la app |
+| `herramientas/` | comprobaciones, pruebas y lo que hace el mapa |
+
+Cómo se ponen al día los sitios: [ACTUALIZAR.md](ACTUALIZAR.md).
+
+## Privacidad y seguridad
+
+- La ubicación solo se pide al tocar un botón que la necesita, no sale del móvil y la posición exacta no se guarda.
+- El tiempo se pide a [Open-Meteo](https://open-meteo.com) para el centro de la ciudad, nunca para el sitio donde estáis.
+- Los votos, si hay servidor, van con el sitio y un número al azar. Sin nombre y sin ubicación.
+- No se carga nada de TikTok hasta que se acepta. Desde ese momento, TikTok recibe la dirección de internet y puede usar cookies.
+- Una política de seguridad (CSP) limita de dónde puede cargar cosas la página, y no deja ejecutar código escrito dentro del HTML.
+- En este repositorio no va nada personal: ni nombres, ni correos, ni claves.
+
+Si cambia lo que la app guarda o envía, hay que cambiar también `privacidad/index.html`, en los tres idiomas y con la fecha nueva.
+
+## Licencias
+
+El mapa es de los colaboradores de OpenStreetMap, con licencia ODbL, y lleva el esquema de OpenMapTiles. Todo lo que viene de fuera, con su licencia y su fuente, está en [LICENCIAS.md](LICENCIAS.md). El código, los textos, Pip, Nuska y el logotipo no tienen licencia de uso: todos los derechos están reservados.

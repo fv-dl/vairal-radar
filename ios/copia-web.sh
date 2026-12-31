@@ -11,7 +11,7 @@ mkdir -p "$WEB"
 for carpeta in app lib plano datos; do
   cp -R "$RAIZ/$carpeta" "$WEB/"
 done
-for archivo in index.html manifest.webmanifest icono.svg vairal-180.png vairal-192.png vairal-512.png; do
+for archivo in index.html manifest.webmanifest icono.svg vairal-180.png vairal-192.png vairal-512.png vairal-cubre-512.png; do
   cp "$RAIZ/$archivo" "$WEB/"
 done
 find "$WEB" -type f \( -name '*.md' -o -name '.*' \) -delete

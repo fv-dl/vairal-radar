@@ -1,13 +1,13 @@
 // Iconos: cada dibujo es un símbolo de index.html dentro de un cuadrado de color. El color dice a qué canal pertenece.
 import { CANALES } from './textos.js';
 import { CIU } from './ciudad.js';
-const ICO = { cafes: 'taza', dulces: 'dulce', comer: 'comida', rapido: 'bocata', mercados: 'mercado', copas: 'copa', museos: 'museo', planes: 'entrada', fotos: 'sitio', belleza: 'labial', nuevo: 'c-nuevo', fuego: 'viral', limitada: 'chispa', dos: 'c-dos', lluvia: 'c-lluvia', gratis: 'c-gratis', reloj2: 'c-reloj2', barrios: 'pin', cafeteros: 'taza', compras: 'bolsas', dorada: 'chispa', frikis: 'friki', golosos: 'dulce', listos: 'estrella', noche: 'copa', primera: 'ruta', tapas: 'comida', tres: 'ruta' };
+const ICO = { cafes: 'taza', dulces: 'dulce', comer: 'comida', rapido: 'bocata', mercados: 'mercado', copas: 'copa', museos: 'museo', planes: 'entrada', fotos: 'sitio', belleza: 'labial', nuevo: 'c-nuevo', fuego: 'viral', limitada: 'limitada', dos: 'c-dos', lluvia: 'c-lluvia', gratis: 'c-gratis', reloj2: 'c-reloj2', barrios: 'pin', cafeteros: 'taza', compras: 'bolsas', dorada: 'sol', frikis: 'friki', golosos: 'dulce', listos: 'estrella', noche: 'copa', primera: 'ruta', tapas: 'comida', tres: 'ruta' };
 export const im3 = (n, c = '') => `<span class="q ${c}" aria-hidden="true"><svg class="i"><use href="#i-${ICO[n] || n}"/></svg></span>`;
 const CN = CANALES.filter(c => c.id !== 'U'); export const canalDe = t => CN.findIndex(c => c.t?.includes(t));
 // El color de cada tipo: el de su canal. Lo de ver y hacer se reparte en tres: museos, vistas y planes
 const VER = { museo: 6, fotos: 7, mirador: 7, secreto: 7, parque: 7, experiencia: 8, evento: 8 }; export const kDe = t => VER[t] || canalDe(t);
 export const COLOR = { cafes: 2, dulces: 2, comer: 1, rapido: 1, mercados: 1, copas: 3, ropa: 4, zapatos: 4, relojes: 5, friki: 5, regalos: 5, belleza: 5, museos: 6, planes: 8, fotos: 7, entrada: 8,
-  taza: 2, dulce: 2, huevo: 2, bocata: 1, comida: 1, paella: 1, pizza: 1, bol: 1, taco: 1, hoja: 5, copa: 3, mesa: 1, bolsas: 4, vintage: 4, perfume: 3, joyas: 5, cable: 5, libro: 5, museo: 6, mirador: 7, centro: 5, gema: 2, viral: 1, siglo: 2, llave: 5, estrella: 3, nuevo: 5, corazon: 1, chispa: 2, pasos: 4, ruta: 4, calen: 4, fecha: 4, reloj2: 6, pin: 1 };
+  taza: 2, dulce: 2, huevo: 2, bocata: 1, comida: 1, paella: 1, pizza: 1, bol: 1, taco: 1, hoja: 5, copa: 3, mesa: 1, bolsas: 4, vintage: 4, perfume: 3, joyas: 5, cable: 5, libro: 5, museo: 6, mirador: 7, centro: 5, gema: 2, viral: 1, siglo: 2, llave: 5, estrella: 3, nuevo: 5, corazon: 1, limitada: 2, pasos: 4, ruta: 4, calen: 4, fecha: 4, reloj2: 6, pin: 1 };
 // El rombo de los barrios, como los carteles de las estaciones
 export const mon3 = (b, c = '') => `<svg class="rombo ${c}" viewBox="0 0 64 44" aria-hidden="true"><path d="M32 3 61 22 32 41 3 22z"/><rect x="0" y="15" width="64" height="14"/><text x="32" y="26" text-anchor="middle">${String(b).replace(/^(El|La|Las|Los) /, '').slice(0, 3)}</text></svg>`;
 // Personajes en peluche. Dos imágenes encima: la segunda sale al parpadear o al hablar.
