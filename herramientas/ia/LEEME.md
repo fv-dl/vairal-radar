@@ -6,10 +6,10 @@ Una red neuronal pequeña que funciona entera en el móvil. Lee lo que se escrib
 
 | Archivo | Para qué |
 |---|---|
-| `app/ia.js` | el motor, sin dependencias: lector, buscador, parecidos y olfato |
+| `app/ia.js` | el motor, sin dependencias: lector, buscador y sitios parecidos |
 | `app/ia/lector.bin`, `lector.json` | los pesos del lector y los trozos de palabra que conoce |
 | `datos/ia-madrid.bin`, `ia-londres.bin` | cinco vectores de 128 números por sitio |
-| `datos/ia-madrid.json`, `ia-londres.json` | el orden de los sitios, una huella de sus textos y los parecidos con cifras |
+| `datos/ia-madrid.json`, `ia-londres.json` | el orden de los sitios, una huella de sus textos y la suma que dice que van juntos |
 | `herramientas/ia.mjs` | recalcula lo anterior cuando cambian los datos |
 
 ## Cada semana
@@ -19,7 +19,9 @@ Después de actualizar los sitios y sus rasgos:
     node herramientas/ia.mjs          calcula solo los sitios nuevos o cambiados
     node herramientas/ia.mjs --mira   comprueba que los archivos corresponden a los datos
 
-No hacen falta Python, el maestro ni conexión. Si un sitio cierra, desaparece de los archivos. Si cambian las notas de `vm`, cambian las horquillas.
+Los archivos `ia-*.json` y `ia-*.bin` se guardan siempre juntos: el móvil comprueba que son de la misma semana y, si no, los pide otra vez o se queda sin IA. Calcularlo todo desde cero tarda dos minutos; una semana normal, segundos.
+
+No hacen falta Python, el maestro ni conexión. Si un sitio cierra, desaparece de los archivos.
 
 ## Cómo es el lector
 
@@ -28,6 +30,7 @@ No hacen falta Python, el maestro ni conexión. Si un sitio cierra, desaparece d
 - Se entrena por destilación: el maestro, all-MiniLM-L6-v2, lee la frase en inglés, y el alumno tiene que dar lo mismo con la frase en español, en croata y en inglés. Además tiene que ordenar igual que el maestro las frases parecidas, y acertar los rasgos en las frases que los llevan puestos.
 - Para los rasgos, la mitad la pone la red y la otra mitad las veinte frases de entrenamiento más parecidas.
 - Lo que se rechaza («nada de museos», «bez sushija», «not a bar») se lee aparte y se resta. Si es una clase entera de sitios, se quita la clase.
+- Si una frase no se parece a ningún sitio ni a ninguna frase conocida («asdfgh qwerty»), `rasgos()` lo dice en `dudosa` y el buscador no enseña nada.
 
 ## El olfato
 
@@ -41,7 +44,14 @@ Se probó a adivinar la nota viral de un sitio sin mirar sus vídeos, con los 97
 | texto, tipo, precio, rasgos y edad | 0,25 a 0,28 | 17,5 |
 | receta elegida sin ver el examen | 0,30 (de 0,24 a 0,36) | 17,5 |
 
-No basta para dar una nota: no se enseña ninguna. Lo que se enseña son sitios parecidos con cifras de verdad y entre qué notas se mueve el 60 % central de los quince más parecidos. Con sitios que sí tienen nota, la suya cae en esa horquilla 59 de cada 100 veces. En Londres los sitios parecidos son de Madrid, porque allí no hay notas todavía, y hay que decirlo.
+No basta para dar una nota: la app no enseña ninguna. Para los sitios sin cifras tampoco dice entre qué notas se mueven los parecidos, porque no es una pista:
+
+- El 60 % central de los quince más parecidos acierta con la nota de verdad 59 de cada 100 veces, con 34 puntos de ancho. Una horquilla fija para todos, de 3 a 25, acierta 60 de cada 100 con 22 puntos.
+- La nota de un sitio se separa 22 puntos de la de cada parecido, más que de la media de todos, que son 19.
+
+El estudio está en `olfato.mjs`, `olfato_base.py`, `olfato_estudio.py` y `horquilla.mjs`. La app no usa nada de eso.
+
+El estudio de la tabla quitó las frases que hablan de redes, vídeos y colas. Los parecidos que se publican salen de los textos enteros, que en 137 sitios de Madrid las llevan. No se nota: un sitio con esas frases no tiene más vecinos con ellas que los demás.
 
 El número de cuentas (`vc`) no se pudo usar: solo lo tienen los sitios sin nota.
 
@@ -74,6 +84,17 @@ Con 150 peticiones que la red no ha visto (50 significados en tres idiomas). Las
 | lector solo | 0,95 | 0,85 |
 | lector y rasgos, lo que usa Pip | 0,96 | 0,92 |
 | lector, rasgos y palabras | 0,97 | 0,90 |
+
+Esas 150 se miraron varias veces mientras se hacía la red, y parte de las respuestas buenas se marcó viendo ya lo que contestaba. Una revisión aparte, con frases nuevas y las respuestas mezcladas para no saber de qué motor venían, da menos:
+
+| Uno bueno entre los cinco primeros | antes | ahora |
+|---|---|---|
+| motor solo, 87 frases de Madrid y Londres | 0,41 | 0,86 |
+| motor solo, otras 48 frases escritas al final | sin medir | 0,88 |
+| la app, buscador, las 87 | 0,57 | 0,83 |
+| la app, Pip, las 87 | 0,59 | 0,74 |
+
+Londres va algo peor que Madrid (0,78 frente a 0,85 en el buscador). También esta revisión la hizo una IA, no una persona.
 
 El peso del significado frente a los rasgos (`PESO` en `app/ia.js`) se eligió mirando las frases de ajuste y también el examen de 240, así que ese examen ya no es del todo ciego.
 
