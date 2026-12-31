@@ -113,4 +113,8 @@ for (const c of pide.length ? pide : Object.keys(CIUDADES)) ciudad(CIUDADES[c]);
 { const a = lee('datos/ids.json'), b = lista(); if (JSON.stringify(a) !== JSON.stringify(b)) mal.push('datos/ids.json no está al día: node herramientas/ids.mjs'); if (new Set(b.map(x => x.toLowerCase())).size !== b.length) mal.push('hay ids que solo cambian en las mayúsculas'); }
 if (sinCP.length) ojo.push(`${sinCP.length} direcciones sin código postal: ${sinCP.join(' ')}`);
 console.log(`Avisos: ${ojo.length}`); ojo.slice(0, TODO ? 9999 : 25).forEach(x => console.log('  ' + x)); if (!TODO && ojo.length > 25) console.log('  Los demás, con --todo');
+// ---------- código ----------
+// Una comilla suelta en un texto deja la app sin arrancar: se mira la sintaxis de cada archivo
+const sintaxis = f => { try { execFileSync(process.execPath, ['--input-type=module', '--check'], { input: fs.readFileSync(new URL(f, raiz)), stdio: ['pipe', 'pipe', 'pipe'] }); } catch (e) { mal.push(`${f}: no se puede leer. ${String(e.stderr).split('\n').find(x => x.startsWith('SyntaxError')) || ''}`); } };
+[...fs.readdirSync(new URL('app/', raiz)).filter(f => f.endsWith('.js')).map(f => 'app/' + f), 'sw.js'].forEach(sintaxis);
 mal.slice(0, TODO ? 9999 : 40).forEach(x => console.log('  ERROR ' + x)); console.log(`Errores: ${mal.length}`); process.exitCode = mal.length ? 1 : 0;
