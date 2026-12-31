@@ -13,7 +13,7 @@ const ORDEN = { radar: 0, especiales: 1, hablar: 2, ruta: 3, jugar: 4 }, HONDO =
 let dentro = false, callado = 0, toque = { x: 0, y: 0, t: -9e9, e: null }, atrasSolo = false;
 oye(document, 'pointerdown', e => { toque = { x: e.clientX, y: e.clientY, t: performance.now(), e: e.target }; }, { capture: true, passive: true });
 oye(document, 'touchstart', () => {}); // sin esto, Safari no aplica :active
-oye(window, 'popstate', e => { atrasSolo = !!e.hasUAVisualTransition; setTimeout(() => { atrasSolo = false; }); }, { capture: true }); // si el navegador ya anima el gesto de volver, aquí no se anima otra vez
+oye(window, 'popstate', e => { atrasSolo = !!e.hasUAVisualTransition; if (atrasSolo) barre(); setTimeout(() => { atrasSolo = false; }); }, { capture: true }); // si el navegador ya anima el gesto de volver, aquí no se anima otra vez
 export const vivo = () => !quieto() && !callado && !document.hidden && !!Element.prototype.animate;
 export const enSilencio = f => { callado++; try { return f(); } finally { callado--; } };
 const mueve = (e, K, duration, o = {}) => e.animate(K, { duration, easing: LLEGA, fill: 'backwards', ...o }), alAcabar = (a, f) => { a.onfinish = a.oncancel = f; return a; };

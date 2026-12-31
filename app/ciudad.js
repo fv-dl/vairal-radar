@@ -11,7 +11,7 @@ export const CIUDADES = { __proto__: null,
   londres: { id: 'londres', n: ['Londres', 'London', 'London'], en: ['en Londres', 'u Londonu', 'in London'], tz: 'Europe/London', ll: [51.5137, -0.1337], z: 'Soho', caja: [[50, -3], [53, 2]], mon: '£', datos: 'datos/londres', rasgos: 'datos/rasgos-londres.json', preguntas: 'datos/preguntas-londres', plano: 'plano/londres/', pip: 'l', traje: 'chaqueta', voz: 'en-GB', cierran: /-(01-01|12-25|12-26)$/, busca: 'London' },
 };
 // La del enlace, la elegida o, la primera vez, la del reloj del móvil. No se pide la ubicación para esto
-const zona = () => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone; } catch { return ''; } }, pedida = dir.get('ciudad'), puesta = lee('vr-ciudad');
+const zona = () => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone; } catch { return ''; } }, pedida = dir.get('ciudad') || history.state?.c, puesta = lee('vr-ciudad');
 const cual = CIUDADES[pedida] ? pedida : CIUDADES[puesta] ? puesta : zona() === 'Europe/London' ? 'londres' : 'madrid';
 if (CIUDADES[pedida] && pedida !== puesta) try { localStorage.setItem('vr-ciudad', pedida); } catch {}
 export const CIU = CIUDADES[cual], LON = cual === 'londres', nom = CIU.n[li], TITULO = 'vAIral Radar ' + nom;
