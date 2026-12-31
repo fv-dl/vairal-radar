@@ -1,0 +1,2382 @@
+{
+"act": "2026-12-31",
+"sitios": [
+{
+"id": "pop-maison-ghibli",
+"pop": 1,
+"n": "Maison Ghibli",
+"k": "shop",
+"t": "friki",
+"cl": "marca",
+"a": "36 Eastcastle Street, W1W 8DP",
+"b": "Fitzrovia",
+"m": "Oxford Circus",
+"ll": [
+51.51662,
+-0.1391
+],
+"h": [
+"11:00-19:30",
+"11:00-19:30",
+"11:00-19:30",
+"11:00-19:30",
+"11:00-19:30",
+"10:00-20:00",
+"11:00-18:00"
+],
+"hb": "l",
+"w": [
+"Tienda temporal de Studio Ghibli con más de mil productos oficiales: peluches, tazas y papelería de Totoro, Nicky y Chihiro.",
+"Privremena trgovina Studija Ghibli s više od tisuću službenih proizvoda: plišanci, šalice i papirnata galanterija s likovima Totoro, Kiki i Chihiro.",
+"A Studio Ghibli pop-up with over a thousand official products: soft toys, mugs and stationery with Totoro, Kiki and Chihiro."
+],
+"un": "2027-01-10",
+"de": "2026-11-07",
+"hx": {
+"2026-12-31": "11:00-16:00",
+"2027-01-01": "cerrado"
+},
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"bk": [
+"No hace falta reservar.",
+"Rezervacija nije potrebna.",
+"No booking needed."
+],
+"g": [
+"Papelería y figuras pequeñas. Hay un rincón con Totoro para la foto.",
+"Papirnata galanterija i male figurice. Tu je i kutak s Totorom za fotografiju.",
+"Stationery and small figures. There is a Totoro corner for photos."
+],
+"kw": "Studio Ghibli, Totoro, Chihiro, anime, peluches, spirited away, soft toys",
+"src": [
+"https://www.japannakama.co.uk/events/maison-ghibli-london/",
+"https://www.otakunews.com/Article/12201/maison-ghibli-pop-up-shop-returns-to-london-2026",
+"https://freepopups.london/pop-ups/maison-ghibli-fitzrovia-2026/"
+],
+"si": "tx-ghibli"
+},
+{
+"id": "pop-aespa-lemonade",
+"pop": 1,
+"n": "aespa LEMONADE, K-Playground",
+"k": "shop",
+"t": "friki",
+"cl": "marca",
+"a": "11 Haymarket, SW1Y 4BP",
+"b": "Piccadilly",
+"m": "Piccadilly Circus",
+"ll": [
+51.50884,
+-0.13172
+],
+"h": [
+"",
+"",
+"",
+"",
+"",
+"",
+""
+],
+"hb": "l",
+"w": [
+"Tienda oficial del disco LEMONADE del grupo de K-pop aespa. Dura solo diez días, alrededor de su concierto en el O2.",
+"Službena trgovina albuma LEMONADE K-pop grupe aespa. Traje samo deset dana, u vrijeme njihova koncerta u dvorani O2.",
+"The official shop for LEMONADE, the album by K-pop group aespa. It lasts just ten days, around their concert at The O2."
+],
+"un": "2027-01-17",
+"de": "2027-01-08",
+"bk": [
+"No han publicado el horario de esos días. Miradlo antes en las redes de la tienda.",
+"Radno vrijeme za te dane nije objavljeno. Provjerite ga prije na mrežama trgovine.",
+"They have not published the hours for those days. Check the shop's social media first."
+],
+"g": [
+"Los artículos oficiales del disco. La lista completa todavía no ha salido.",
+"Službeni artikli albuma. Potpuni popis još nije objavljen.",
+"The official album merchandise. The full list is not out yet."
+],
+"web": "https://kplayground.co.uk/",
+"kw": "aespa, K-pop, Lemonade, Corea, discos, merchandising, Korean, albums",
+"src": [
+"https://x.com/kplayground_ldn/status/2133866221636407417",
+"https://365retail.co.uk/pop-ups-to-see-january-2027/"
+]
+},
+{
+"id": "pop-gromit-battersea",
+"pop": 1,
+"n": "Wallace & Gromit and Friends",
+"k": "shop",
+"t": "friki",
+"cl": "marca",
+"a": "Battersea Power Station, Circus Road West, SW11 8DD",
+"b": "Battersea",
+"m": "Battersea Power Station",
+"ll": [
+51.48134,
+-0.14444
+],
+"h": [
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"12:00-18:00"
+],
+"hb": "w",
+"w": [
+"Tienda temporal del estudio Aardman por sus cincuenta años, con Wallace y Gromit, la oveja Shaun, Morph y Chicken Run.",
+"Privremena trgovina studija Aardman za njegov pedeseti rođendan, s likovima Wallace i Gromit, Shaun the Sheep, Morph i Chicken Run.",
+"A pop-up shop by the Aardman studio for its 50th anniversary, with Wallace and Gromit, Shaun the Sheep, Morph and Chicken Run."
+],
+"un": "2027-05-03",
+"de": "2026-09-18",
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"bk": [
+"Está en la planta baja de Boiler House North.",
+"Nalazi se u prizemlju zgrade Boiler House North.",
+"It is on the ground floor of Boiler House North."
+],
+"g": [
+"La colección hecha para Battersea y el rincón de manualidades para niños.",
+"Kolekcija napravljena za Battersea i kutak za dječje radionice.",
+"The range made for Battersea and the craft corner for children."
+],
+"web": "https://batterseapowerstation.co.uk/retailers/wallace-gromit-and-friends/",
+"kw": "Wallace y Gromit, Aardman, oveja Shaun, niños, Shaun the Sheep, Feathers McGraw, kids",
+"src": [
+"https://batterseapowerstation.co.uk/retailers/wallace-gromit-and-friends/",
+"https://www.licenseglobal.com/retail-news-trends/aardman-opens-wallace-gromit-and-friends-pop-up-store-at-battersea-power-station"
+]
+},
+{
+"id": "pop-miffy-covent",
+"pop": 1,
+"n": "Miffy Christmas Shop",
+"k": "shop",
+"t": "regalos",
+"cl": "marca",
+"a": "29 Henrietta Street, WC2E 8NA",
+"b": "Covent Garden",
+"m": "Covent Garden",
+"ll": [
+51.51108,
+-0.12376
+],
+"h": [
+"",
+"",
+"",
+"",
+"",
+"",
+""
+],
+"hb": "l",
+"w": [
+"La primera tienda de Navidad de la conejita Miffy en Londres, con peluches, adornos, jerséis y un fotomatón.",
+"Prva božićna trgovina zečice Miffy u Londonu, s plišancima, ukrasima, džemperima i kabinom za fotografiranje.",
+"The first Christmas shop for Miffy the rabbit in London, with soft toys, decorations, jumpers and a photo booth."
+],
+"un": "2027-01-05",
+"de": "2026-10-16",
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"bk": [
+"Se entra sin reserva. No hemos encontrado el horario.",
+"Ulazi se bez rezervacije. Radno vrijeme nismo pronašli.",
+"Walk in, no booking. We could not find the opening hours."
+],
+"g": [
+"Un peluche de Navidad y la foto en el fotomatón.",
+"Božićni plišanac i fotografija u kabini.",
+"A Christmas soft toy and a photo in the booth."
+],
+"web": "https://www.coventgarden.london/experience/christmas-in-covent-garden",
+"kw": "Miffy, conejo, peluches, adornos, Navidad, soft toys, decorations, rabbit",
+"src": [
+"https://www.highlightpr.co.uk/2026/11/miffy-2026-uk-highlights/",
+"https://www.shiftlondon.org/news/miffy-pop-up-shop-opens-at-covent-garden/",
+"https://minne.london/events/miffy-christmas-shop"
+]
+},
+{
+"id": "pop-dior-selfridges",
+"pop": 1,
+"n": "Dior Sweet Atelier of Dreams",
+"k": "shop",
+"t": "belleza",
+"cl": "marca",
+"a": "The Corner Shop, 400 Oxford Street, W1A 1AB",
+"b": "Oxford Street",
+"m": "Bond Street",
+"ll": [
+51.5146,
+-0.15282
+],
+"h": [
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-21:00",
+"11:30-18:00"
+],
+"hb": "w",
+"w": [
+"La tienda de París de Dior, copiada como una casa de jengibre dentro de Selfridges. Huele a canela.",
+"Diorova pariška trgovina napravljena kao kućica od medenjaka u robnoj kući Selfridges. Miriše na cimet.",
+"Dior's Paris shop, recreated as a gingerbread house inside Selfridges. It smells of cinnamon."
+],
+"un": "2027-01-03",
+"de": "2026-12-01",
+"hx": {
+"2026-12-31": "09:00-20:00",
+"2027-01-01": "10:00-21:00"
+},
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"bk": [
+"Abre con el horario de Selfridges.",
+"Otvoreno je u radno vrijeme robne kuće Selfridges.",
+"It keeps the same hours as Selfridges."
+],
+"g": [
+"Probad los perfumes de La Collection Privée y mirad el maquillaje de Navidad.",
+"Isprobajte parfeme iz La Collection Privée i pogledajte božićnu šminku.",
+"Try the La Collection Privée perfumes and look at the Christmas make-up."
+],
+"web": "https://www.selfridges.com/GB/en/stores/events/london-events/",
+"kw": "Dior, perfume, maquillaje, jengibre, Navidad, make-up, gingerbread, fragrance",
+"src": [
+"https://wwd.com/beauty-industry-news/fragrance/dior-parfums-selfridges-corner-shop-debut-gingerbread-theme-1239466912/",
+"https://nasganev.com/london-pop-ups-in-december/",
+"https://www.shopenauer.com/en/news/dior-selfridges-london-gingerbread-house"
+]
+},
+{
+"id": "pop-lisa-gozlan",
+"pop": 1,
+"n": "Lisa Gozlan, Selfridges",
+"k": "shop",
+"t": "joyas",
+"cl": "marca",
+"a": "400 Oxford Street, W1A 1AB",
+"b": "Oxford Street",
+"m": "Bond Street",
+"ll": [
+51.5146,
+-0.15282
+],
+"h": [
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-21:00",
+"11:30-18:00"
+],
+"hb": "w",
+"w": [
+"Primer espacio en el Reino Unido de esta marca canadiense de joyas. Tiene una máquina de gancho en la que se puede ganar una pulsera.",
+"Prvi prostor ove kanadske marke nakita u Ujedinjenom Kraljevstvu. Ima aparat s hvataljkom na kojem možete osvojiti narukvicu.",
+"The first UK space for this Canadian jewellery brand. It has a claw machine where you can win a bracelet."
+],
+"un": "2027-01-10",
+"de": "2026-10-06",
+"hx": {
+"2026-12-31": "09:00-20:00",
+"2027-01-01": "10:00-21:00"
+},
+"bk": [
+"Está en la tercera planta. Para jugar necesitáis una ficha que dan en el puesto.",
+"Nalazi se na trećem katu. Za igru vam treba žeton koji se dobiva na štandu.",
+"It is on the third floor. To play you need a token, which they give out at the stand."
+],
+"g": [
+"Las dos pulseras que solo se venden aquí.",
+"Dvije narukvice koje se prodaju samo ovdje.",
+"The two bracelets sold only here."
+],
+"kw": "pulseras, joyas, máquina de gancho, claw machine, bracelets, jewellery",
+"src": [
+"https://wwd.com/accessories-news/jewelry/lisa-gozlan-selfridges-pop-up-claw-machine-customers-fun-1239315208/",
+"https://popette.app/en/london/",
+"https://365retail.co.uk/pop-ups-to-see-january-2027/"
+]
+},
+{
+"id": "pop-penhaligons-selfridges",
+"pop": 1,
+"n": "Penhaligon's, Selfridges",
+"k": "shop",
+"t": "perfume",
+"cl": "marca",
+"a": "400 Oxford Street, W1A 1AB",
+"b": "Oxford Street",
+"m": "Bond Street",
+"ll": [
+51.5146,
+-0.15282
+],
+"h": [
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-21:00",
+"11:30-18:00"
+],
+"hb": "w",
+"w": [
+"La perfumería inglesa ha montado una estación de tren de Navidad entre los perfumes de Selfridges, con fotomatón.",
+"Engleska parfumerija uredila je božićnu željezničku postaju među parfemima u Selfridgesu, s kabinom za fotografiranje.",
+"The English perfume house has set up a Christmas railway station among the perfumes at Selfridges, with a photo booth."
+],
+"un": "2027-01-03",
+"de": "2026-11-02",
+"hx": {
+"2026-12-31": "09:00-20:00",
+"2027-01-01": "10:00-21:00"
+},
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"bk": [
+"Las fechas salen de agendas de la ciudad. No hemos encontrado una página oficial.",
+"Datumi su iz gradskih kalendara događanja. Službenu stranicu nismo pronašli.",
+"The dates come from city listings. We could not find an official page."
+],
+"g": [
+"El juego de las maletas perdidas, en el que se puede ganar una muestra de perfume.",
+"Igra izgubljenih kovčega u kojoj možete osvojiti uzorak parfema.",
+"The lost luggage game, where you can win a perfume sample."
+],
+"kw": "Penhaligon's, perfume, regalo, fotomatón, tren, fragrance, photo booth, train",
+"src": [
+"https://www.gold-flamingo.com/2026/12/27/whats-on-in-london-28-december-2026-3-january-2027/",
+"https://londonpopupcalendar.com/"
+]
+},
+{
+"id": "pop-diptyque-liberty",
+"pop": 1,
+"n": "Diptyque Enchanted Forest, Liberty",
+"k": "shop",
+"t": "perfume",
+"cl": "marca",
+"a": "Liberty, Great Marlborough Street, W1B 5AH",
+"b": "Soho",
+"m": "Oxford Circus",
+"ll": [
+51.51376,
+-0.14027
+],
+"h": [
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"11:30-18:00"
+],
+"hb": "w",
+"w": [
+"Un pino de madera de unos cuatro metros en el patio central de Liberty, con las velas y los perfumes de Navidad de Diptyque.",
+"Drveni bor visok oko četiri metra u središnjem atriju robne kuće Liberty, s božićnim svijećama i parfemima marke Diptyque.",
+"A wooden pine tree about four metres tall in Liberty's central atrium, with Diptyque's Christmas candles and perfumes."
+],
+"un": "2027-01-03",
+"de": "2026-11-05",
+"hx": {
+"2026-12-31": "10:00-20:00",
+"2027-01-01": "11:00-20:00"
+},
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"g": [
+"La vela Sapin, que huele a pino. Subid a las plantas de arriba para ver el árbol entero.",
+"Svijeća Sapin, koja miriše na bor. Popnite se na gornje katove da vidite cijelo drvo.",
+"The Sapin candle, which smells of pine. Go up to the higher floors to see the whole tree."
+],
+"kw": "Diptyque, velas, perfume, árbol, Liberty, candles, fragrance, pine tree",
+"src": [
+"https://theindustry.beauty/diptyque-brings-enchanted-forest-to-liberty-london-for-festive-atrium-takeover/",
+"https://retailboss.co/diptyque-installs-a-four-metre-enchanted-forest-tree-at-liberty-london/"
+]
+},
+{
+"id": "pop-rag-bone-regent",
+"pop": 1,
+"n": "rag & bone, Regent Street",
+"k": "shop",
+"t": "ropa",
+"cl": "marca",
+"a": "106 Regent Street, W1B",
+"b": "Piccadilly",
+"m": "Piccadilly Circus",
+"ll": [
+51.5106,
+-0.1381
+],
+"h": [
+"",
+"",
+"",
+"",
+"",
+"",
+""
+],
+"hb": "l",
+"w": [
+"Tienda temporal de la marca neoyorquina de vaqueros y ropa, en el local donde abrirá su tienda grande en primavera.",
+"Privremena trgovina njujorške marke traperica i odjeće, u prostoru u kojem će na proljeće otvoriti veliku trgovinu.",
+"A temporary shop by the New York jeans and clothing brand, in the space where its big shop will open in spring."
+],
+"un": "2027-01-31",
+"de": "2026-11-27",
+"bk": [
+"La prensa habla de finales de enero y una agenda da el día 31. No hemos encontrado el horario.",
+"Mediji navode kraj siječnja, a jedan kalendar 31. siječnja. Radno vrijeme nismo pronašli.",
+"The press says late January and one listing gives the 31st. We could not find the opening hours."
+],
+"g": [
+"Los vaqueros, por los que se conoce a la marca.",
+"Traperice, po kojima je marka poznata.",
+"The jeans, which the brand is known for."
+],
+"kw": "rag & bone, vaqueros, Nueva York, ropa, jeans, denim, clothes",
+"src": [
+"https://www.theindustry.fashion/rag-bone-opens-regent-street-pop-up-ahead-of-permanent-store-at-same-address/",
+"https://365retail.co.uk/events/rag-and-bone-holiday-pop-up-regent-street/?occurrence=2026-11-27"
+]
+},
+{
+"id": "pop-mithridate-mayfair",
+"pop": 1,
+"n": "Mithridate, Mayfair",
+"k": "shop",
+"t": "ropa",
+"cl": "marca",
+"a": "14A Hay Hill, W1J 8NZ",
+"b": "Mayfair",
+"m": "Green Park",
+"ll": [
+51.50898,
+-0.14368
+],
+"h": [
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"12:00-18:00"
+],
+"hb": "l",
+"w": [
+"Primera tienda en Londres de esta marca de moda que desfila en la ciudad. Parte de cada venta va a Crisis, que ayuda a personas sin hogar.",
+"Prva londonska trgovina ove modne marke koja ovdje održava revije. Dio svake prodaje ide udruzi Crisis, koja pomaže beskućnicima.",
+"The first London shop by this fashion label, which shows its collections in the city. Part of every sale goes to Crisis, which helps homeless people."
+],
+"un": "2027-01-03",
+"de": "2026-12-02",
+"hx": {
+"2026-12-31": "10:00-16:00",
+"2027-01-01": "cerrado"
+},
+"p": [
+"De 25 a 1.600 £",
+"Od 25 do 1.600 £",
+"£25 to £1,600"
+],
+"g": [
+"Los jerséis de punto trenzado y los regalos pequeños, como las barajas de cartas.",
+"Pleteni džemperi s uzorkom pletenica i mali pokloni, poput igraćih karata.",
+"The cable-knit jumpers and small gifts such as playing cards."
+],
+"gen": "mf",
+"kw": "moda, jerséis, regalos, Daniel Fletcher, fashion, jumpers, gifts, designer",
+"src": [
+"https://www.theindustry.fashion/mithridate-makes-london-retail-debut-with-christmas-pop-up-in-mayfair/",
+"https://365retail.co.uk/mithridate-opens-mayfair-christmas-pop-up/",
+"https://www.countryandtownhouse.com/style/fashion-beauty-pop-ups-london/"
+]
+},
+{
+"id": "pop-its-9pm",
+"pop": 1,
+"n": "It's 9pm, Marylebone",
+"k": "shop",
+"t": "ropa",
+"cl": "marca",
+"a": "44 Marylebone High Street, W1U 5HF",
+"b": "Marylebone",
+"m": "Baker Street",
+"ll": [
+51.52134,
+-0.15177
+],
+"h": [
+"",
+"",
+"",
+"",
+"",
+"",
+""
+],
+"hb": "l",
+"w": [
+"Tienda temporal de una marca británica de ropa cómoda para estar en casa. Es la segunda que monta en esta calle.",
+"Privremena trgovina britanske marke udobne odjeće za kod kuće. Druga je koju su otvorili u ovoj ulici.",
+"A temporary shop by a British brand of comfortable clothes for home. It is their second one on this street."
+],
+"sf": 1,
+"bk": [
+"Cierra en enero, pero no dicen qué día. Comprobadlo antes de ir.",
+"Zatvara se u siječnju, ali ne navode koji dan. Provjerite prije dolaska.",
+"It closes in January, but they do not say which day. Check before you go."
+],
+"g": [
+"Los conjuntos cómodos para estar en casa.",
+"Udobni kompleti za kod kuće.",
+"The comfortable sets for home."
+],
+"kw": "pijamas, ropa de casa, algodón, loungewear, pyjamas, Marylebone",
+"src": [
+"https://fashionunited.uk/news/retail/marylebone-village-welcomes-balzac-paris-and-octobre-editions-alongside-toast-expansion/2026121491836",
+"https://365retail.co.uk/pop-ups-to-see-january-2027/"
+]
+},
+{
+"id": "pop-onitsuka-monchhichi",
+"pop": 1,
+"n": "Onitsuka Tiger x Monchhichi",
+"k": "shop",
+"t": "zapatos",
+"cl": "marca",
+"a": "39-41 Brompton Road, SW3 1DE",
+"b": "Knightsbridge",
+"m": "Knightsbridge",
+"ll": [
+51.50098,
+-0.16144
+],
+"h": [
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:30",
+"12:00-18:00"
+],
+"hb": "w",
+"w": [
+"La marca japonesa de zapatillas celebra su tienda amarilla con un muñeco Monchhichi de edición limitada.",
+"Japanska marka tenisica slavi otvorenje svoje žute trgovine limitiranom lutkom Monchhichi.",
+"The Japanese trainer brand is celebrating its yellow shop with a limited edition Monchhichi doll."
+],
+"un": "2027-01-04",
+"de": "2026-12-03",
+"bk": [
+"El muñeco se vende hasta que se acabe, así que puede faltar antes. La tienda se queda.",
+"Lutka se prodaje do isteka zaliha, pa može nestati i ranije. Trgovina ostaje.",
+"The doll is on sale while stocks last, so it may run out sooner. The shop is staying."
+],
+"g": [
+"El Monchhichi amarillo, que solo se vende en esta tienda.",
+"Žuti Monchhichi, koji se prodaje samo u ovoj trgovini.",
+"The yellow Monchhichi, sold only in this shop."
+],
+"web": "https://www.onitsukatiger.com/gb/en-gb/onitsukatiger-store-locator",
+"kw": "zapatillas, Monchhichi, Japón, muñeco, trainers, sneakers, Japanese, doll",
+"src": [
+"https://365retail.co.uk/onitsuka-tiger-yellow-concept-store-knightsbridge/",
+"https://www.countryandtownhouse.com/style/fashion-beauty-pop-ups-london/",
+"https://ouispeakfashion.com/onitsuka-tiger-knightsbridge-yellow-concept-store-monchhichi"
+]
+},
+{
+"id": "pop-pokemon-espacio",
+"pop": 1,
+"n": "Pokémon Space Trail Shop",
+"k": "shop",
+"t": "friki",
+"cl": "marca",
+"a": "Science Museum, Exhibition Road, SW7 2DD",
+"b": "South Kensington",
+"m": "South Kensington",
+"ll": [
+51.4974,
+-0.17467
+],
+"h": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00"
+],
+"hb": "w",
+"w": [
+"Tienda temporal de Pokémon con la Agencia Espacial Europea, dentro del Science Museum. Vende ropa, cartas y peluches de astronauta.",
+"Privremena trgovina Pokémon s Europskom svemirskom agencijom, u Science Museumu. Prodaje odjeću, karte i plišance astronaute.",
+"A temporary Pokémon shop with the European Space Agency, inside the Science Museum. It sells clothes, cards and astronaut soft toys."
+],
+"un": "2027-01-03",
+"de": "2026-10-02",
+"bk": [
+"Necesitáis un pase gratis con hora, distinto del pase del museo. Está en el entresuelo.",
+"Treba vam besplatna ulaznica s terminom, odvojena od ulaznice za muzej. Nalazi se na međukatu.",
+"You need a free timed ticket, separate from the museum ticket. It is on the mezzanine."
+],
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"g": [
+"El Pikachu astronauta y la ruta gratis de Pokémon por el museo.",
+"Pikachu astronaut i besplatna Pokémon ruta kroz muzej.",
+"The astronaut Pikachu and the free Pokémon trail around the museum."
+],
+"web": "https://www.sciencemuseum.org.uk/see-and-do/pokemon-ESA-shop",
+"rs": "https://my.sciencemuseum.org.uk/esaretail",
+"kw": "Pokémon, Pikachu, espacio, cartas, astronauta, space, trading cards, soft toys",
+"src": [
+"https://www.sciencemuseum.org.uk/see-and-do/pokemon-space-trail",
+"https://deeparrival.com/news/science-museum-pokemon-space-trail-october-2026/"
+],
+"si": "tx-pokemon"
+},
+{
+"id": "pop-royal-mews",
+"pop": 1,
+"n": "The Royal Mews Christmas Shop",
+"k": "shop",
+"t": "regalos",
+"cl": "marca",
+"a": "Royal Mews, Buckingham Palace Road, SW1W 0QH",
+"b": "Victoria",
+"m": "Victoria",
+"ll": [
+51.4987,
+-0.1437
+],
+"h": [
+"10:00-17:30",
+"",
+"",
+"10:00-17:30",
+"10:00-17:30",
+"10:00-17:30",
+"10:00-17:30"
+],
+"hb": "l",
+"w": [
+"La primera tienda de Navidad del palacio de Buckingham, montada en sus caballerizas. Se entra gratis.",
+"Prva božićna trgovina Buckinghamske palače, uređena u njezinim konjušnicama. Ulaz je besplatan.",
+"Buckingham Palace's first Christmas shop, set up in its stables. Entry is free."
+],
+"un": "2027-01-04",
+"de": "2026-11-13",
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"bk": [
+"No hemos podido confirmar el horario de los últimos días. Miradlo en su web.",
+"Nismo mogli potvrditi radno vrijeme zadnjih dana. Provjerite na njihovoj stranici.",
+"We could not confirm the hours for the last few days. Check their website."
+],
+"g": [
+"El adorno del corgi con abrigo y el guardia de cristal.",
+"Ukras u obliku corgija u kaputu i stakleni gardist.",
+"The corgi in a coat ornament and the glass guardsman."
+],
+"web": "https://www.rct.uk/about/news-and-features/the-royal-mews-christmas-shop",
+"kw": "palacio, familia real, corgi, adornos, recuerdos, royal family, souvenirs, ornaments",
+"src": [
+"https://www.rct.uk/about/news-and-features/the-royal-mews-christmas-shop",
+"https://deeparrival.com/news/royal-mews-christmas-shop-buckingham-palace-november-13-2026/",
+"https://secretldn.com/buckingham-palace-christmas-pop-up-shop/"
+],
+"si": "tx-royalmews"
+},
+{
+"id": "pop-yves-salomon-harrods",
+"pop": 1,
+"n": "Yves Salomon, Harrods",
+"k": "shop",
+"t": "ropa",
+"cl": "marca",
+"a": "87-135 Brompton Road, SW1X 7XL",
+"b": "Knightsbridge",
+"m": "Knightsbridge",
+"ll": [
+51.49921,
+-0.16299
+],
+"h": [
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"11:30-18:00"
+],
+"hb": "w",
+"w": [
+"Espacio temporal con la ropa de hombre de esta casa de París, conocida por sus abrigos.",
+"Privremeni prostor s muškom odjećom ove pariške kuće, poznate po kaputima.",
+"A temporary space for the menswear of this Paris house, known for its coats."
+],
+"un": "2027-02-28",
+"de": "2026-11-20",
+"hx": {
+"2026-12-31": "10:00-19:00",
+"2027-01-01": "12:00-21:00"
+},
+"bk": [
+"Está en la segunda planta, en los diseñadores internacionales de hombre.",
+"Nalazi se na drugom katu, među međunarodnim dizajnerima za muškarce.",
+"It is on the second floor, with the international menswear designers."
+],
+"g": [
+"Los abrigos de espiga y de pata de gallo.",
+"Kaputi s uzorkom riblje kosti i pepita.",
+"The herringbone and houndstooth coats."
+],
+"web": "https://www.harrods.com/en-gb/c/news-events",
+"gen": "m",
+"kw": "abrigos, hombre, París, piel, menswear, coats, designer",
+"src": [
+"https://www.harrods.com/en-gb/c/news-events",
+"https://365retail.co.uk/pop-ups-to-see-january-2027/"
+]
+},
+{
+"id": "pop-joyas-harrods",
+"pop": 1,
+"n": "Fine Jewellery Pop-up, Harrods",
+"k": "shop",
+"t": "joyas",
+"cl": "marca",
+"a": "87-135 Brompton Road, SW1X 7XL",
+"b": "Knightsbridge",
+"m": "Knightsbridge",
+"ll": [
+51.49921,
+-0.16299
+],
+"h": [
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"11:30-18:00"
+],
+"hb": "w",
+"w": [
+"Espacio temporal de joyería de Harrods, en la primera planta. La tienda no dice de qué marca es.",
+"Privremeni prostor s nakitom u Harrodsu, na prvom katu. Trgovina ne navodi o kojoj je marki riječ.",
+"Harrods' temporary jewellery space, on the first floor. The shop does not say which brand it is."
+],
+"un": "2027-01-19",
+"de": "2026-11-27",
+"hx": {
+"2026-12-31": "10:00-19:00",
+"2027-01-01": "12:00-21:00"
+},
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"g": [
+"Mirad primero esta zona y luego las salas de joyas de la misma planta.",
+"Pogledajte prvo ovaj prostor, a zatim dvorane s nakitom na istom katu.",
+"See this space first, then the jewellery rooms on the same floor."
+],
+"web": "https://www.harrods.com/en-gb/c/news-events",
+"kw": "joyas, diamantes, anillos, Harrods, jewellery, rings, diamonds",
+"src": [
+"https://www.harrods.com/en-gb/c/news-events"
+]
+},
+{
+"id": "pop-ralph-lauren-harrods",
+"pop": 1,
+"n": "Ralph Lauren Festive Pop-up, Harrods",
+"k": "shop",
+"t": "ropa",
+"cl": "marca",
+"a": "87-135 Brompton Road, SW1X 7XL",
+"b": "Knightsbridge",
+"m": "Knightsbridge",
+"ll": [
+51.49921,
+-0.16299
+],
+"h": [
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"11:30-18:00"
+],
+"hb": "w",
+"w": [
+"Tienda de Navidad de Ralph Lauren dentro de Harrods. Es de las que cierran antes, el 2 de enero.",
+"Božićna trgovina marke Ralph Lauren u Harrodsu. Zatvara se među prvima, 2. siječnja.",
+"Ralph Lauren's Christmas shop inside Harrods. It is one of the first to close, on 2 January."
+],
+"un": "2027-01-02",
+"de": "2026-11-16",
+"hx": {
+"2026-12-31": "10:00-19:00",
+"2027-01-01": "12:00-21:00"
+},
+"bk": [
+"Está en la tercera planta, junto a la puerta 5.",
+"Nalazi se na trećem katu, kod ulaza 5.",
+"It is on the third floor, by door 5."
+],
+"g": [
+"Miradla de camino a la planta de juguetes o a los almacenes de comida.",
+"Pogledajte je na putu prema igračkama ili dvoranama s hranom.",
+"See it on your way to the toys or the food halls."
+],
+"web": "https://www.harrods.com/en-gb/c/news-events",
+"kw": "Ralph Lauren, Navidad, regalos, polo, Christmas, gifts, clothes",
+"src": [
+"https://www.harrods.com/en-gb/c/news-events"
+]
+},
+{
+"id": "pop-lepas-future-stores",
+"pop": 1,
+"n": "Lepas, Future Stores",
+"k": "shop",
+"t": "gadgets",
+"cl": "marca",
+"a": "95 Oxford Street, W1D",
+"b": "Oxford Street",
+"m": "Tottenham Court Road",
+"ll": [
+51.51582,
+-0.13388
+],
+"h": [
+"11:00-19:00",
+"11:00-19:00",
+"11:00-19:00",
+"11:00-19:00",
+"11:00-19:00",
+"12:00-18:00",
+"12:00-18:00"
+],
+"hb": "w",
+"w": [
+"Una marca nueva de coches ocupa la tienda de las pantallas gigantes. Hay una máquina de gancho gratis y os invitan a matcha o té.",
+"Nova marka automobila zauzela je trgovinu s golemim zaslonima. Tu je besplatan aparat s hvataljkom, a časte vas matchom ili čajem.",
+"A new car brand has taken over the shop with the giant screens. There is a free claw machine, and they offer you matcha or tea."
+],
+"un": "2027-01-03",
+"de": "2026-12-21",
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"bk": [
+"El 1 de enero puede abrir menos horas. Miradlo en su web.",
+"1. siječnja može raditi kraće. Provjerite na njihovoj stranici.",
+"It may open for fewer hours on 1 January. Check their website."
+],
+"g": [
+"La máquina de gancho con premios y las pantallas de la fachada.",
+"Aparat s hvataljkom i nagradama te zasloni na pročelju.",
+"The claw machine with prizes and the screens on the front."
+],
+"web": "https://www.lepasauto.co.uk/oxford-street-future-stores",
+"kw": "coches, eléctrico, matcha gratis, máquina de gancho, cars, claw machine, free matcha, screens",
+"src": [
+"https://www.lepasauto.co.uk/oxford-street-future-stores",
+"https://www.motortradenews.com/industry-market-news/lepas-takes-over-future-stores-oxford-street-for-christmas/"
+]
+},
+{
+"id": "pop-gromit-toastie",
+"pop": 1,
+"n": "Wallace & Gromit Cheeese-mas Toastie Shop",
+"k": "food",
+"t": "callejera",
+"cl": "comida",
+"a": "40 Tavistock Street, WC2E 7PB",
+"b": "Covent Garden",
+"m": "Covent Garden",
+"ll": [
+51.51188,
+-0.12083
+],
+"h": [
+"11:00-20:00",
+"11:00-20:00",
+"11:00-20:00",
+"11:00-20:00",
+"11:00-20:00",
+"11:00-20:00",
+"11:00-19:00"
+],
+"hb": "l",
+"w": [
+"Bocadillos de queso fundido con Wallace y Gromit, a la vuelta del museo del transporte. Dura cinco semanas.",
+"Topli sendviči sa sirom uz Wallacea i Gromita, iza ugla od Muzeja prometa. Traje pet tjedana.",
+"Cheese toasties with Wallace and Gromit, around the corner from the Transport Museum. It lasts five weeks."
+],
+"un": "2027-01-03",
+"de": "2026-11-27",
+"p": [
+"Bocadillo, 9 £. Tarta de queso, 6 £.",
+"Sendvič 9 £. Cheesecake 6 £.",
+"Toastie £9. Cheesecake £6."
+],
+"bk": [
+"No hemos encontrado si abre el 1 de enero.",
+"Nismo pronašli radi li 1. siječnja.",
+"We could not find out whether it opens on 1 January."
+],
+"g": [
+"El Cracking Cheesemas, con queso Wensleydale, cheddar y chutney de Navidad.",
+"Cracking Cheesemas, sa sirom Wensleydale, cheddarom i božićnim chutneyjem.",
+"The Cracking Cheesemas, with Wensleydale, cheddar and Christmas chutney."
+],
+"web": "https://www.coventgarden.london/event/wallace-gromit-cheeese-mas-toastie-shop",
+"kw": "queso, sándwich, Wensleydale, Aardman, cheese toastie, grilled cheese, Christmas",
+"src": [
+"https://www.coventgarden.london/event/wallace-gromit-cheeese-mas-toastie-shop",
+"https://www.ianvisits.co.uk/articles/a-wallace-gromit-cheese-mas-toastie-shop-has-opened-in-covent-garden-94565/",
+"https://kiddoadventures.com/2026/11/27/wallace-and-gromit-cheeese-mas-toastie-shop-covent-garden/"
+],
+"si": "gromit"
+},
+{
+"id": "pop-solo-en-casa-pizza",
+"pop": 1,
+"n": "Little Nero's x Pizza Pilgrims",
+"k": "food",
+"t": "pizza",
+"cl": "comida",
+"a": "Duke Street, W1A 1AB",
+"b": "Oxford Street",
+"m": "Bond Street",
+"ll": [
+51.5146,
+-0.1518
+],
+"h": [
+"",
+"",
+"",
+"",
+"",
+"",
+""
+],
+"hb": "l",
+"w": [
+"Una furgoneta de Pizza Pilgrims sirve las pizzas de Little Nero's, la pizzería de la película, en su misma caja.",
+"Kombi lanca Pizza Pilgrims poslužuje pizze Little Nero's, pizzerije iz filma Sam u kući, u istoj kutiji.",
+"A Pizza Pilgrims van serves pizzas from Little Nero's, the pizzeria in Home Alone, in the same box as in the film."
+],
+"un": "2027-01-03",
+"de": "2026-12-03",
+"bk": [
+"Está en la calle, al lado de Selfridges. Abre a diario y la hora sale en las redes de Pizza Pilgrims.",
+"Na ulici je, pokraj Selfridgesa. Otvoreno je svaki dan, a sate objavljuju na mrežama Pizza Pilgrims.",
+"It is on the street, next to Selfridges. Open every day; the times are on the Pizza Pilgrims social accounts."
+],
+"p": [
+"Unas 10 £ por pizza",
+"Oko 10 £ po pizzi",
+"About £10 a pizza"
+],
+"g": [
+"La margarita de Kevin. Mirad después los escaparates de la película en la misma calle.",
+"Kevinova margherita. Poslije pogledajte izloge s motivima filma u istoj ulici.",
+"Kevin's margherita. Then look at the film windows on the same street."
+],
+"web": "https://www.pizzapilgrims.co.uk/greatest-hits/pizza-pilgrims-x-disney-a-very-pizza-christmas-at-selfridges/",
+"kw": "Solo en casa, Home Alone, pizza, Selfridges, Little Nero's, Disney, margherita",
+"src": [
+"https://www.londonxlondon.com/home-alone-pizza-van-selfridges/",
+"https://www.theupcoming.co.uk/2026/12/10/pizza-pilgrims-opens-home-alone-themed-pizza-van-outside-selfridges-for-christmas/",
+"https://www.pizzapilgrims.co.uk/greatest-hits/pizza-pilgrims-x-disney-a-very-pizza-christmas-at-selfridges/"
+]
+},
+{
+"id": "pop-cocomelt-carnaby",
+"pop": 1,
+"n": "COCOMELT, Carnaby",
+"k": "food",
+"t": "pasteleria",
+"cl": "comida",
+"a": "Kingly Court, W1B 5PW",
+"b": "Soho",
+"m": "Oxford Circus",
+"ll": [
+51.51253,
+-0.13869
+],
+"h": [
+"",
+"",
+"",
+"",
+"",
+"",
+""
+],
+"hb": "l",
+"w": [
+"Puesto de galletas calientes y chocolate a la taza en el patio de Kingly Court, junto a Carnaby Street.",
+"Štand s toplim keksima i vrućom čokoladom u dvorištu Kingly Court, pokraj ulice Carnaby.",
+"A stall with warm cookies and hot chocolate in the Kingly Court courtyard, off Carnaby Street."
+],
+"un": "2027-01-03",
+"bk": [
+"No publican el horario del puesto.",
+"Radno vrijeme štanda nije objavljeno.",
+"The stall does not publish its hours."
+],
+"g": [
+"La galleta de Quality Street, que solo se vende aquí.",
+"Keks s bombonima Quality Street, koji se prodaje samo ovdje.",
+"The Quality Street cookie, sold only here."
+],
+"kw": "galletas, chocolate caliente, postre, Carnaby, cookies, hot chocolate, dessert",
+"src": [
+"https://london-post.co.uk/press-play-on-christmas-everything-you-need-to-know-ahead-of-carnaby-streets-christmas-lights-switch-on/",
+"https://www.thisissoho.co.uk/christmas-in-soho/"
+],
+"si": "cocomelt"
+},
+{
+"id": "pop-mei-mei-john-lewis",
+"pop": 1,
+"n": "Mei Mei, John Lewis",
+"k": "food",
+"t": "asiatico",
+"cl": "comida",
+"a": "Platter, 300 Oxford Street, W1C 1DX",
+"b": "Oxford Street",
+"m": "Oxford Circus",
+"ll": [
+51.51544,
+-0.14522
+],
+"h": [
+"",
+"",
+"",
+"",
+"",
+"",
+""
+],
+"hb": "l",
+"w": [
+"La cocinera Elizabeth Haigh lleva tres meses de su cocina de Singapur a la quinta planta de John Lewis.",
+"Kuharica Elizabeth Haigh na tri mjeseca donosi svoju singapursku kuhinju na peti kat robne kuće John Lewis.",
+"Chef Elizabeth Haigh brings her Singaporean cooking to the fifth floor of John Lewis for three months."
+],
+"un": "2027-02-04",
+"de": "2026-11-04",
+"hx": {
+"2027-01-01": "cerrado"
+},
+"bk": [
+"Está dentro de la tienda, que el 1 de enero cierra. Una agenda dice que acaba el 31 de enero.",
+"Nalazi se u robnoj kući, koja 1. siječnja ne radi. Jedan kalendar navodi da završava 31. siječnja.",
+"It is inside the shop, which closes on 1 January. One listing says it ends on 31 January."
+],
+"g": [
+"Los bollitos de cerdo desmechado y el pollo frito crujiente.",
+"Mali sendviči s trganom svinjetinom i hrskava pržena piletina.",
+"The sticky pulled pork sliders and the crispy fried chicken."
+],
+"kw": "Singapur, Elizabeth Haigh, pollo frito, cerdo, Singapore, fried chicken, sliders",
+"src": [
+"https://www.restaurantonline.co.uk/Article/2026/10/27/elizabeth-haighs-mei-mei-goods-to-launch-three-month-restaurant-residency-at-john-lewis-oxford-street/",
+"https://how2london.co.uk/mei-mei-john-lewis-oxford-street/",
+"https://www.hot-dinners.com/2026102615477/Gastroblog/Latest-news/mei-mei-elizabeth-haigh-pop-up-john-lewis-oxford-street"
+]
+},
+{
+"id": "pop-rochelle-nomad",
+"pop": 1,
+"n": "Rochelle Canteen, NoMad London",
+"k": "food",
+"t": "restaurante",
+"cl": "comida",
+"a": "28 Bow Street, WC2E 7AW",
+"b": "Covent Garden",
+"m": "Covent Garden",
+"ll": [
+51.51356,
+-0.12194
+],
+"h": [
+"",
+"",
+"",
+"",
+"",
+"",
+"cerrado"
+],
+"hb": "l",
+"w": [
+"El restaurante de Shoreditch se muda unos meses al hotel NoMad, frente a la Royal Opera House. Cocina británica de invierno.",
+"Restoran iz Shoreditcha na nekoliko se mjeseci seli u hotel NoMad, nasuprot Royal Opera Houseu. Britanska zimska kuhinja.",
+"The Shoreditch restaurant moves to the NoMad hotel for a few months, opposite the Royal Opera House. British winter cooking."
+],
+"un": "2027-01-15",
+"de": "2026-10-15",
+"p": [
+"Unas 55 £ por persona",
+"Oko 55 £ po osobi",
+"About £55 per person"
+],
+"bk": [
+"Reservad. De lunes a sábado desde las 16:00. Unos dicen que acaba el 15 de enero y otros, el 17.",
+"Rezervirajte. Od ponedjeljka do subote od 16:00. Jedni navode da završava 15., a drugi 17. siječnja.",
+"Book. Monday to Saturday from 16:00. Some sources say it ends on 15 January and others on the 17th."
+],
+"g": [
+"El pastel de faisán y setas y la tarta de queso de cabra.",
+"Pita s fazanom i gljivama i kolač od kozjeg sira.",
+"The pheasant and mushroom pie and the baked goat's cheesecake."
+],
+"web": "https://rochellecanteen.com/",
+"rs": "https://www.opentable.co.uk/r/twenty8-nomad-london",
+"kw": "cocina británica, faisán, pastel, hotel, British food, pie, dinner, pheasant",
+"src": [
+"https://lhmagazine.co.uk/twenty8-nomad-partners-with-rochelle-canteen-for-a-winter-residency/",
+"https://www.timeout.com/london/news/one-of-londons-best-restaurants-is-staging-a-covent-garden-residency-101326"
+]
+},
+{
+"id": "pop-jolene-spitalfields",
+"pop": 1,
+"n": "Jolene, Spitalfields",
+"k": "food",
+"t": "pasteleria",
+"cl": "comida",
+"a": "18 Hanbury Street, E1 6QR",
+"b": "Spitalfields",
+"m": "Liverpool Street",
+"ll": [
+51.52043,
+-0.07337
+],
+"h": [
+"08:30-18:00",
+"08:30-18:00",
+"08:30-18:00",
+"08:30-18:00",
+"08:30-18:00",
+"08:30-18:00",
+"08:30-18:00"
+],
+"hb": "l",
+"w": [
+"La panadería de Newington Green abre un local por temporada junto al mercado de Spitalfields.",
+"Pekarnica iz Newington Greena otvorila je sezonski lokal uz tržnicu Spitalfields.",
+"The Newington Green bakery has opened a seasonal shop next to Spitalfields market."
+],
+"sf": 1,
+"de": "2026-12-14",
+"bk": [
+"Dicen que sigue hasta la primavera, sin dar el día. El horario es de una guía: comprobadlo en su Instagram.",
+"Kažu da ostaje do proljeća, bez točnog datuma. Radno vrijeme je iz jednog vodiča: provjerite ga na njihovu Instagramu.",
+"They say it stays until spring, with no exact date. The hours come from one guide: check their Instagram."
+],
+"g": [
+"Bollería del día y café. Id por la mañana.",
+"Svježa peciva i kava. Dođite ujutro.",
+"Fresh pastries and coffee. Go in the morning."
+],
+"ig": "jolene_hanburystreet",
+"kw": "panadería, bollos, café, cruasán, bakery, pastries, coffee, bread",
+"src": [
+"https://thenudge.com/jolene-spitalfields/",
+"https://www.timeout.com/london/news/jolene-bakery-spitalfields-december-2026-120926",
+"https://www.hot-dinners.com/2026120915588/Gastroblog/Latest-news/jolene-spitalfields-pop-up"
+]
+},
+{
+"id": "pop-coal-drops-inn",
+"pop": 1,
+"n": "The Coal Drops Inn",
+"k": "food",
+"t": "copas",
+"cl": "comida",
+"a": "38-39 Coal Drops Yard, N1C 4DQ",
+"b": "King's Cross",
+"m": "King's Cross St Pancras",
+"ll": [
+51.5358,
+-0.12667
+],
+"h": [
+"12:00-23:00",
+"12:00-23:00",
+"12:00-23:00",
+"12:00-23:00",
+"12:00-23:00",
+"10:00-23:00",
+"10:00-23:00"
+],
+"hb": "l",
+"w": [
+"Un pub de barrio montado para el invierno en Coal Drops Yard, con moqueta de las de antes. Es el primero que hay aquí.",
+"Kvartovski pub otvoren samo za zimu u Coal Drops Yardu, sa starinskim tepihom. Prvi je na ovom mjestu.",
+"A local-style pub set up for winter in Coal Drops Yard, with a proper old pub carpet. It is the first one here."
+],
+"sf": 1,
+"de": "2026-11-26",
+"bk": [
+"Sigue hasta mediados de febrero, sin dar el día exacto. No anuncian reservas.",
+"Ostaje do sredine veljače, bez točnog datuma. Rezervacije se ne spominju.",
+"It stays until mid-February, with no exact date. They do not mention bookings."
+],
+"g": [
+"Una pinta y lo que haya ese día: la cocina la llevan puestos invitados que van cambiando.",
+"Pinta piva i jelo dana: u kuhinji se izmjenjuju gosti.",
+"A pint and whatever is on that day: guest food traders take turns in the kitchen."
+],
+"web": "https://www.kingscross.co.uk/the-coal-drops-inn",
+"ig": "coaldropsinn",
+"kw": "pub, cerveza, pinta, invierno, beer, pint, winter, King's Cross",
+"src": [
+"https://www.kingscross.co.uk/the-coal-drops-inn",
+"https://www.morningadvertiser.co.uk/Article/2026/11/26/first-pub-opens-at-coal-drops-yard-in-kings-cross/",
+"https://www.londonxlondon.com/coal-drops-inn-kings-cross-pop-up-pub/"
+]
+},
+{
+"id": "pop-piper-piano",
+"pop": 1,
+"n": "Piper Piano Room",
+"k": "food",
+"t": "copas",
+"cl": "comida",
+"a": "Covent Garden Piazza, WC2E 8RB",
+"b": "Covent Garden",
+"m": "Covent Garden",
+"ll": [
+51.51198,
+-0.12181
+],
+"h": [
+"11:00-20:00",
+"11:00-20:00",
+"11:00-20:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-20:00"
+],
+"hb": "l",
+"w": [
+"Bar de champán con piano en plena plaza de Covent Garden. Se entra gratis y pagáis lo que bebáis.",
+"Bar sa šampanjcem i klavirom usred trga Covent Garden. Ulaz je besplatan, a plaćate ono što popijete.",
+"A champagne bar with a piano in the middle of Covent Garden Piazza. Entry is free and you pay for what you drink."
+],
+"un": "2027-01-02",
+"de": "2026-12-04",
+"bk": [
+"Sin reserva. Según la guía de Covent Garden cierra el 2 de enero; otras páginas dicen el 1 o el 3.",
+"Bez rezervacije. Prema vodiču za Covent Garden zatvara se 2. siječnja, a druge stranice navode 1. ili 3.",
+"No booking. The Covent Garden guide says it closes on 2 January; other pages say the 1st or the 3rd."
+],
+"g": [
+"Una copa de Piper-Heidsieck. La música en directo es el fin de semana.",
+"Čaša Piper-Heidsiecka. Glazba uživo je vikendom.",
+"A glass of Piper-Heidsieck. Live music is at the weekend."
+],
+"web": "https://www.coventgarden.london/experience/what-s-on",
+"kw": "champán, piano, música, bar, champagne, live music, Piper-Heidsieck",
+"src": [
+"https://www.londonxlondon.com/piper-piano-room-covent-garden-champagne/",
+"https://covent-garden.london/christmas-in-covent-garden-2026-dates-menus-hours"
+]
+},
+{
+"id": "pop-four-quarters",
+"pop": 1,
+"n": "Four Quarters, South Bank",
+"k": "food",
+"t": "copas",
+"cl": "comida",
+"a": "Hungerford Bridge, Belvedere Road, SE1 8XX",
+"b": "South Bank",
+"m": "Waterloo",
+"ll": [
+51.50578,
+-0.11679
+],
+"h": [
+"11:00-23:00",
+"11:00-23:00",
+"11:00-23:00",
+"11:00-23:00",
+"11:00-23:00",
+"11:00-23:00",
+"11:00-23:00"
+],
+"hb": "l",
+"w": [
+"Bar con máquinas recreativas de las de antes, montado bajo el puente para el invierno. Tiene Pac-Man, Street Fighter y Time Crisis.",
+"Bar sa starim arkadnim igrama, postavljen ispod mosta za zimu. Ima Pac-Man, Street Fighter i Time Crisis.",
+"A bar with old arcade machines, set up under the bridge for winter. It has Pac-Man, Street Fighter and Time Crisis."
+],
+"un": "2027-01-24",
+"de": "2026-11-02",
+"p": [
+"Entrada gratis. Dieciocho fichas, 10 £.",
+"Ulaz besplatan. Osamnaest žetona, 10 £.",
+"Free entry. Eighteen tokens, £10."
+],
+"bk": [
+"Sin reserva. Desde las 19:00 solo entran mayores de 18.",
+"Bez rezervacije. Od 19:00 ulaze samo stariji od 18.",
+"No booking. Over 18s only from 19:00."
+],
+"g": [
+"Una partida de Street Fighter y un vino caliente.",
+"Partija Street Fightera i kuhano vino.",
+"A game of Street Fighter and a mulled wine."
+],
+"web": "https://www.southbankcentre.co.uk/activity/four-quarters/",
+"kw": "recreativas, arcade, videojuegos, cerveza, Pac-Man, retro games, bar, mulled wine",
+"src": [
+"https://www.southbankcentre.co.uk/magazine/festive-things-to-do-at-the-southbank-centre/",
+"https://southbank.london/news/four-quarters-arcade-bar-is-popping-up-in-south-bank-this-winter",
+"https://gosouthbank.com/events/four-quarters-2026"
+]
+},
+{
+"id": "pop-fire-fromage",
+"pop": 1,
+"n": "Fire & Fromage",
+"k": "food",
+"t": "restaurante",
+"cl": "comida",
+"a": "Queen's Walk, SE1 8XX",
+"b": "South Bank",
+"m": "Waterloo",
+"ll": [
+51.50578,
+-0.11679
+],
+"h": [
+"12:00-23:00",
+"12:00-23:00",
+"12:00-23:00",
+"12:00-23:00",
+"12:00-23:00",
+"11:00-23:00",
+"11:00-23:00"
+],
+"hb": "l",
+"w": [
+"Comida de los Alpes junto al Támesis, con hogueras para tostar nubes de azúcar. Lo lleva Jimmy Garcia.",
+"Alpska hrana uz Temzu, s vatrama na kojima možete peći marshmallow. Vodi ga Jimmy Garcia.",
+"Alpine food by the Thames, with fire pits for toasting marshmallows. It is run by Jimmy Garcia."
+],
+"un": "2027-01-03",
+"de": "2026-11-02",
+"p": [
+"Menú de fondue, 35 £ por persona",
+"Fondue meni 35 £ po osobi",
+"Fondue menu, £35 per person"
+],
+"bk": [
+"No está claro si abre el 1 de enero. Miradlo en su página.",
+"Nije jasno radi li 1. siječnja. Provjerite na njihovoj stranici.",
+"It is not clear whether it opens on 1 January. Check their page."
+],
+"g": [
+"La hamburguesa con raclette o la fondue.",
+"Burger s racletteom ili fondue.",
+"The raclette burger or the fondue."
+],
+"web": "https://southbank.london/eat-and-drink/fire-fromage",
+"kw": "fondue, raclette, queso, río, cheese, burger, Alps, marshmallows",
+"src": [
+"https://southbank.london/eat-and-drink/fire-fromage",
+"https://southbank.london/guides/a-guide-to-south-banks-winter-pop-ups"
+]
+},
+{
+"id": "pop-patron-terraza",
+"pop": 1,
+"n": "Patrón Winter Terrace, CÉ LA VI",
+"k": "food",
+"t": "copas",
+"cl": "comida",
+"a": "CÉ LA VI, 1 Paddington Square, W2 1DL",
+"b": "Paddington",
+"m": "Paddington",
+"ll": [
+51.51653,
+-0.17556
+],
+"h": [
+"12:00-23:00",
+"12:00-23:00",
+"12:00-23:00",
+"12:00-23:00",
+"12:00-23:00",
+"12:00-23:00",
+"12:00-23:00"
+],
+"hb": "l",
+"w": [
+"Terraza en el piso 17, junto a la estación de Paddington, con cócteles de tequila mientras dura el invierno.",
+"Terasa na 17. katu, uz kolodvor Paddington, s koktelima od tekile dok traje zima.",
+"A terrace on the 17th floor, next to Paddington station, with tequila cocktails for the winter."
+],
+"un": "2027-02-11",
+"de": "2026-11-26",
+"bk": [
+"Mejor con reserva. Preguntad por la terraza de invierno.",
+"Bolje je rezervirati. Tražite zimsku terasu.",
+"Booking is best. Ask for the winter terrace."
+],
+"g": [
+"Un cóctel de tequila al atardecer, con Londres debajo.",
+"Koktel od tekile u sumrak, s Londonom pod vama.",
+"A tequila cocktail at dusk, with London below you."
+],
+"rs": "https://www.designmynight.com/london/restaurants/paddington/ce-la-vi/patrn-winter-terrace",
+"kw": "tequila, azotea, vistas, cócteles, rooftop, cocktails, view",
+"src": [
+"https://www.designmynight.com/london/restaurants/paddington/ce-la-vi/patrn-winter-terrace",
+"https://www.hot-dinners.com/Gastroblog/Test-drive/ce-la-vi-patron-winter-terrace-bar-review"
+]
+},
+{
+"id": "pop-cabinas-berkeley",
+"pop": 1,
+"n": "The Berkeley Rooftop Cabins",
+"k": "food",
+"t": "restaurante",
+"cl": "comida",
+"a": "The Berkeley, Wilton Place, SW1X 7RL",
+"b": "Knightsbridge",
+"m": "Hyde Park Corner",
+"ll": [
+51.50178,
+-0.1566
+],
+"h": [
+"12:00-14:00, 15:00-17:00, 18:00-20:00, 21:00-23:00",
+"12:00-14:00, 15:00-17:00, 18:00-20:00, 21:00-23:00",
+"12:00-14:00, 15:00-17:00, 18:00-20:00, 21:00-23:00",
+"12:00-14:00, 15:00-17:00, 18:00-20:00, 21:00-23:00",
+"12:00-14:00, 15:00-17:00, 18:00-20:00, 21:00-23:00",
+"12:00-14:00, 15:00-17:00, 18:00-20:00, 21:00-23:00",
+"12:00-14:00, 15:00-17:00, 18:00-20:00, 21:00-23:00"
+],
+"hb": "l",
+"w": [
+"Coméis o cenáis dentro de una cabina roja de teleférico, en la azotea de un hotel de Knightsbridge.",
+"Ručate ili večerate u crvenoj kabini žičare, na krovu hotela u Knightsbridgeu.",
+"You have lunch or dinner inside a red ski lift cabin, on the roof of a Knightsbridge hotel."
+],
+"sf": 1,
+"de": "2026-11-13",
+"p": [
+"90 £ por persona",
+"90 £ po osobi",
+"£90 per person"
+],
+"bk": [
+"Hay que reservar, con mesas desde dos personas. Sigue hasta finales de enero, sin dar el día.",
+"Rezervacija je obavezna, za najmanje dvije osobe. Ostaje do kraja siječnja, bez točnog datuma.",
+"You need to book, for at least two people. It stays until late January, with no exact date."
+],
+"g": [
+"El menú de los Alpes para compartir.",
+"Alpski meni za dijeljenje.",
+"The Alpine sharing menu."
+],
+"web": "https://www.maybourne.com/en/hotels/the-berkeley/restaurants-bars/the-berkeley-rooftop-bar",
+"kw": "teleférico, azotea, hotel, esquí, fondue, rooftop, gondola, ski cabin",
+"src": [
+"https://theartsshelf.com/2026/11/11/the-berkeley-rooftop-cabins-christmas-2026/",
+"https://www.luxurytravelmagazine.com/news-articles/the-berkeley-unveils-rooftop-cabins-this-festive-season",
+"https://litme.events/stories/red-gondola-cabins-on-the-berkeleys-rooftop/"
+]
+},
+{
+"id": "pop-skuna-iglus",
+"pop": 1,
+"n": "Skuna Igloo Boats",
+"k": "food",
+"t": "experiencia",
+"cl": "comida",
+"a": "West India Quay, E14 4AL",
+"b": "Canary Wharf",
+"m": "West India Quay",
+"ll": [
+51.50756,
+-0.02376
+],
+"h": [
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00"
+],
+"hb": "l",
+"w": [
+"Fondue dentro de un iglú transparente que flota entre las torres de Canary Wharf. El barco es solo para vuestro grupo.",
+"Fondue u prozirnom iglu koji pluta među neboderima Canary Wharfa. Brod je samo za vašu skupinu.",
+"Fondue inside a clear igloo that floats between the towers of Canary Wharf. The boat is just for your group."
+],
+"un": "2027-01-10",
+"p": [
+"Desde 54 £ por persona",
+"Od 54 £ po osobi",
+"From £54 per person"
+],
+"bk": [
+"Hay que reservar. Estos días piden pagar por cuatro personas entre semana y por seis el fin de semana.",
+"Rezervacija je obavezna. Ovih se dana plaća najmanje za četiri osobe radnim danom, a za šest vikendom.",
+"You need to book. At this time of year you pay for at least four people on weekdays and six at weekends."
+],
+"g": [
+"La fondue de queso o la de chocolate. Son 90 minutos, con 30 de paseo por el agua.",
+"Fondue sa sirom ili s čokoladom. Traje 90 minuta, od toga 30 vožnje po vodi.",
+"The cheese fondue or the chocolate one. It lasts 90 minutes, 30 of them out on the water."
+],
+"tk": "https://www.tiktok.com/@skunaboatsuk/video/7437880506412223776",
+"kw": "iglú, barco, fondue, queso, chocolate, igloo, boat, cheese",
+"src": [
+"https://www.londonxlondon.com/skuna-igloo-boats-canary-wharf-fondue/",
+"https://wharf-life.com/interviews/skuna-igloo-boats-return-to-canary-wharf-for-the-festive-season/",
+"https://thesaucemag.com/skuna-igloo-boats-london/"
+]
+},
+{
+"id": "pop-tods-festive-feast",
+"pop": 1,
+"n": "Tod's Festive Feast",
+"k": "food",
+"t": "mercado",
+"cl": "mercado",
+"a": "Outernet, St Giles Square, WC2H 8LH",
+"b": "Soho",
+"m": "Tottenham Court Road",
+"ll": [
+51.51574,
+-0.12918
+],
+"h": [
+"11:00-21:30",
+"11:00-21:30",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-21:00"
+],
+"hb": "l",
+"w": [
+"Mercado de comida del creador de vídeos Eating With Tod, con puestos de Temper, Rinkoff's y Magma, de los cocineros de Ikoyi.",
+"Sajam hrane autora videa Eating With Tod, sa štandovima Tempera, Rinkoff'sa i Magme, kuhara restorana Ikoyi.",
+"A food market by the video creator Eating With Tod, with stalls from Temper, Rinkoff's and Magma, by the chefs of Ikoyi."
+],
+"un": "2027-01-03",
+"de": "2026-11-12",
+"p": [
+"Entrada gratis; la comida se paga",
+"Ulaz besplatan; hrana se plaća",
+"Free entry; you pay for food"
+],
+"bk": [
+"Sin reserva. No hemos podido confirmar la hora del 31 de diciembre y el 1 de enero.",
+"Bez rezervacije. Nismo mogli potvrditi sate za 31. prosinca i 1. siječnja.",
+"No booking. We could not confirm the times for 31 December and 1 January."
+],
+"g": [
+"La mousse de chocolate de Chapon y el pollo a la mantequilla de Moti Mahal.",
+"Chaponov čokoladni mousse i butter chicken restorana Moti Mahal.",
+"The Chapon chocolate mousse and the Moti Mahal butter chicken."
+],
+"ig": "todsfestivefeast",
+"tk": "https://www.tiktok.com/@london.moments/video/7709719497254505750",
+"kw": "Eating With Tod, puestos, comida callejera, viral, street food, stalls, Christmas market",
+"src": [
+"https://www.londonxlondon.com/tods-festive-feast-outernet-christmas-market/",
+"https://secretldn.com/tods-festive-feast-2026-christmas-food-market/",
+"https://how2london.co.uk/tods-festive-feast-outernet-christmas-food-market/"
+]
+},
+{
+"id": "pop-winter-by-the-river",
+"pop": 1,
+"n": "Winter by the River",
+"k": "food",
+"t": "mercado",
+"cl": "mercado",
+"a": "London Bridge City, SE1 2DB",
+"b": "Borough",
+"m": "London Bridge",
+"ll": [
+51.50524,
+-0.08043
+],
+"h": [
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00"
+],
+"hb": "l",
+"w": [
+"Casetas de Navidad con comida y artesanía junto al Támesis, con Tower Bridge al fondo.",
+"Božićne kućice s hranom i rukotvorinama uz Temzu, s Tower Bridgeom u pozadini.",
+"Christmas huts with food and crafts by the Thames, with Tower Bridge behind them."
+],
+"un": "2027-01-03",
+"de": "2026-11-10",
+"hx": {
+"2026-12-31": "11:00-21:00",
+"2027-01-03": "11:00-17:00"
+},
+"p": [
+"Entrada gratis; la comida se paga",
+"Ulaz besplatan; hrana se plaća",
+"Free entry; you pay for food"
+],
+"bk": [
+"El último día, el 3 de enero, cierra a las 17:00.",
+"Zadnji dan, 3. siječnja, zatvara se u 17:00.",
+"On the last day, 3 January, it closes at 17:00."
+],
+"g": [
+"Un vino caliente al anochecer, con el puente iluminado.",
+"Kuhano vino u sumrak, s osvijetljenim mostom.",
+"A mulled wine at dusk, with the bridge lit up."
+],
+"kw": "mercado de Navidad, río, vino caliente, Tower Bridge, Christmas market, mulled wine",
+"src": [
+"https://www.thingstodoinlondon.com/christmas/london-bridge-christmas-market/",
+"https://taleshouselondon.co.uk/london-bridge-christmas-market/"
+]
+},
+{
+"id": "pop-southbank-casetas",
+"pop": 1,
+"n": "Southbank Centre Winter Market",
+"k": "food",
+"t": "mercado",
+"cl": "mercado",
+"a": "Belvedere Road, SE1 8XX",
+"b": "South Bank",
+"m": "Waterloo",
+"ll": [
+51.50578,
+-0.11679
+],
+"h": [
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00"
+],
+"hb": "w",
+"w": [
+"Casetas de madera junto al Támesis con comida caliente y vino especiado, entre el London Eye y el National Theatre.",
+"Drvene kućice uz Temzu s toplom hranom i kuhanim vinom, između London Eyea i National Theatrea.",
+"Wooden huts by the Thames with hot food and mulled wine, between the London Eye and the National Theatre."
+],
+"un": "2027-01-03",
+"de": "2026-11-02",
+"hx": {
+"2026-12-31": "cerrado",
+"2027-01-01": "cerrado"
+},
+"p": [
+"Entrada gratis; la comida se paga",
+"Ulaz besplatan; hrana se plaća",
+"Free entry; you pay for food"
+],
+"bk": [
+"Alguna guía dice que el último día es el 2 de enero. Id antes si podéis.",
+"Neki vodič navodi da je zadnji dan 2. siječnja. Dođite ranije ako možete.",
+"One guide says the last day is 2 January. Go sooner if you can."
+],
+"g": [
+"El rollo de pato y las tortitas holandesas.",
+"Tortilja s patkom i male nizozemske palačinke.",
+"The duck wrap and the Dutch pancakes."
+],
+"web": "https://www.southbankcentre.co.uk/activity/winter-market/",
+"kw": "mercado de Navidad, casetas, vino caliente, río, Christmas market, mulled wine, street food",
+"src": [
+"https://gosouthbank.com/events/southbank-centre-winter-market-2026",
+"https://southbank.london/guides/a-guide-to-south-banks-winter-pop-ups"
+],
+"si": "southbank-casetas"
+},
+{
+"id": "pop-lightroom-aardman",
+"pop": 1,
+"n": "Larger Than Life: Wallace & Gromit",
+"k": "spot",
+"t": "experiencia",
+"cl": "expo",
+"a": "Lightroom, 12 Lewis Cubitt Square, N1C 4DY",
+"b": "King's Cross",
+"m": "King's Cross St Pancras",
+"ll": [
+51.53737,
+-0.12605
+],
+"h": [
+"",
+"",
+"",
+"",
+"",
+"",
+""
+],
+"hb": "l",
+"w": [
+"Los muñecos de Aardman, de Wallace y Gromit a la oveja Shaun, proyectados en las paredes de una sala enorme. Dura unos 50 minutos.",
+"Likovi studija Aardman, od Wallacea i Gromita do Shaun the Sheepa, projicirani na zidove goleme dvorane. Traje oko 50 minuta.",
+"The Aardman characters, from Wallace and Gromit to Shaun the Sheep, projected on the walls of a huge room. It lasts about 50 minutes."
+],
+"un": "2027-02-21",
+"p": [
+"25 £; niños y estudiantes, 15 £",
+"25 £; djeca i studenti 15 £",
+"£25; children and students £15"
+],
+"bk": [
+"Comprad antes con hora. Alguna página antigua dice que acaba el 4 de enero, pero su web vende hasta el 21 de febrero.",
+"Kupite unaprijed, s terminom. Starija stranica navodi 4. siječnja, ali se na njihovoj web-stranici ulaznice prodaju do 21. veljače.",
+"Buy a timed ticket first. An older page says it ends on 4 January, but their website sells tickets until 21 February."
+],
+"g": [
+"Sentaos en el suelo, en el centro, para verlo por todos los lados.",
+"Sjednite na pod u sredini da vidite sa svih strana.",
+"Sit on the floor in the middle to see it on all sides."
+],
+"web": "https://lightroom.uk/",
+"kw": "Aardman, inmersivo, niños, animación, immersive, animation, Shaun the Sheep, kids",
+"src": [
+"https://www.kingscross.co.uk/event/larger-than-life-at-lightroom",
+"https://lightroom.uk/",
+"https://www.timeout.com/london/theatre/larger-than-life-starring-wallace-gromit-shaun-and-more-review"
+]
+},
+{
+"id": "pop-house-of-dreamers",
+"pop": 1,
+"n": "House of Dreamers",
+"k": "spot",
+"t": "experiencia",
+"cl": "expo",
+"a": "Immerse LDN, ExCeL Waterfront, E16 1XL",
+"b": "Canary Wharf",
+"m": "Custom House",
+"ll": [
+51.50822,
+0.02831
+],
+"h": [
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-20:00",
+"09:00-20:00",
+"10:00-19:00"
+],
+"hb": "l",
+"w": [
+"Dieciséis salas de colores de las diseñadoras Elena y Giulia Sella, hechas para tocar, jugar y hacerse fotos. Es al este, en Royal Docks.",
+"Šesnaest šarenih prostorija dizajnerica Elene i Giulije Selle, za diranje, igru i fotografiranje. Nalazi se na istoku, u Royal Docksu.",
+"Sixteen colourful rooms by the designers Elena and Giulia Sella, made to touch, play in and take photos. It is in the east, in Royal Docks."
+],
+"un": "2027-01-31",
+"hx": {
+"2027-01-01": "10:00-20:00"
+},
+"p": [
+"Desde unas 22 £",
+"Od oko 22 £",
+"From about £22"
+],
+"bk": [
+"Entrada con hora. La última es 75 minutos antes del cierre.",
+"Ulaznica s terminom. Zadnji ulaz je 75 minuta prije zatvaranja.",
+"Timed ticket. Last entry is 75 minutes before closing."
+],
+"g": [
+"Id entre semana, con ropa cómoda. La visita dura entre 60 y 90 minutos.",
+"Dođite radnim danom, u udobnoj odjeći. Posjet traje od 60 do 90 minuta.",
+"Go on a weekday, in comfortable clothes. The visit takes 60 to 90 minutes."
+],
+"web": "https://www.excel.london/news/house-of-dreamers-picks-immerse-ldn-for-uk-debut",
+"rs": "https://feverup.com/m/628172",
+"kw": "inmersivo, fotos, colores, niños, immersive, photos, colourful rooms, family",
+"src": [
+"https://littlelondoner.co.uk/event/house-of-dreamers::immerse-ldn-excel-waterfront",
+"https://squeezelondon.com/house-of-dreamers-london/"
+]
+},
+{
+"id": "pop-dennis-fleet-street",
+"pop": 1,
+"n": "Dennis and Gnasher, Fleet Street",
+"k": "spot",
+"t": "fotos",
+"cl": "expo",
+"a": "Fleet Street, EC4A",
+"b": "City",
+"m": "Blackfriars",
+"ll": [
+51.51406,
+-0.10981
+],
+"h": [
+"",
+"",
+"",
+"",
+"",
+"",
+""
+],
+"hb": "l",
+"w": [
+"Doce estatuas de Dennis the Menace y su perro, pintadas por artistas, repartidas por las calles de Fleet Street. Celebran sus 75 años.",
+"Dvanaest kipova lika Dennis the Menace i njegova psa, koje su oslikali umjetnici, u ulicama oko Fleet Streeta. Slave 75 godina lika.",
+"Twelve statues of Dennis the Menace and his dog, painted by artists, in the streets around Fleet Street. They mark his 75 years."
+],
+"un": "2027-01-15",
+"de": "2026-11-18",
+"lp": 1,
+"p": [
+"Gratis",
+"Besplatno",
+"Free"
+],
+"bk": [
+"Sin entrada. El mapa está en la web de Fleet Street Quarter.",
+"Bez ulaznice. Karta je na stranici Fleet Street Quarter.",
+"No ticket. The map is on the Fleet Street Quarter website."
+],
+"g": [
+"Seguid el mapa y terminad en la catedral de San Pablo.",
+"Pratite kartu i završite kod katedrale svetog Pavla.",
+"Follow the map and finish at St Paul's Cathedral."
+],
+"kw": "estatuas, cómic, Beano, ruta gratis, sculpture trail, comics, free, kids",
+"src": [
+"https://londonist.com/london/free-and-cheap/dennis-menace-gnasher-art-trail-fleet-street-christmas-2026",
+"https://secretldn.com/dennis-the-menace-beano-art-trail-london-winter/",
+"https://how2london.co.uk/dennis-menace-trail-fleet-street-quarter/"
+]
+},
+{
+"id": "pop-burberry-va",
+"pop": 1,
+"n": "The Burberry Trench, V&A",
+"k": "spot",
+"t": "evento",
+"cl": "expo",
+"a": "V&A, Cromwell Road, SW7 2RL",
+"b": "South Kensington",
+"m": "South Kensington",
+"ll": [
+51.49688,
+-0.17164
+],
+"h": [
+"10:00-17:45",
+"10:00-17:45",
+"10:00-17:45",
+"10:00-17:45",
+"10:00-22:00",
+"10:00-17:45",
+"10:00-17:45"
+],
+"hb": "w",
+"w": [
+"La historia de la gabardina de Burberry, contada con sus prendas. Es por los 170 años de la marca.",
+"Priča o Burberryjevu baloneru, ispričana kroz odjeću. Povod je 170 godina marke.",
+"The story of the Burberry trench coat, told through the clothes. It marks 170 years of the brand."
+],
+"un": "2027-01-03",
+"de": "2026-09-21",
+"p": [
+"Gratis",
+"Besplatno",
+"Free"
+],
+"bk": [
+"Sin entrada. Está en la Prince Consort Gallery.",
+"Bez ulaznice. Nalazi se u galeriji Prince Consort.",
+"No ticket needed. It is in the Prince Consort Gallery."
+],
+"g": [
+"Vedla junto con los trajes de Freddie Mercury, en el mismo museo.",
+"Pogledajte je zajedno s kostimima Freddieja Mercuryja, u istom muzeju.",
+"See it together with Freddie Mercury's outfits, in the same museum."
+],
+"web": "https://www.vam.ac.uk/exhibitions/the-burberry-trench-crafting-an-icon",
+"kw": "Burberry, gabardina, moda, museo, trench coat, fashion, museum, free",
+"src": [
+"https://www.vam.ac.uk/exhibitions/the-burberry-trench-crafting-an-icon",
+"https://www.countryandtownhouse.com/style/fashion/burberry-trench-va-display/"
+]
+},
+{
+"id": "pop-freddie-va",
+"pop": 1,
+"n": "Freddie Mercury: Splendid Things, V&A",
+"k": "spot",
+"t": "evento",
+"cl": "expo",
+"a": "V&A, Cromwell Road, SW7 2RL",
+"b": "South Kensington",
+"m": "South Kensington",
+"ll": [
+51.49688,
+-0.17164
+],
+"h": [
+"10:00-17:45",
+"10:00-17:45",
+"10:00-17:45",
+"10:00-17:45",
+"10:00-22:00",
+"10:00-17:45",
+"10:00-17:45"
+],
+"hb": "w",
+"w": [
+"Ocho trajes de Freddie Mercury repartidos por las salas del V&A, con la corona y la capa de la gira Magic.",
+"Osam kostima Freddieja Mercuryja raspoređenih po dvoranama muzeja V&A, s krunom i plaštem s turneje Magic.",
+"Eight Freddie Mercury outfits spread through the V&A galleries, including the crown and cloak from the Magic Tour."
+],
+"un": "2027-01-17",
+"de": "2026-10-24",
+"p": [
+"Gratis",
+"Besplatno",
+"Free"
+],
+"bk": [
+"Se entra sin reserva.",
+"Ulazi se bez rezervacije.",
+"No booking needed."
+],
+"g": [
+"Seguid el recorrido y parad en las salas de moda y de joyas.",
+"Pratite rutu i zastanite u dvoranama s modom i nakitom.",
+"Follow the trail and stop at the fashion and jewellery rooms."
+],
+"web": "https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things",
+"kw": "Queen, Freddie Mercury, trajes, rock, corona, costumes, crown, stage outfits",
+"src": [
+"https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things",
+"https://www.countryandtownhouse.com/style/fashion/fashion-exhibitions-london/"
+],
+"si": "freddie"
+},
+{
+"id": "pop-gingerbread-city",
+"pop": 1,
+"n": "The Gingerbread City",
+"k": "spot",
+"t": "evento",
+"cl": "expo",
+"a": "Space House, 1 Kemble Street, WC2B 4AN",
+"b": "Holborn",
+"m": "Holborn",
+"ll": [
+51.51478,
+-0.11951
+],
+"h": [
+"",
+"",
+"",
+"",
+"",
+"",
+""
+],
+"hb": "l",
+"w": [
+"Una ciudad de galleta de jengibre hecha por arquitectos, con cincuenta edificios comestibles.",
+"Grad od medenjaka koji su napravili arhitekti, s pedeset jestivih zgrada.",
+"A gingerbread city made by architects, with fifty edible buildings."
+],
+"un": "2027-01-03",
+"de": "2026-11-28",
+"p": [
+"13,50 £; niños, 8,50 £",
+"13,50 £; djeca 8,50 £",
+"£13.50; children £8.50"
+],
+"bk": [
+"Entrada con hora, de 10:00 a 17:30. El 31 de diciembre y el 1 de enero cambia: elegid el día al comprar.",
+"Ulaznica s terminom, od 10:00 do 17:30. Za 31. prosinca i 1. siječnja vrijede drugi sati: dan odaberite pri kupnji.",
+"Timed entry, from 10:00 to 17:30. Times change on 31 December and 1 January: pick your day when you buy."
+],
+"g": [
+"Buscad los edificios de Londres. Es la décima edición.",
+"Potražite londonske zgrade. Ovo je deseto izdanje.",
+"Look for the London buildings. This is the tenth edition."
+],
+"rs": "https://tickets.museumofarchitecture.org/events/museumofarchitecturelondon/2458598",
+"kw": "jengibre, galleta, arquitectura, Navidad, gingerbread, architecture, Christmas, kids",
+"src": [
+"https://www.londonxlondon.com/gingerbread-city-future-forward-space-house-holborn/",
+"https://christmasinlondon.co.uk/whats-on/gingerbread-city-2026/",
+"https://londonist.com/london/christmas-in-london/gingerbread-city-exhibition-london-christmas-2026-covent-garden-holborn",
+"https://tickets.museumofarchitecture.org/events/museumofarchitecturelondon/2458598"
+]
+},
+{
+"id": "pop-mundo-pixar",
+"pop": 1,
+"n": "Mundo Pixar",
+"k": "spot",
+"t": "experiencia",
+"cl": "expo",
+"a": "Fulton Road, HA9 0TF",
+"b": "Wembley",
+"m": "Wembley Park",
+"ll": [
+51.56031,
+-0.27571
+],
+"h": [
+"",
+"",
+"",
+"",
+"",
+"",
+""
+],
+"hb": "l",
+"w": [
+"Decorados a tamaño real de las películas de Pixar, para entrar y hacerse fotos. Está en Wembley, fuera del centro.",
+"Kulise iz Pixarovih filmova u stvarnoj veličini, za ulazak i fotografiranje. Nalazi se u Wembleyju, izvan središta.",
+"Life-size sets from the Pixar films that you can walk into and take photos of. It is in Wembley, outside the centre."
+],
+"un": "2027-04-11",
+"z": 1,
+"bk": [
+"Entrada con hora, mejor antes por la web. Alguna página dice que cierra en enero; Wembley Park dice el 11 de abril.",
+"Ulaznica s terminom, najbolje unaprijed na internetu. Jedna stranica navodi siječanj, a Wembley Park 11. travnja.",
+"Timed ticket, best bought online first. One page says it closes in January; Wembley Park says 11 April."
+],
+"g": [
+"Id a primera hora, que hay menos gente en las fotos.",
+"Dođite čim se otvori, dok je na fotografijama manje ljudi.",
+"Go when it opens, when there are fewer people in the photos."
+],
+"web": "https://wembleypark.com/attractions/mundo-pixar-exhibition-london/",
+"rs": "https://www.ticketmaster.co.uk/mundo-pixar-experience",
+"kw": "Pixar, Toy Story, Disney, niños, películas, kids, films, immersive",
+"src": [
+"https://wembleypark.com/attractions/mundo-pixar-exhibition-london/",
+"https://urban-adventurer.net/mundo-pixar-experience-london-extended/"
+]
+},
+{
+"id": "pop-somerset-hielo",
+"pop": 1,
+"n": "Skate at Somerset House",
+"k": "spot",
+"t": "evento",
+"cl": "navidad",
+"a": "Somerset House, Strand, WC2R 1LA",
+"b": "Strand",
+"m": "Temple",
+"ll": [
+51.51169,
+-0.11744
+],
+"h": [
+"10:00-22:45",
+"10:00-22:45",
+"10:00-22:45",
+"10:00-22:45",
+"10:00-22:45",
+"09:00-22:45",
+"09:00-22:45"
+],
+"hb": "l",
+"w": [
+"Pista de hielo en el patio de un palacio neoclásico, con un árbol de doce metros. Cada turno dura 45 minutos.",
+"Klizalište u dvorištu neoklasične palače, s borom od dvanaest metara. Svaki termin traje 45 minuta.",
+"An ice rink in the courtyard of a neoclassical palace, with a 12-metre tree. Each session lasts 45 minutes."
+],
+"un": "2027-01-10",
+"de": "2026-11-11",
+"hx": {
+"2026-12-31": "10:00-17:45"
+},
+"p": [
+"Adultos, de 13 a 28,50 £; niños, desde 11 £",
+"Odrasli od 13 do 28,50 £; djeca od 11 £",
+"Adults £13 to £28.50; children from £11"
+],
+"bk": [
+"Hay que reservar en la web. El último turno normal empieza a las 22:00.",
+"Rezervacija na stranici je obavezna. Zadnji redoviti termin počinje u 22:00.",
+"You need to book online. The last normal session starts at 22:00."
+],
+"g": [
+"Un turno de noche, con el patio iluminado. Los patines van incluidos.",
+"Večernji termin, kad je dvorište osvijetljeno. Klizaljke su uključene.",
+"An evening session, when the courtyard is lit up. Skates are included."
+],
+"web": "https://www.somersethouse.org.uk/whats-on/skate-somerset-house",
+"rs": "https://www.somersethouse.org.uk/skate-times-tickets-faqs",
+"kw": "patinar, pista de hielo, palacio, Navidad, ice skating, ice rink, Christmas",
+"src": [
+"https://www.somersethouse.org.uk/whats-on/skate-somerset-house",
+"https://thenudge.com/skate-somerset-house/",
+"https://www.timeout.com/london/news/state-at-somerset-house-2026-tickets-dates-prices-091826"
+],
+"si": "somerset-hielo"
+},
+{
+"id": "pop-winter-light",
+"pop": 1,
+"n": "Winter Light, Southbank Centre",
+"k": "spot",
+"t": "fotos",
+"cl": "navidad",
+"a": "Belvedere Road, SE1 8XX",
+"b": "South Bank",
+"m": "Waterloo",
+"ll": [
+51.50578,
+-0.11679
+],
+"h": [
+"16:00-23:00",
+"16:00-23:00",
+"16:00-23:00",
+"16:00-23:00",
+"16:00-23:00",
+"16:00-23:00",
+"16:00-23:00"
+],
+"hb": "l",
+"w": [
+"Recorrido gratis de obras de luz por los edificios y el paseo del río. Sigue una semana más que el mercado.",
+"Besplatna šetnja među svjetlosnim instalacijama na zgradama i uz rijeku. Traje tjedan dulje od sajma.",
+"A free trail of light artworks on the buildings and along the river. It goes on a week longer than the market."
+],
+"un": "2027-01-10",
+"p": [
+"Gratis",
+"Besplatno",
+"Free"
+],
+"bk": [
+"Sin reserva. Las luces se encienden a las 16:00.",
+"Bez rezervacije. Svjetla se pale u 16:00.",
+"No booking. The lights come on at 16:00."
+],
+"g": [
+"Seguid el paseo hasta el National Theatre.",
+"Nastavite šetnicom do National Theatrea.",
+"Follow the river path as far as the National Theatre."
+],
+"web": "https://www.southbankcentre.co.uk/magazine/festive-things-to-do-at-the-southbank-centre/",
+"kw": "luces, arte, río, paseo gratis, light art, free, river walk, photos",
+"src": [
+"https://www.gold-flamingo.com/2026/12/27/whats-on-in-london-28-december-2026-3-january-2027/",
+"https://www.southbankcentre.co.uk/magazine/festive-things-to-do-at-the-southbank-centre/"
+],
+"si": "southbank-luz"
+},
+{
+"id": "pop-winter-wonderland",
+"pop": 1,
+"n": "Hyde Park Winter Wonderland",
+"k": "spot",
+"t": "evento",
+"cl": "navidad",
+"a": "Hyde Park, W2 2UH",
+"b": "Hyde Park",
+"m": "Hyde Park Corner",
+"ll": [
+51.5064,
+-0.159
+],
+"h": [
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00"
+],
+"hb": "w",
+"w": [
+"La gran feria de invierno de Londres, con noria, bares bávaros, pista de hielo y más de 150 atracciones.",
+"Veliki londonski zimski sajam s panoramskim kotačem, bavarskim barovima, klizalištem i više od 150 atrakcija.",
+"London's big winter fair, with a giant wheel, Bavarian bars, an ice rink and more than 150 rides and attractions."
+],
+"un": "2027-01-03",
+"de": "2026-11-19",
+"p": [
+"Entrada de 1 a 8,25 £ según la hora; atracciones aparte",
+"Ulaz od 1 do 8,25 £, ovisno o terminu; atrakcije se plaćaju posebno",
+"Entry £1 to £8.25 depending on the time; rides cost extra"
+],
+"bk": [
+"Hay que reservar día y hora en la web. Última entrada a las 21:30.",
+"Dan i sat moraju se rezervirati na stranici. Zadnji ulaz je u 21:30.",
+"You must book a day and time online. Last entry is at 21:30."
+],
+"g": [
+"Elegid una o dos atracciones y pagadlas antes por la web.",
+"Odaberite jednu ili dvije atrakcije i platite ih unaprijed na stranici.",
+"Pick one or two rides and pay for them online beforehand."
+],
+"web": "https://hydeparkwinterwonderland.com/",
+"rs": "https://hydeparkwinterwonderland.com/tickets-guide/",
+"kw": "feria, noria, atracciones, pista de hielo, funfair, rides, ice rink, Christmas",
+"src": [
+"https://hydeparkwinterwonderland.com/",
+"https://www.gold-flamingo.com/2026/12/27/whats-on-in-london-28-december-2026-3-january-2027/"
+],
+"si": "winter-wonderland"
+},
+{
+"id": "pop-leicester-hielo",
+"pop": 1,
+"n": "Skate Leicester Square",
+"k": "spot",
+"t": "evento",
+"cl": "navidad",
+"a": "Leicester Square, WC2H 7LU",
+"b": "Leicester Square",
+"m": "Leicester Square",
+"ll": [
+51.51059,
+-0.13077
+],
+"h": [
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00"
+],
+"hb": "l",
+"w": [
+"Pista de hielo alrededor de la estatua de Shakespeare, con casetas de Navidad en la misma plaza.",
+"Klizalište oko Shakespeareova kipa, s božićnim kućicama na istom trgu.",
+"An ice rink around the Shakespeare statue, with Christmas stalls in the same square."
+],
+"un": "2027-01-03",
+"p": [
+"Unas 13 a 17 £; las casetas son gratis",
+"Oko 13 do 17 £; ulaz na sajam je besplatan",
+"About £13 to £17; the stalls are free to visit"
+],
+"bk": [
+"Mejor con reserva. El último turno es a las 21:15.",
+"Bolje je rezervirati. Zadnji je termin u 21:15.",
+"Booking is best. The last session is at 21:15."
+],
+"g": [
+"Patinad y dad luego una vuelta por las casetas.",
+"Klizajte, a zatim obiđite kućice.",
+"Skate, then have a look around the stalls."
+],
+"web": "https://www.skateleicestersquare.co.uk/",
+"rs": "https://www.skateleicestersquare.co.uk/",
+"kw": "patinar, pista de hielo, Navidad, Shakespeare, ice skating, ice rink, Christmas market",
+"src": [
+"https://www.skateleicestersquare.co.uk/",
+"https://www.gold-flamingo.com/2026/12/27/whats-on-in-london-28-december-2026-3-january-2027/"
+],
+"si": "leicester-hielo"
+}
+]
+}

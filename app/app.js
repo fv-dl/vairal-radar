@@ -504,7 +504,7 @@ let recibida = [];
 function recibe(s) { recibida = [...new Set(s.split('.'))].slice(0, 60).map(id => D.find(p => p.id === id)).filter(Boolean); if (!recibida.length) return; grupo(recibida, t(recibida.length === 1 ? 'recib1' : 'recib', { n: recibida.length }), 'recib'); $('hojac').querySelector('.hojat').insertAdjacentHTML('afterend', `<button type="button" class="btn btn--p btn--w" id="recibG">${ic('corazon')}${t(recibida.length === 1 ? 'guardar' : 'recibG')}</button>`); }
 // La copia sin conexión baja muchos archivos: espera a que la lista esté a la vista
 // un pop-up que ya estaba como sitio (si) no sale dos veces: el sitio se queda con su nota y sus vídeos y toma las fechas y el horario del pop-up
-const junta = (S, P) => { const de = new Map(S.map(p => [p.id, p])); for (const { id, si, ...q } of P) { const s = de.get(si); if (s && q.un >= HOY.f) Object.assign(s, q); else if (!s) S.push({ id, ...q }); } };
+const junta = (S, P) => { const de = new Map(S.map(p => [p.id, p])); for (const { id, si, ...q } of P) { const s = de.get(si); if (s && (!q.un || q.un >= HOY.f)) Object.assign(s, q); else if (!s) S.push({ id, ...q }); } };
 const conCopia = () => { if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) { const SW = navigator.serviceWorker, pide = () => SW.ready.then(r => r.active?.postMessage({ guarda: [CIU.id, `${CIU.id}-${lang}`] })).catch(() => {}); SW.addEventListener('controllerchange', pide); SW.register('sw.js').then(pide).catch(() => {}); } };
 // Nadie puede meter esta página dentro de la suya para que toquéis lo que no veis
 const enMarco = () => { try { return top !== self; } catch { return true; } };

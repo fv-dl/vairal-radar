@@ -1,0 +1,2770 @@
+{
+"act": "2026-12-31",
+"sitios": [
+{
+"id": "pop-girlie-gal",
+"pop": 1,
+"n": "Girlie Gal, Fresh Start Pop-Up",
+"k": "shop",
+"t": "ropa",
+"cl": "marca",
+"a": "Calle de Santa Brígida, 23, 28004",
+"b": "Chueca",
+"m": "Chueca",
+"ll": [
+40.4245,
+-3.69901
+],
+"h": [
+"10:30-20:00",
+"cerrado",
+"cerrado",
+"cerrado",
+"cerrado",
+"14:00-20:00",
+"10:30-20:00"
+],
+"hb": "w",
+"w": [
+"Una marca de lencería abre tres días en Chueca. Todos los conjuntos cuestan lo mismo.",
+"Marka donjeg rublja otvara se na tri dana u četvrti Chueca. Svi kompleti imaju istu cijenu.",
+"A lingerie brand opens for three days in Chueca. All the sets cost the same."
+],
+"un": "2027-01-04",
+"de": "2027-01-02",
+"p": [
+"Entrada gratis. Todos los conjuntos a 49 €, o 44 € si os apuntáis antes",
+"Ulaz besplatan. Svi kompleti po 49 €, ili 44 € ako se prijavite unaprijed",
+"Free entry. All sets €49, or €44 if you sign up first"
+],
+"bk": [
+"El sábado 2 una web dice que abre a las 14:00 y otra a las 10:30. Id por la tarde.",
+"Za subotu 2. siječnja jedna stranica navodi otvaranje u 14:00, a druga u 10:30. Idite poslijepodne.",
+"For Saturday 2 January one site says it opens at 14:00 and another at 10:30. Go in the afternoon."
+],
+"g": [
+"Apuntaos antes y buscad la prenda escondida de cada día: quien la encuentra gana un conjunto.",
+"Prijavite se unaprijed i potražite skriveni predmet dana: tko ga pronađe, osvaja komplet.",
+"Sign up first and look for the hidden item of the day: whoever finds it wins a set."
+],
+"web": "https://www.eventbrite.es/e/girlie-gal-fresh-start-pop-up-tickets-2007056847058",
+"rs": "https://www.eventbrite.es/e/girlie-gal-fresh-start-pop-up-tickets-2007056847058",
+"ig": "girliegal_es",
+"gen": "f",
+"kw": "lencería, bodis, conjuntos, chica, Chueca, tres días",
+"src": [
+"https://www.eventbrite.es/e/girlie-gal-fresh-start-pop-up-tickets-2007056847058",
+"https://oazis.app/en/event/girlie-gal-fresh-start-pop-up"
+]
+},
+{
+"id": "pop-coshowroom-arturo-soria",
+"pop": 1,
+"n": "The Co Gift Edit, de Coshowroom",
+"k": "shop",
+"t": "ropa",
+"cl": "marca",
+"a": "Calle de Arturo Soria, 126, planta 1, 28043",
+"b": "Ciudad Lineal",
+"m": "Arturo Soria",
+"ll": [
+40.44986,
+-3.65101
+],
+"h": [
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"12:00-18:00"
+],
+"hb": "w",
+"w": [
+"Seis marcas pequeñas comparten una tienda temporal en Arturo Soria Plaza. Hay ropa de hombre y de mujer.",
+"Šest malih marki dijeli privremenu trgovinu u centru Arturo Soria Plaza. Ima muške i ženske odjeće.",
+"Six small brands share a temporary shop in Arturo Soria Plaza. There are clothes for men and women."
+],
+"un": "2027-01-05",
+"de": "2026-11-20",
+"hx": {
+"2026-12-31": "",
+"2027-01-01": "cerrado"
+},
+"bk": [
+"El horario es el que da la web de Coshowroom para esta dirección. El 1 de enero el centro cierra.",
+"Radno vrijeme je ono koje Coshowroom navodi za ovu adresu. Centar je 1. siječnja zatvoren.",
+"The hours are the ones Coshowroom gives for this address. The centre is closed on 1 January."
+],
+"g": [
+"Probaos la ropa de Edmmond o Nanban, que suele venderse por internet.",
+"Isprobajte odjeću marki Edmmond ili Nanban, koja se uglavnom prodaje preko interneta.",
+"Try on clothes from Edmmond or Nanban, which are mostly sold online."
+],
+"web": "https://coshowroom.es",
+"gen": "mf",
+"kw": "Edmmond, Nanban, Colomas, Casale, Mas1, marcas pequeñas, regalos",
+"src": [
+"https://justretail.news/noticias/coshowroom-instala-un-espacio-efimero-en-arturo-soria-plaza/",
+"https://gastronomiaymoda.com/coshowroom-pop-up-arturo-soria-plaza-madrid/"
+]
+},
+{
+"id": "pop-diplomatico-callao",
+"pop": 1,
+"n": "Salón de Ron Diplomático",
+"k": "food",
+"t": "copas",
+"cl": "marca",
+"a": "Plaza del Callao, 1, 28013",
+"b": "Sol",
+"m": "Callao",
+"ll": [
+40.4197,
+-3.70614
+],
+"h": [
+"10:30-21:30",
+"10:30-21:30",
+"10:30-21:30",
+"10:30-21:30",
+"10:30-21:30",
+"10:30-21:30",
+"10:30-21:00"
+],
+"hb": "l",
+"w": [
+"Dan a probar gratis el ron Reserva Exclusiva con chocolate negro. Solo entran mayores de 18 años.",
+"Besplatno kušanje ruma Reserva Exclusiva s tamnom čokoladom. Ulaz je samo za starije od 18 godina.",
+"A free tasting of Reserva Exclusiva rum with dark chocolate. Over 18s only."
+],
+"un": "2027-01-05",
+"de": "2026-12-17",
+"hx": {
+"2026-12-31": "10:30-18:30",
+"2027-01-01": "cerrado"
+},
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"bk": [
+"Se entra sin reserva hasta completar el aforo. El 1 de enero está cerrado.",
+"Ulazi se bez rezervacije dok ima mjesta. Zatvoreno je 1. siječnja.",
+"No booking, you can go in until it is full. It is closed on 1 January."
+],
+"g": [
+"Probad el ron con el chocolate.",
+"Kušajte rum uz čokoladu.",
+"Try the rum with the chocolate."
+],
+"kw": "ron, Diplomático, cata, chocolate, Callao, gratis",
+"src": [
+"https://brandtenders.news/ron-diplomatico-invita-a-descubrir-el-buen-vivir-en-su-nueva-pop-up-en-el-centro-de-madrid/",
+"https://guiadelocio.es/madrid/plan/salon-ron-diplomatico-callao-madrid/"
+]
+},
+{
+"id": "pop-harry-potter-cibeles",
+"pop": 1,
+"n": "Harry Potter en la Galería de Cristal",
+"k": "spot",
+"t": "evento",
+"cl": "marca",
+"a": "Calle de Montalbán, 1, 28014",
+"b": "Retiro",
+"m": "Banco de España",
+"ll": [
+40.41832,
+-3.69198
+],
+"h": [
+"",
+"",
+"",
+"",
+"",
+"",
+""
+],
+"hb": "l",
+"w": [
+"La Navidad de Hogwarts en el Palacio de Cibeles, montada por HBO Max para su serie nueva. La visita dura entre 15 y 20 minutos.",
+"Božić u Hogwartsu u palači Cibeles, koji je HBO Max postavio za svoju novu seriju. Posjet traje od 15 do 20 minuta.",
+"Christmas at Hogwarts in the Palacio de Cibeles, set up by HBO Max for its new series. The visit takes 15 to 20 minutes."
+],
+"un": "2027-01-05",
+"de": "2026-12-13",
+"hx": {
+"2026-12-31": "11:00-17:30",
+"2027-01-01": "17:00-21:00",
+"2027-01-02": "11:00-21:00",
+"2027-01-03": "11:00-21:00",
+"2027-01-04": "11:00-21:00"
+},
+"p": [
+"Gratis con reserva",
+"Besplatno uz rezervaciju",
+"Free with a booking"
+],
+"bk": [
+"Se reserva en Fever. No hemos encontrado el horario del 5 de enero.",
+"Rezervira se na Feveru. Nismo pronašli radno vrijeme za 5. siječnja.",
+"You book on Fever. We could not find the hours for 5 January."
+],
+"g": [
+"Haced vuestro adorno para el árbol y sumad la pista de hielo, que está al lado.",
+"Izradite svoj ukras za drvce i dodajte klizalište, koje je odmah do njega.",
+"Make your own tree decoration and add the ice rink, which is right next to it."
+],
+"tk": "https://www.tiktok.com/@losmejoresdemadrid_/video/7714415053235146006",
+"kw": "Harry Potter, Hogwarts, HBO Max, magia, gratis, Cibeles",
+"src": [
+"https://press-spain.max.com/post/el-mundo-magico-de-harry-potter-la-nueva-serie-original-de-hbo-s",
+"https://www.elindependiente.com/tendencias/2026/12/01/como-conseguir-entradas-gratis-experiencia-harry-potter-madrid/"
+],
+"rs": "https://feverup.com/m/865634/en",
+"si": "harry-potter-en-la-galeria-de-cristal-de-cib"
+},
+{
+"id": "pop-movistar-km0-navidad",
+"pop": 1,
+"n": "Kilómetro 0 de la Navidad, Espacio Movistar",
+"k": "spot",
+"t": "experiencia",
+"cl": "marca",
+"a": "Gran Vía, 28, 28013",
+"b": "Sol",
+"m": "Gran Vía",
+"ll": [
+40.42036,
+-3.70191
+],
+"h": [
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"12:00-20:00"
+],
+"hb": "l",
+"w": [
+"Actividades gratis para familias en el edificio de Telefónica. Hay espacios de Disney, HBO Max, Cartoon Network y LaLiga, entre otros.",
+"Besplatne aktivnosti za obitelji u zgradi Telefónice. Među ostalima, tu su prostori Disneyja, HBO Maxa, Cartoon Networka i LaLige.",
+"Free family activities in the Telefónica building. There are spaces from Disney, HBO Max, Cartoon Network and LaLiga, among others."
+],
+"un": "2027-01-05",
+"de": "2026-12-18",
+"hx": {
+"2026-12-31": "10:00-18:00",
+"2027-01-01": "cerrado"
+},
+"p": [
+"Gratis con reserva",
+"Besplatno uz rezervaciju",
+"Free with a booking"
+],
+"bk": [
+"El horario de lunes a sábado es el general del edificio. El 1 de enero está cerrado.",
+"Radno vrijeme od ponedjeljka do subote opće je radno vrijeme zgrade. Zatvoreno je 1. siječnja.",
+"The Monday to Saturday hours are the general hours of the building. It is closed on 1 January."
+],
+"g": [
+"Reservad la visita y mirad qué actividad toca ese día.",
+"Rezervirajte posjet i pogledajte što je taj dan na programu.",
+"Book the visit and see what is on that day."
+],
+"web": "https://espacio.movistar.es",
+"rs": "https://espacio.movistar.es",
+"kw": "Movistar, Disney, HBO Max, LaLiga, niños, gratis, lluvia",
+"src": [
+"https://www.telefonica.com/es/sala-comunicacion/prensa/movistar-celebra-una-nueva-edicion-del-km-0-de-la-navidad-con-una-programacion-gratuita-de-ocio-y-entretenimiento-para-toda-la-familia/",
+"https://www.planomato.com/es/madrid/p/kilometro-0-navidad-movistar-madrid",
+"https://www.esmadrid.com/en/shopping/espacio-movistar"
+]
+},
+{
+"id": "pop-netflix-goya",
+"pop": 1,
+"n": "Netflix en El Corte Inglés de Goya",
+"k": "shop",
+"t": "friki",
+"cl": "marca",
+"a": "Calle de Goya, 76, 28009",
+"b": "Salamanca",
+"m": "Goya",
+"ll": [
+40.42434,
+-3.67476
+],
+"h": [
+"",
+"",
+"",
+"",
+"",
+"",
+""
+],
+"hb": "l",
+"w": [
+"Caseta gratis con cuatro espacios: Las guerreras K-Pop, Stranger Things, Los Bridgerton y One Piece. Dura una semana.",
+"Besplatna kućica s četiri prostora: KPop Demon Hunters, Stranger Things, Bridgerton i One Piece. Traje tjedan dana.",
+"A free stand with four spaces: KPop Demon Hunters, Stranger Things, Bridgerton and One Piece. It lasts a week."
+],
+"un": "2027-01-05",
+"de": "2026-12-29",
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"bk": [
+"Está en la calle, delante de la tienda. No han publicado el horario.",
+"Nalazi se na ulici, ispred robne kuće. Radno vrijeme nije objavljeno.",
+"It is on the street, in front of the shop. The opening hours have not been published."
+],
+"g": [
+"Haceos fotos en los cuatro espacios y mirad el barco de One Piece hecho con piezas de LEGO.",
+"Fotografirajte se u sva četiri prostora i pogledajte brod iz One Piecea složen od LEGO kockica.",
+"Take photos in all four spaces and look at the One Piece ship built from LEGO bricks."
+],
+"kw": "Netflix, K-Pop, Stranger Things, Bridgerton, One Piece, series, anime",
+"src": [
+"https://madrid365.es/cultura/una-experiencia-gratuita-de-netflix-llega-a-el-corte-ingles-de-goya-20261230-1206/",
+"https://www.culturaenserie.com/netflix-experiencia-madrid-goya-stranger-things-bridgerton-one-piece.html",
+"https://gacetinmadrid.com/2026/12/30/kpop-stranger-things-one-bridgerton-madrid-navidad/"
+]
+},
+{
+"id": "pop-winter-terrace-dani-ruinart",
+"pop": 1,
+"n": "Winter Terrace de Dani con Ruinart",
+"k": "food",
+"t": "restaurante",
+"cl": "comida",
+"a": "Calle de Sevilla, 3, 28014",
+"b": "Sol",
+"m": "Sevilla",
+"ll": [
+40.41727,
+-3.70039
+],
+"h": [
+"13:00-23:00",
+"13:00-23:00",
+"13:00-23:00",
+"13:00-23:00",
+"13:00-23:00",
+"13:00-23:00",
+"13:00-23:00"
+],
+"hb": "w",
+"w": [
+"Terraza de invierno en la azotea del Four Seasons, con aire de estación de esquí y champán Ruinart. Hay fondue de champán, carne a la piedra y chocolate caliente.",
+"Zimska terasa na krovu hotela Four Seasons, u stilu skijališta i uz šampanjac Ruinart. Nudi fondue sa šampanjcem, meso s kamena i vruću čokoladu.",
+"A winter terrace on the roof of the Four Seasons, styled like a ski resort and with Ruinart champagne. It serves champagne fondue, meat grilled on a hot stone and hot chocolate."
+],
+"de": "2026-11-27",
+"un": "2027-01-06",
+"p": [
+"72 € la fondue de champán para dos",
+"72 € za fondue sa šampanjcem za dvoje",
+"€72 for the champagne fondue for two"
+],
+"bk": [
+"Reservad mesa y preguntad por el horario si vais el 31 de diciembre o el 1 de enero.",
+"Rezervirajte stol i pitajte za radno vrijeme ako idete 31. prosinca ili 1. siječnja.",
+"Book a table and ask about the hours if you are going on 31 December or 1 January."
+],
+"g": [
+"Compartid la fondue de champán y terminad con el chocolate caliente.",
+"Podijelite fondue sa šampanjcem i završite vrućom čokoladom.",
+"Share the champagne fondue and finish with the hot chocolate."
+],
+"web": "https://www.fourseasons.com/madrid/dining/restaurants/dani/winter-terrace/",
+"kw": "fondue, champán, Ruinart, azotea, Dani García, Four Seasons, vistas, invierno",
+"src": [
+"https://travelprnews.com/article/dani-brasserie-adds-private-rooftop-dining-and-alpine-style-winter-terrace-in-madrid/",
+"https://press.fourseasons.com/es-es/madrid/hotel-news/2026/dani-festive-dining2",
+"https://press.fourseasons.com/madrid/hotel-news/2026/festive-season/",
+"https://www.fourseasons.com/madrid/dining/restaurants/dani/winter-terrace/"
+]
+},
+{
+"id": "pop-sally-hambleton-xmas",
+"pop": 1,
+"n": "Xmas Shop de Sally Hambleton",
+"k": "shop",
+"t": "regalos",
+"cl": "marca",
+"a": "Calle de Gabriel Lobo, 11, 28002",
+"b": "Chamartín",
+"m": "Cruz del Rayo",
+"ll": [
+40.44302,
+-3.68078
+],
+"h": [
+"11:00-20:00",
+"11:00-20:00",
+"11:00-20:00",
+"11:00-20:00",
+"11:00-20:00",
+"11:00-20:00",
+"cerrado"
+],
+"hb": "w",
+"w": [
+"La florista Sally Hambleton monta una tienda de Navidad inglesa enfrente de su floristería. Hay adornos, coronas y cerámica.",
+"Cvjećarka Sally Hambleton otvorila je englesku božićnu trgovinu preko puta svoje cvjećarnice. Ima ukrasa, vijenaca i keramike.",
+"The florist Sally Hambleton has set up an English Christmas shop opposite her flower shop. There are decorations, wreaths and ceramics."
+],
+"un": "2027-01-09",
+"de": "2026-11-12",
+"hx": {
+"2026-12-31": "",
+"2027-01-01": "cerrado",
+"2027-01-06": "cerrado"
+},
+"g": [
+"Llevaos un adorno para el árbol o una pieza de cerámica.",
+"Ponesite ukras za drvce ili komad keramike.",
+"Take home a tree decoration or a piece of ceramics."
+],
+"web": "https://sallyhambleton.com/en",
+"kw": "flores, Navidad inglesa, adornos, coronas, cerámica, El Viso",
+"src": [
+"https://sallyhambleton.com/en",
+"https://madridsecreto.co/navidad-inglesa-madrid-viso-estudio-flores-llena-abetos-adornos-londres/",
+"https://www.timeout.es/madrid/tiendas/los-mejores-mercadillos-navidad-madrid-este_8524"
+]
+},
+{
+"id": "pop-kiabi-colon",
+"pop": 1,
+"n": "Kiabi en la pista de Colón",
+"k": "shop",
+"t": "ropa",
+"cl": "marca",
+"a": "Plaza de Colón, 28001",
+"b": "Salamanca",
+"m": "Colón",
+"ll": [
+40.42535,
+-3.69051
+],
+"h": [
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"10:00-22:00",
+"10:00-22:00"
+],
+"hb": "l",
+"w": [
+"Espacio gratis de la marca de ropa Kiabi junto a la pista de hielo. Tiene un árbol de seis metros hecho con cajas de regalo.",
+"Besplatan kutak marke odjeće Kiabi uz klizalište. Ima šest metara visoko drvce od poklon-kutija.",
+"A free space from the clothing brand Kiabi next to the ice rink. It has a six-metre tree made of gift boxes."
+],
+"un": "2027-01-10",
+"hx": {
+"2026-12-31": "",
+"2027-01-01": "",
+"2027-01-05": "",
+"2027-01-06": ""
+},
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"bk": [
+"El horario y el último día son los de la pista de hielo de al lado. En los festivos puede cambiar.",
+"Radno vrijeme i zadnji dan preuzeti su od klizališta pokraj njega. Blagdanima se može promijeniti.",
+"The hours and the last day are those of the ice rink next to it. They may change on public holidays."
+],
+"g": [
+"Haceos una foto en el fotomatón y decorad una bola de Navidad en el taller.",
+"Fotografirajte se u foto-kabini i na radionici ukrasite božićnu kuglicu.",
+"Take a photo in the booth and decorate a bauble in the workshop."
+],
+"gen": "mf",
+"kw": "Kiabi, ropa, niños, fotomatón, taller, Colón",
+"src": [
+"https://www.puromarketing.com/174/217925/kiabi-jcdecaux-llevan-magia-navidad-pista-hielo-colon-experiencia-para-toda-familia",
+"https://www.periodicopublicidad.com/articulo/acciones-off-lin/kiabi-jcdecaux-llevan-magia-navidad-pista-hielo-colon/20261215115543181778.html",
+"https://hiretail.es/ocio-cine-y-libros/kiabi-y-jcdecaux-llevan-la-magia-de-la-navidad-a-la-pista-de-hielo-de-colon/"
+]
+},
+{
+"id": "pop-lancome-colon",
+"pop": 1,
+"n": "Casa de Navidad de Lancôme",
+"k": "shop",
+"t": "belleza",
+"cl": "marca",
+"a": "Plaza de Colón, esquina con la calle de Serrano, 28001",
+"b": "Salamanca",
+"m": "Colón",
+"ll": [
+40.42535,
+-3.69051
+],
+"h": [
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00"
+],
+"hb": "l",
+"w": [
+"Casa temporal de Lancôme junto a la pista de hielo de Colón. Os ayudan gratis a elegir perfume o maquillaje para regalar.",
+"Privremena Lancômeova kućica uz klizalište na Colónu. Besplatno vam pomažu odabrati parfem ili šminku za dar.",
+"A temporary Lancôme house next to the Colón ice rink. They help you choose perfume or make-up as a gift, free of charge."
+],
+"un": "2027-01-10",
+"de": "2026-12-04",
+"hx": {
+"2026-12-31": "",
+"2027-01-01": "",
+"2027-01-05": "",
+"2027-01-06": ""
+},
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"bk": [
+"Los festivos cierra a las 19:00. No hemos encontrado si abre el 1 y el 6 de enero.",
+"Blagdanom se zatvara u 19:00. Nismo pronašli radi li 1. i 6. siječnja.",
+"It closes at 19:00 on public holidays. We could not find out whether it opens on 1 and 6 January."
+],
+"g": [
+"Pedid consejo para un regalo y haceos la foto junto al árbol.",
+"Zatražite savjet za dar i fotografirajte se uz božićno drvce.",
+"Ask for help with a gift and take a photo next to the tree."
+],
+"kw": "Lancôme, perfume, maquillaje, belleza, regalo, Colón",
+"src": [
+"https://www.hola.com/belleza/20261221940670/regalos-exclusivos-hielo-magia-pop-up-beauty-planazo-navidad/",
+"https://madridsecreto.co/hasta-el-10-de-enero-la-casa-de-navidad-de-lancome-se-instala-en-la-plaza-de-colon-para-ayudarte-a-encontrar-el-regalo-perfecto/",
+"https://www.revistabeautyprof.com/texto-diario/mostrar/6135625/lancme-abre-puertas-casa-navidad-corazon-madrid"
+]
+},
+{
+"id": "pop-roscon-xo-bikini-bar",
+"pop": 1,
+"n": "Roscón XO de Dabiz Muñoz por porciones",
+"k": "food",
+"t": "pasteleria",
+"cl": "comida",
+"a": "Calle del Padre Damián, 23, 28036",
+"b": "Chamartín",
+"m": "Cuzco",
+"ll": [
+40.4582,
+-3.68579
+],
+"h": [
+"08:00-01:00",
+"08:00-01:00",
+"08:00-01:00",
+"08:00-01:00",
+"08:00-01:00",
+"11:00-01:00",
+"11:00-01:00"
+],
+"hb": "w",
+"w": [
+"Es la primera vez que este roscón de Reyes se vende por porciones. Lo sirven en Bikini Bar, con guayaba, lima y caramelo de palomitas.",
+"Ovaj se trokraljevski kolač prvi put prodaje na komade. Poslužuju ga u Bikini Baru, s guavom, limetom i karamelom od kokica.",
+"The first time this Three Kings' cake is sold by the slice. Bikini Bar serves it, with guava, lime and popcorn caramel."
+],
+"un": "2027-01-10",
+"p": [
+"8 € la porción; entero, 49 € en El Corte Inglés",
+"8 € po komadu; cijeli 49 € u robnoj kući El Corte Inglés",
+"€8 a slice; €49 for a whole one at El Corte Inglés"
+],
+"bk": [
+"Se vende hasta que se acaba el de ese día. En Casa de Comidas, al lado, lo sirven solo de postre.",
+"Prodaje se dok ga taj dan ima. U restoranu Casa de Comidas, odmah do bara, poslužuju ga samo kao desert.",
+"It is sold until that day's supply runs out. Casa de Comidas, next door, serves it only as a dessert."
+],
+"g": [
+"Pedid una porción con un café.",
+"Naručite komad uz kavu.",
+"Order a slice with a coffee."
+],
+"web": "https://www.bikinibarandcocktail-madrid.com/es/",
+"kw": "roscón, Dabiz Muñoz, DiverXO, Reyes, guayaba, dulce",
+"src": [
+"https://www.que.es/2026/12/14/roscon-reyes-dabiz-munoz-porciones/",
+"https://madridsecreto.co/en/dabiz-munozs-roscon-is-being-sold-by-the-slice-for-the-first-time-in-madrid-8-10/",
+"https://elfolio.es/roscon-de-reyes-de-dabiz-munoz/"
+],
+"si": "roscon-de-dabiz-munoz-por-porciones"
+},
+{
+"id": "pop-farm-rio",
+"pop": 1,
+"n": "Farm Rio",
+"k": "shop",
+"t": "ropa",
+"cl": "marca",
+"a": "Calle de José Ortega y Gasset, 5, 28006",
+"b": "Salamanca",
+"m": "Rubén Darío",
+"ll": [
+40.43064,
+-3.68762
+],
+"h": [
+"",
+"",
+"",
+"",
+"",
+"",
+""
+],
+"hb": "l",
+"w": [
+"Primera tienda en Madrid de esta marca brasileña de vestidos estampados. Abrió en octubre para tres meses.",
+"Prva madridska trgovina ove brazilske marke haljina s uzorcima. Otvorena je u listopadu na tri mjeseca.",
+"The first Madrid shop from this Brazilian brand of printed dresses. It opened in October for three months."
+],
+"un": "2027-01-15",
+"de": "2026-10-06",
+"bk": [
+"Una fuente da el 15 de enero como último día y otra cree que la tienda se queda. No han publicado el horario.",
+"Jedan izvor kao zadnji dan navodi 15. siječnja, a drugi smatra da trgovina ostaje. Radno vrijeme nije objavljeno.",
+"One source gives 15 January as the last day and another thinks the shop is staying. The opening hours have not been published."
+],
+"g": [
+"Mirad los vestidos estampados y la colección con Adidas y el Real Madrid.",
+"Pogledajte haljine s uzorcima i kolekciju s Adidasom i Real Madridom.",
+"Look at the printed dresses and the collection with Adidas and Real Madrid."
+],
+"gen": "f",
+"kw": "Brasil, vestidos, estampados, Adidas, Real Madrid, color",
+"src": [
+"https://www.theindustry.fashion/farm-rio-and-adidas-collaborate-on-real-madrid-collection-to-coincide-with-pop-up/",
+"https://www.modaes.com/global/companies/brazilian-company-farm-rio-is-expanding-its-presence-in-europe-with-a-pop-up-store-in-madrid",
+"https://fashionunited.es/noticias/retail/farm-rio-tantea-su-implantacion-en-espana-con-un-pop-up-de-tres-meses-en-madrid/2026100250837"
+],
+"si": "farm-rio-pop-up"
+},
+{
+"id": "pop-dulces-el-toro",
+"pop": 1,
+"n": "Dulces El Toro en ABC Serrano",
+"k": "shop",
+"t": "pasteleria",
+"cl": "comida",
+"a": "Calle de Serrano, 61, planta 2, 28006",
+"b": "Salamanca",
+"m": "Rubén Darío",
+"ll": [
+40.43218,
+-3.68814
+],
+"h": [
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+""
+],
+"hb": "l",
+"w": [
+"Primera tienda en Madrid de los polvorones de Tordesillas. Sigue abierta después de Reyes.",
+"Prva madridska trgovina polvorona, prhkih kolačića iz Tordesillasa. Ostaje otvorena i nakon Sveta tri kralja.",
+"The first Madrid shop for the polvorones, crumbly almond biscuits, from Tordesillas. It stays open after Three Kings' Day."
+],
+"un": "2027-01-23",
+"de": "2026-10-23",
+"p": [
+"9 € los polvorones de 350 g; de 8,50 a 9,50 € los Toritos de Chocolate",
+"9 € za 350 g polvorona; od 8,50 do 9,50 € za Toritos de Chocolate",
+"€9 for 350 g of polvorones; €8.50 to €9.50 for the Toritos de Chocolate"
+],
+"bk": [
+"Es el horario de las tiendas de ABC Serrano, de lunes a sábado. No han publicado el de los domingos.",
+"To je radno vrijeme trgovina u centru ABC Serrano, od ponedjeljka do subote. Radno vrijeme nedjeljom nije objavljeno.",
+"These are the hours of the shops in ABC Serrano, Monday to Saturday. The Sunday hours have not been published."
+],
+"g": [
+"Llevaos una caja de polvorones o los Toritos de Chocolate.",
+"Ponesite kutiju polvorona ili čokoladne Toritos de Chocolate.",
+"Take home a box of polvorones or the chocolate Toritos de Chocolate."
+],
+"kw": "polvorones, Tordesillas, dulces, chocolate, regalo, Serrano",
+"src": [
+"https://www.castillayleoneconomica.es/dulces-el-toro-desembarca-madrid-apertura-tienda-abc-serrano/",
+"https://www.actualgastro.com/dulces-el-toro-tienda-madrid-abc-serrano/",
+"https://gastroactivity.com/dulces-el-toro-madrid/"
+],
+"si": "dulces-el-toro-en-abc-serrano"
+},
+{
+"id": "pop-carrera-y-carrera-canalejas",
+"pop": 1,
+"n": "Carrera y Carrera en Galería Canalejas",
+"k": "shop",
+"t": "joyas",
+"cl": "marca",
+"a": "Plaza de Canalejas, 1, 28014",
+"b": "Sol",
+"m": "Sevilla",
+"ll": [
+40.41679,
+-3.70068
+],
+"h": [
+"10:30-20:30",
+"10:30-20:30",
+"10:30-20:30",
+"10:30-20:30",
+"10:30-20:30",
+"10:30-20:30",
+"12:00-20:00"
+],
+"hb": "w",
+"w": [
+"La casa española de joyas tiene aquí una tienda temporal desde junio. No ha dicho qué día cierra.",
+"Španjolska kuća nakita ovdje od lipnja ima privremenu trgovinu. Nije objavila kada se zatvara.",
+"The Spanish jewellery house has had a temporary shop here since June. It has not said when it closes."
+],
+"hx": {
+"2026-12-31": "",
+"2027-01-01": "cerrado",
+"2027-01-06": "cerrado"
+},
+"bk": [
+"El horario es el de la web de la marca. El 1 y el 6 de enero cierra.",
+"Radno vrijeme je s web-stranice marke. Zatvoreno je 1. i 6. siječnja.",
+"The hours come from the brand's website. It closes on 1 and 6 January."
+],
+"g": [
+"Mirad las joyas y dad una vuelta por la galería.",
+"Pogledajte nakit i prošećite galerijom.",
+"Look at the jewellery and walk round the gallery."
+],
+"web": "https://us.carreraycarrera.com/es_us/boutiques/carrera-y-carrera-galeria-canalejas",
+"sf": 1,
+"kw": "joyas, lujo, oro, anillos, Canalejas, Carrera y Carrera",
+"src": [
+"https://us.carreraycarrera.com/es_us/boutiques/carrera-y-carrera-galeria-canalejas",
+"https://www.galeriacanalejas.com/en/news-and-agenda/the-art-of-high-end-jewelry-at-galeria-canalejas-the-arrival-of-the-new-carrera-y-carrera-pop-up/"
+]
+},
+{
+"id": "pop-iglus-picos-pardos",
+"pop": 1,
+"n": "Iglús de Picos Pardos",
+"k": "food",
+"t": "restaurante",
+"cl": "comida",
+"a": "Calle de Velázquez, 62, 28001",
+"b": "Salamanca",
+"m": "Velázquez",
+"ll": [
+40.4282,
+-3.68368
+],
+"h": [
+"13:00-00:00",
+"13:00-00:00",
+"13:00-00:00",
+"13:00-00:00",
+"13:00-01:00",
+"13:00-01:00",
+"13:00-00:00"
+],
+"hb": "w",
+"w": [
+"Los iglús de invierno han vuelto a la azotea del hotel BLESS. Dentro se come fondue y raclette de queso suizo.",
+"Zimski iglui ponovno su na krovu hotela BLESS. Unutra se jedu fondue i raclette od švicarskog sira.",
+"The winter igloos are back on the roof of the BLESS hotel. Inside you eat fondue and raclette made with Swiss cheese."
+],
+"de": "2026-11-06",
+"sf": 1,
+"p": [
+"Iglú, mínimo 95 € por persona",
+"Iglu, najmanje 95 € po osobi",
+"Igloo, minimum €95 per person"
+],
+"bk": [
+"Hay que reservar el iglú, que es para 4 a 6 personas. No han publicado cuándo los quitan.",
+"Iglu treba rezervirati, a namijenjen je za 4 do 6 osoba. Nisu objavili kada ih uklanjaju.",
+"You need to book the igloo, which is for 4 to 6 people. They have not said when the igloos come down."
+],
+"g": [
+"Pedid fondue o raclette. Si sois dos, la misma carta se sirve en la terraza, fuera de los iglús.",
+"Naručite fondue ili raclette. Ako vas je dvoje, isti se jelovnik poslužuje na terasi, izvan iglua.",
+"Order the fondue or the raclette. If there are two of you, the same menu is served on the terrace, outside the igloos."
+],
+"web": "https://www.blesscollectionhotels.com/en/bless-madrid/gastronomy/picos-pardos/",
+"kw": "iglú, fondue, raclette, azotea, BLESS, queso, invierno, terraza",
+"src": [
+"https://www.blesscollectionhotels.com/en/bless-madrid/gastronomy/picos-pardos/",
+"https://theobjective.com/lifestyle/2026-12-11/los-mejores-planes-gastronomicos-para-celebrar-la-navidad-en-madrid-de-manera-exclusiva/",
+"https://larecomendadora.substack.com/p/radar-foodie-diciembre-2026"
+]
+},
+{
+"id": "pop-madkat-siroko",
+"pop": 1,
+"n": "MadKat x Siroko",
+"k": "shop",
+"t": "streetwear",
+"cl": "marca",
+"a": "Calle de Fuencarral, 2, 28004",
+"b": "Sol",
+"m": "Gran Vía",
+"ll": [
+40.42023,
+-3.7015
+],
+"h": [
+"",
+"",
+"",
+"",
+"",
+"",
+""
+],
+"hb": "l",
+"w": [
+"Primera tienda física de la marca de ropa del youtuber Rubius, con Siroko. Abrió el 18 de diciembre.",
+"Prva fizička trgovina marke odjeće youtubera Rubiusa, sa Sirokom. Otvorena je 18. prosinca.",
+"The first physical shop for the clothing brand of the YouTuber Rubius, with Siroko. It opened on 18 December."
+],
+"de": "2026-12-18",
+"p": [
+"De 12 € los calcetines a 75 € las chaquetas",
+"Od 12 € za čarape do 75 € za jakne",
+"From €12 for socks to €75 for jackets"
+],
+"bk": [
+"No han publicado el horario ni el día de cierre. Miradlo en sus redes antes de ir.",
+"Nisu objavili ni radno vrijeme ni datum zatvaranja. Prije dolaska provjerite na njihovim mrežama.",
+"They have not published the hours or the closing date. Check their social media before you go."
+],
+"g": [
+"Mirad la ropa y las cartas MadKat ONE, que solo se venden en persona.",
+"Pogledajte odjeću i kartice MadKat ONE, koje se prodaju samo uživo.",
+"Look at the clothes and the MadKat ONE cards, which are only sold in person."
+],
+"web": "https://www.siroko.com/i/store-locator",
+"ig": "madkatstore",
+"gen": "mf",
+"sf": 1,
+"kw": "Rubius, MadKat, Siroko, youtuber, zapatillas, sudaderas, cartas",
+"src": [
+"https://www.siroko.com/i/store-locator",
+"https://www.elopi23.com/articulos/tienda-madkat-madrid-rubius/"
+],
+"si": "madkat-x-siroko-pop-up"
+},
+{
+"id": "pop-skymas-hipodromo",
+"pop": 1,
+"n": "SkyMas, drones en el Hipódromo",
+"k": "spot",
+"t": "evento",
+"cl": "navidad",
+"a": "Avenida del Padre Huidobro, s/n, 28023",
+"b": "El Pardo",
+"ll": [
+40.46931,
+-3.75907
+],
+"h": [
+"",
+"",
+"",
+"",
+"",
+"",
+""
+],
+"hb": "l",
+"w": [
+"Los drones dibujan a Papá Noel, los Reyes y El Cascanueces en el cielo. Solo queda la noche del 2 de enero.",
+"Dronovi na nebu crtaju Djeda Božićnjaka, Sveta tri kralja i Orašara. Ostala je samo večer 2. siječnja.",
+"Drones draw Father Christmas, the Three Kings and The Nutcracker in the sky. Only the night of 2 January is left."
+],
+"un": "2027-01-02",
+"p": [
+"Desde 19,90 €",
+"Od 19,90 €",
+"From €19.90"
+],
+"bk": [
+"El primer pase es a las 18:30. Las entradas se compran en Fever, no en la puerta.",
+"Prva je izvedba u 18:30. Ulaznice se kupuju na Feveru, a ne na ulazu.",
+"The first show is at 18:30. You buy tickets on Fever, not at the door."
+],
+"g": [
+"Llegad con tiempo y cenad algo en el recinto.",
+"Dođite ranije i pojedite nešto na mjestu događanja.",
+"Arrive with time to spare and have something to eat there."
+],
+"rs": "https://feverup.com/m/813044",
+"kw": "drones, luces, Hipódromo, noche, espectáculo, Zarzuela",
+"src": [
+"https://newsroom.feverup.com/es-ES/274853-skymas-lleva-la-magia-de-la-navidad-al-cielo-de-madrid-con-tres-espectaculos-que-reuniran-mas-de-2-000-drones/",
+"https://www.familyplanet.es/ocio/skymas-madrid/",
+"https://madrid365.es/cultura/ocho-planes-para-disfrutar-de-madrid-este-fin-de-semana-de-diciembre-20261217-0800/"
+]
+},
+{
+"id": "pop-casita-solidaria",
+"pop": 1,
+"n": "La Casita Solidaria",
+"k": "shop",
+"t": "mercado",
+"cl": "mercado",
+"a": "Plaza de Pontejos, 28012",
+"b": "Sol",
+"m": "Sol",
+"ll": [
+40.41589,
+-3.70427
+],
+"h": [
+"12:00-20:00",
+"12:00-20:00",
+"12:00-20:00",
+"12:00-20:00",
+"12:00-20:00",
+"12:00-20:00",
+"12:00-20:00"
+],
+"hb": "l",
+"w": [
+"Venden regalos hechos a mano por 32 entidades sociales. Lo que se recauda es para ellas.",
+"Prodaju se darovi koje su ručno izradile 32 socijalne udruge. Prihod ide njima.",
+"Gifts made by hand by 32 social organisations. The money raised goes to them."
+],
+"un": "2027-01-03",
+"hx": {
+"2026-12-31": "cerrado",
+"2027-01-01": "cerrado"
+},
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"bk": [
+"Cierra el 31 de diciembre y el 1 de enero. Quedan el sábado 2 y el domingo 3.",
+"Zatvoreno je 31. prosinca i 1. siječnja. Ostaju subota 2. i nedjelja 3. siječnja.",
+"It is closed on 31 December and 1 January. Saturday 2 and Sunday 3 January are left."
+],
+"g": [
+"Elegid un regalo y preguntad qué entidad lo ha hecho.",
+"Odaberite dar i pitajte koja ga je udruga izradila.",
+"Choose a present and ask which organisation made it."
+],
+"web": "https://www.comunidad.madrid/navidad-sol",
+"kw": "solidario, artesanía, hecho a mano, regalos, Sol",
+"src": [
+"https://www.comunidad.madrid/navidad-sol",
+"https://www.eldiariodemadrid.es/sociedad/madrid-casita-solidaria-entidades-sociales/20261211150300149368.html",
+"https://vivirediciones.es/la-casita-solidaria-madrid-iv-edicion-32-entidades-sociales/"
+]
+},
+{
+"id": "pop-le-marche-casilda",
+"pop": 1,
+"n": "Le Marché de Casilda se casa",
+"k": "shop",
+"t": "mercado",
+"cl": "mercado",
+"a": "Avenida de la Victoria, 2, 28023",
+"b": "Aravaca",
+"m": "El Barrial (Cercanías)",
+"ll": [
+40.46795,
+-3.8154
+],
+"h": [
+"cerrado",
+"cerrado",
+"cerrado",
+"cerrado",
+"cerrado",
+"11:00-20:00",
+"11:00-20:00"
+],
+"hb": "l",
+"w": [
+"Última edición de este mercadillo de moda, accesorios y regalos. Está en LESìX, el centro que sustituye a Sexta Avenida.",
+"Zadnje izdanje ovog sajma mode, dodataka i darova. Održava se u centru LESìX, koji je zamijenio centar Sexta Avenida.",
+"The last edition of this market of fashion, accessories and gifts. It is at LESìX, the centre that replaced Sexta Avenida."
+],
+"un": "2027-01-03",
+"de": "2027-01-02",
+"bk": [
+"Está lejos del centro. El horario es el general de todas las ediciones.",
+"Daleko je od centra. Radno vrijeme je opće za sva izdanja.",
+"It is a long way from the centre. The hours are the general ones for all the editions."
+],
+"g": [
+"Mirad la moda y los accesorios y comprad los regalos que falten.",
+"Pogledajte odjeću i dodatke i kupite darove koji vam još nedostaju.",
+"Look at the clothes and accessories and buy any presents you still need."
+],
+"web": "https://www.lesix.es/",
+"kw": "moda, accesorios, regalos, Aravaca, LESìX, Reyes",
+"src": [
+"https://gastronomiaymoda.com/le-marche-mercadillo-navideno-casilda-se-casa-madrid/"
+]
+},
+{
+"id": "pop-mercado-del-encanto-reyes",
+"pop": 1,
+"n": "Mercado del Encanto, edición de Reyes",
+"k": "shop",
+"t": "mercado",
+"cl": "mercado",
+"a": "Calle de Sandoval, 3, 28010",
+"b": "Chamberí",
+"m": "Bilbao",
+"ll": [
+40.43006,
+-3.70331
+],
+"h": [
+"cerrado",
+"cerrado",
+"cerrado",
+"cerrado",
+"cerrado",
+"11:30-21:00",
+"11:30-20:00"
+],
+"hb": "l",
+"w": [
+"Mercado de marcas pequeñas y artesanos en La Cristalería, para los regalos de última hora. Dura dos días.",
+"Sajam malih marki i obrtnika u prostoru La Cristalería, za darove u zadnji čas. Traje dva dana.",
+"A market of small brands and makers at La Cristalería, for last-minute presents. It lasts two days."
+],
+"un": "2027-01-03",
+"de": "2027-01-02",
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"g": [
+"Buscad regalos de Reyes y preguntad por el sorteo de la cesta.",
+"Potražite darove za Sveta tri kralja i raspitajte se o nagradnoj košari.",
+"Look for Three Kings' Day presents and ask about the hamper draw."
+],
+"web": "https://mercadodelencanto.es",
+"kw": "artesanía, marcas pequeñas, regalos, Reyes, Chamberí",
+"src": [
+"https://www.vidademadrid.com/es/61963/planes-para-este-fin-de-semana-en-madrid/",
+"https://unbuendiaenmadrid.com/los-mejores-mercadillos-navidenos-madrid/",
+"https://popupsmadrid.es/"
+]
+},
+{
+"id": "pop-poderio-market-palace",
+"pop": 1,
+"n": "Poderío Market en el Hotel Palace",
+"k": "shop",
+"t": "mercado",
+"cl": "mercado",
+"a": "Plaza de las Cortes, 7, 28014",
+"b": "Las Letras",
+"m": "Banco de España",
+"ll": [
+40.41545,
+-3.6958
+],
+"h": [
+"cerrado",
+"cerrado",
+"cerrado",
+"cerrado",
+"cerrado",
+"11:00-21:00",
+"11:00-21:00"
+],
+"hb": "l",
+"w": [
+"Marcas pequeñas de moda, calzado, artesanía y decoración dentro del Hotel Palace. Dura dos días.",
+"Male marke odjeće, obuće, rukotvorina i ukrasa za dom u hotelu Palace. Traje dva dana.",
+"Small brands of fashion, shoes, crafts and homeware inside the Palace hotel. It lasts two days."
+],
+"un": "2027-01-03",
+"de": "2027-01-02",
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"bk": [
+"Una guía dice que abre a las 11:00 y otra a las 11:30.",
+"Jedan vodič navodi otvaranje u 11:00, a drugi u 11:30.",
+"One guide says it opens at 11:00 and another at 11:30."
+],
+"g": [
+"Buscad los últimos regalos de Reyes y ved de paso el hotel.",
+"Potražite zadnje darove za Sveta tri kralja i usput razgledajte hotel.",
+"Look for last-minute Three Kings' Day presents and see the hotel while you are there."
+],
+"gen": "mf",
+"kw": "moda, zapatos, artesanía, Hotel Palace, regalos, Reyes",
+"src": [
+"https://www.laguiago.com/madrid/que-hacer-madrid-fin-de-semana-1-3-enero-2027/",
+"https://madridsecreto.co/2025-hotel-palace-30-pop-up-chic-poderio-market-40/"
+]
+},
+{
+"id": "pop-cibeles-sobre-hielo",
+"pop": 1,
+"n": "Cibeles sobre hielo",
+"k": "spot",
+"t": "experiencia",
+"cl": "navidad",
+"a": "Calle de Montalbán, 1, 28014",
+"b": "Retiro",
+"m": "Banco de España",
+"ll": [
+40.41832,
+-3.69198
+],
+"h": [
+"11:20-20:50",
+"11:20-20:50",
+"11:20-20:50",
+"11:20-20:50",
+"11:20-20:50",
+"11:20-20:50",
+"11:20-20:50"
+],
+"hb": "l",
+"w": [
+"Pista de hielo bajo la cúpula de cristal del Palacio de Cibeles. Podéis ir aunque llueva.",
+"Klizalište pod staklenom kupolom palače Cibeles. Možete doći i kad pada kiša.",
+"An ice rink under the glass dome of the Palacio de Cibeles. You can go even if it rains."
+],
+"un": "2027-01-05",
+"de": "2026-12-13",
+"hx": {
+"2026-12-31": "11:20-17:20",
+"2027-01-01": "17:20-20:50",
+"2027-01-05": "11:20-13:50"
+},
+"p": [
+"7,50 € el pase de 30 minutos; guantes, 1,60 €",
+"7,50 € za termin od 30 minuta; rukavice 1,60 €",
+"€7.50 for a 30-minute session; gloves, €1.60"
+],
+"bk": [
+"Llevad guantes de casa para ahorrar.",
+"Ponesite svoje rukavice i uštedite.",
+"Bring your own gloves to save money."
+],
+"g": [
+"Patinad y reservad aparte la visita de Harry Potter, que está al lado.",
+"Kližite i zasebno rezervirajte posjet Harryju Potteru, koji je odmah do njega.",
+"Skate and book the Harry Potter visit separately, as it is right next to it."
+],
+"web": "https://www.centrocentro.org/otras-actividades-y-contenidos/cibeles-sobre-hielo-5",
+"kw": "pista de hielo, patinar, lluvia, cúpula, Cibeles, niños",
+"src": [
+"https://www.centrocentro.org/otras-actividades-y-contenidos/cibeles-sobre-hielo-5",
+"https://diario.madrid.es/blog/2026/12/04/pistas-hielo-madrid-navidad-2026/"
+],
+"si": "cibeles-sobre-hielo"
+},
+{
+"id": "pop-estacion-de-la-navidad",
+"pop": 1,
+"n": "Estación de la Navidad de Metro",
+"k": "spot",
+"t": "evento",
+"cl": "navidad",
+"a": "Plaza de Pontejos, 3, 28012",
+"b": "Sol",
+"m": "Sol",
+"ll": [
+40.41584,
+-3.70393
+],
+"h": [
+"10:00-21:30",
+"10:00-21:30",
+"10:00-21:30",
+"10:00-21:30",
+"10:00-21:30",
+"10:00-21:30",
+"10:00-21:30"
+],
+"hb": "w",
+"w": [
+"Juego de pistas de Metro para niños en la Real Casa de Postas, al lado de la Puerta del Sol. Es gratis.",
+"Potraga za tragovima za djecu koju je postavio Metro, u zgradi Real Casa de Postas uz Puertu del Sol. Besplatna je.",
+"A clue trail for children set up by Metro in the Real Casa de Postas, next to Puerta del Sol. It is free."
+],
+"un": "2027-01-05",
+"de": "2026-12-03",
+"hx": {
+"2026-12-31": "10:00-18:00",
+"2027-01-01": "cerrado",
+"2027-01-05": "10:00-18:00"
+},
+"p": [
+"Gratis",
+"Besplatno",
+"Free"
+],
+"bk": [
+"Sin reserva, por orden de llegada. El 1 de enero está cerrado.",
+"Bez rezervacije, po redu dolaska. Zatvoreno je 1. siječnja.",
+"No booking, first come, first served. It is closed on 1 January."
+],
+"g": [
+"Resolved los acertijos con los niños.",
+"Riješite zagonetke s djecom.",
+"Solve the riddles with the children."
+],
+"web": "https://www.metromadrid.es/es/noticia/llega-la-estacion-de-la-navidad-un-viaje-al-corazon-de-la-magia",
+"kw": "Metro, niños, pistas, acertijos, gratis, Sol",
+"src": [
+"https://www.metromadrid.es/es/noticia/llega-la-estacion-de-la-navidad-un-viaje-al-corazon-de-la-magia",
+"https://www.comunidad.madrid/navidad-sol"
+]
+},
+{
+"id": "pop-mercado-corte-ingles-castellana",
+"pop": 1,
+"n": "Mercado de Navidad de El Corte Inglés Castellana",
+"k": "spot",
+"t": "mercado",
+"cl": "mercado",
+"a": "Calle de Raimundo Fernández Villaverde, 65, 28003",
+"b": "Tetuán",
+"m": "Nuevos Ministerios",
+"ll": [
+40.4469,
+-3.69442
+],
+"h": [
+"12:00-22:00",
+"12:00-22:00",
+"12:00-22:00",
+"12:00-22:00",
+"12:00-22:00",
+"12:00-22:00",
+"12:00-22:00"
+],
+"hb": "l",
+"w": [
+"Mercado con mucha comida junto al metro de Nuevos Ministerios. Dabiz Muñoz tiene un puesto de palomitas y hay casetas de Disney y LEGO.",
+"Sajam s puno hrane uz stanicu metroa Nuevos Ministerios. Dabiz Muñoz ima štand s kokicama, a tu su i kućice Disneyja i LEGO-a.",
+"A market with lots of food next to Nuevos Ministerios metro. Dabiz Muñoz has a popcorn stall and there are Disney and LEGO stands."
+],
+"un": "2027-01-05",
+"de": "2026-11-05",
+"hx": {
+"2026-12-31": "12:00-17:00",
+"2027-01-01": "cerrado"
+},
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"g": [
+"Probad las palomitas del Laboratorio Dabiz Muñoz.",
+"Kušajte kokice na štandu Laboratorio Dabiz Muñoz.",
+"Try the popcorn at the Laboratorio Dabiz Muñoz."
+],
+"web": "https://www.elcorteingles.es/centroscomerciales/es/eci/centros/centro-comercial-castellana/eventos/mercadillo-navideno",
+"kw": "Dabiz Muñoz, palomitas, Disney, LEGO, comida, casetas",
+"src": [
+"https://www.elcorteingles.es/informacioncorporativa/es/comunicacion/notas-de-prensa/el-corte-ingles-reune-tradicion-gastronomia-y-ocio-para-toda-la-familia-en-su-mercado-de-navidad-de-castellana/",
+"https://www.madridiario.es/abre-mercado-navidad-corte-ingles-castellana",
+"https://foodtruckya.com/magazine/eventos/mercado-navidad-el-corte-ingles-castellana-food-trucks-2026/",
+"https://madrid365.es/servicios/vuelve-el-mercado-de-navidad-de-castellana-estas-son-todas-las-novedades-20261106-0921/"
+],
+"bk": [
+"Está en el aparcamiento exterior. El 5 de enero, una página oficial cierra a las 20:00 y otra a las 22:00.",
+"Nalazi se na vanjskom parkiralištu. Za 5. siječnja jedna službena stranica navodi zatvaranje u 20:00, a druga u 22:00.",
+"It is in the outdoor car park. For 5 January, one official page says it closes at 20:00 and another says 22:00."
+],
+"si": "mercado-de-navidad-de-el-corte-ingles-ca"
+},
+{
+"id": "pop-mg-christmas-garden",
+"pop": 1,
+"n": "MG Christmas Garden",
+"k": "spot",
+"t": "evento",
+"cl": "navidad",
+"a": "Avenida de Europa, 13, 28108",
+"b": "Alcobendas",
+"m": "La Moraleja",
+"ll": [
+40.5194,
+-3.65641
+],
+"h": [
+"12:00-22:00",
+"12:00-22:00",
+"12:00-22:00",
+"12:00-22:00",
+"12:00-22:00",
+"12:00-22:00",
+"12:00-22:00"
+],
+"hb": "w",
+"w": [
+"Jardín con pista de hielo, música en directo y puestos de comida en Moraleja Green.",
+"Vrt s klizalištem, glazbom uživo i štandovima s hranom u centru Moraleja Green.",
+"A garden with an ice rink, live music and food stalls at Moraleja Green."
+],
+"un": "2027-01-05",
+"de": "2026-12-18",
+"hx": {
+"2026-12-31": "12:00-16:00",
+"2027-01-01": "cerrado"
+},
+"p": [
+"Entrada gratis. La pista de hielo y los hinchables se pagan",
+"Ulaz besplatan. Klizalište i dvorci na napuhavanje plaćaju se",
+"Free entry. You pay for the ice rink and the bouncy castles"
+],
+"bk": [
+"Está en el jardín del Edificio Sur del centro comercial.",
+"Nalazi se u vrtu južne zgrade trgovačkog centra.",
+"It is in the garden of the south building of the shopping centre."
+],
+"g": [
+"Patinad, comed algo y quedaos a la música.",
+"Kližite, pojedite nešto i ostanite na glazbi.",
+"Skate, have something to eat and stay for the music."
+],
+"web": "https://moralejagreen.com/agenda/mg-christmas-garden/",
+"z": 1,
+"kw": "pista de hielo, food trucks, música, niños, Moraleja, jardín",
+"src": [
+"https://moralejagreen.com/agenda/mg-christmas-garden/",
+"https://www.lamiradanorte.com/la-navidad-en-moraleja-green-pista-de-hielo-musica-en-directo-y-food-trucks"
+]
+},
+{
+"id": "pop-alcala-mercado-navidad",
+"pop": 1,
+"n": "Mercado de Navidad de Alcalá de Henares",
+"k": "spot",
+"t": "evento",
+"cl": "mercado",
+"a": "Plaza de Cervantes, 28801",
+"b": "Alcalá de Henares",
+"m": "Alcalá de Henares (Cercanías)",
+"ll": [
+40.48282,
+-3.36445
+],
+"h": [
+"",
+"",
+"",
+"",
+"",
+"",
+""
+],
+"hb": "l",
+"w": [
+"32 puestos con pista de hielo y carrusel en la plaza principal de Alcalá. Va bien con una visita al centro histórico.",
+"32 štanda, klizalište i vrtuljak na glavnom trgu u Alcalái. Dobro se slaže s posjetom povijesnoj jezgri.",
+"32 stalls with an ice rink and a carousel in the main square of Alcalá. It goes well with a visit to the old town."
+],
+"un": "2027-01-06",
+"de": "2026-11-27",
+"bk": [
+"No hemos encontrado el horario de este año.",
+"Nismo pronašli ovogodišnje radno vrijeme.",
+"We could not find this year's opening hours."
+],
+"g": [
+"Comprad dulces o artesanía y dad un paseo por el centro.",
+"Kupite slatkiše ili rukotvorine i prošećite središtem.",
+"Buy sweets or crafts and walk round the centre."
+],
+"z": 1,
+"kw": "mercadillo, Alcalá, Cervantes, pista de hielo, carrusel",
+"src": [
+"https://www.ayto-alcaladehenares.es/alcala-de-henares-presenta-una-navidad-repleta-de-actividades-tradicion-cultura-y-propuestas-para-toda-la-familia/",
+"https://guiadelocio.es/madrid/plan/navidad-alcala-de-henares-2026/",
+"https://www.cronicadelhenares.com/2026/11/navidad-alcala-henares-2026-programa-belenes-cabalgata.html"
+]
+},
+{
+"id": "pop-bosque-de-los-deseos",
+"pop": 1,
+"n": "El Bosque de los Deseos",
+"k": "spot",
+"t": "evento",
+"cl": "navidad",
+"a": "Plaza de Pontejos, 28012",
+"b": "Sol",
+"m": "Sol",
+"ll": [
+40.41589,
+-3.70427
+],
+"h": [
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00",
+"10:00-22:00"
+],
+"hb": "w",
+"w": [
+"La plaza de Pontejos se llena de árboles de Navidad. Está detrás de la Puerta del Sol y no cuesta nada.",
+"Trg Pontejos pun je božićnih drvaca. Nalazi se iza Puerte del Sol i ništa se ne plaća.",
+"Plaza de Pontejos is filled with Christmas trees. It is behind Puerta del Sol and costs nothing."
+],
+"un": "2027-01-06",
+"de": "2026-12-03",
+"hx": {
+"2026-12-31": "10:00-18:00",
+"2027-01-01": "cerrado",
+"2027-01-05": "10:00-18:00",
+"2027-01-06": "17:00-22:00"
+},
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"g": [
+"Pasead entre los árboles y entrad después en la Estación de la Navidad, en la misma plaza.",
+"Prošećite među drvcima pa uđite u Božićnu stanicu na istom trgu.",
+"Walk among the trees and then visit the Christmas station in the same square."
+],
+"web": "https://www.comunidad.madrid/navidad-sol",
+"kw": "árboles, luces, deseos, niños, gratis, Sol",
+"src": [
+"https://www.comunidad.madrid/navidad-sol"
+]
+},
+{
+"id": "pop-entrevias-hielo",
+"pop": 1,
+"n": "Pista de hielo de Entrevías",
+"k": "spot",
+"t": "experiencia",
+"cl": "navidad",
+"a": "Avenida de Entrevías, frente a la estación de Asamblea de Madrid-Entrevías, 28053",
+"b": "Vallecas",
+"m": "Asamblea de Madrid-Entrevías (Cercanías)",
+"ll": [
+40.38163,
+-3.66802
+],
+"h": [
+"10:00-14:00, 16:00-22:00",
+"10:00-14:00, 16:00-22:00",
+"10:00-14:00, 16:00-22:00",
+"10:00-14:00, 16:00-22:00",
+"10:00-14:00, 16:00-22:00",
+"10:00-14:00, 16:00-22:00",
+"10:00-14:00, 16:00-22:00"
+],
+"hb": "l",
+"w": [
+"Aquí patináis sin pagar. Está frente a la estación de tren y tiene una caseta de lectura.",
+"Ovdje se kliže besplatno. Klizalište je preko puta željezničke stanice i ima kućicu za čitanje.",
+"Skating is free here. It is opposite the train station and has a reading hut."
+],
+"un": "2027-01-06",
+"de": "2026-11-27",
+"hx": {
+"2026-12-31": "",
+"2027-01-01": "",
+"2027-01-05": "",
+"2027-01-06": ""
+},
+"p": [
+"Gratis",
+"Besplatno",
+"Free"
+],
+"bk": [
+"Llevad guantes, que son obligatorios. No hemos encontrado el horario de los festivos.",
+"Ponesite rukavice, obavezne su. Nismo pronašli radno vrijeme blagdanom.",
+"Bring gloves, as they are required. We could not find the public holiday hours."
+],
+"g": [
+"Patinad y pasad por la caseta de lectura.",
+"Kližite pa svratite u kućicu za čitanje.",
+"Skate and visit the reading hut."
+],
+"kw": "pista de hielo, gratis, patinar, Vallecas, lectura, niños",
+"src": [
+"https://www.moncloa.com/2026/11/27/madrid-pista-hielo-3475557/",
+"https://www.eldiariodemadrid.es/planes-por-madrid/pistas-hielo-madrid-navidad-2026-2027-donde-patinar-precios-horarios/20261218125627149899.html",
+"https://www.planomato.com/es/madrid/p/pista-de-hielo-caseta-de-lectura-entrevias"
+]
+},
+{
+"id": "pop-navipark-mostoles",
+"pop": 1,
+"n": "Navipark Móstoles",
+"k": "spot",
+"t": "parque",
+"cl": "navidad",
+"a": "Parque Finca Liana, 28933",
+"b": "Móstoles",
+"m": "Móstoles",
+"ll": [
+40.3232,
+-3.87511
+],
+"h": [
+"17:00-22:00",
+"17:00-22:00",
+"17:00-22:00",
+"17:00-22:00",
+"17:00-00:00",
+"12:00-00:00",
+"12:00-23:00"
+],
+"hb": "w",
+"w": [
+"Parque de Navidad con luces, noria y pista de hielo. Entrar es gratis y se pagan las atracciones.",
+"Božićni park sa svjetlima, panoramskim kotačem i klizalištem. Ulaz je besplatan, a atrakcije se plaćaju.",
+"A Christmas park with lights, a big wheel and an ice rink. Entry is free and you pay for the rides."
+],
+"un": "2027-01-06",
+"de": "2026-11-21",
+"hx": {
+"2026-12-31": "12:00-18:00",
+"2027-01-01": "17:00-23:00",
+"2027-01-05": "12:00-22:00",
+"2027-01-06": "12:00-22:00"
+},
+"p": [
+"Entrada gratis. Las atracciones se pagan aparte",
+"Ulaz besplatan. Atrakcije se plaćaju zasebno",
+"Free entry. The rides cost extra"
+],
+"bk": [
+"El horario es el del programa del Ayuntamiento. Una guía dice que el 5 de enero cierra a las 18:00.",
+"Radno vrijeme je iz programa gradske uprave. Jedan vodič navodi da se 5. siječnja zatvara u 18:00.",
+"The hours come from the council's programme. One guide says it closes at 18:00 on 5 January."
+],
+"g": [
+"Id al anochecer para ver las luces.",
+"Dođite u sumrak zbog svjetala.",
+"Go at dusk to see the lights."
+],
+"web": "https://www.mostoles.es/en/agenda-actividades/parque-tematico-navidad-navipark-2026-27",
+"z": 1,
+"kw": "luces, noria, pista de hielo, atracciones, niños, Móstoles",
+"src": [
+"https://www.mostoles.es/en/agenda-actividades/parque-tematico-navidad-navipark-2026-27",
+"https://www.mostoles.es/Festejos/es/fiestas/navidad.ficheros/1504109-PROGRAMACI%C3%93N%20NAVIDAD%20M%C3%93STOLES%202026-2027.pdf",
+"https://www.madridhappypeople.com/ocio-madrid/navidad-en-mostoles/",
+"https://madridsecreto.co/en/giant-ferris-wheel-30-meters-indoor-ice-rink-navipark-mostoles-madrid/"
+],
+"si": "navipark-mostoles"
+},
+{
+"id": "pop-la-navidena",
+"pop": 1,
+"n": "La Navideña",
+"k": "spot",
+"t": "evento",
+"cl": "mercado",
+"a": "Plaza de España, 28008",
+"b": "Argüelles",
+"m": "Plaza de España",
+"ll": [
+40.4234,
+-3.7122
+],
+"h": [
+"12:00-22:00",
+"12:00-22:00",
+"12:00-22:00",
+"12:00-22:00",
+"12:00-22:00",
+"10:00-22:00",
+"10:00-22:00"
+],
+"hb": "l",
+"w": [
+"Mercado de 36 casetas de artesanía con pista de hielo natural y espectáculos gratis. Sigue abierto el día después de Reyes.",
+"Sajam s 36 kućica s rukotvorinama, klizalištem s prirodnim ledom i besplatnim predstavama. Otvoren je i dan nakon Sveta tri kralja.",
+"A market of 36 craft stalls with a real ice rink and free shows. It is still open the day after Three Kings' Day."
+],
+"un": "2027-01-07",
+"de": "2026-11-21",
+"hx": {
+"2026-12-31": "10:00-18:00",
+"2027-01-01": "10:00-22:00",
+"2027-01-05": "10:00-18:00",
+"2027-01-06": "10:00-22:00"
+},
+"p": [
+"Entrada gratis. Pista de hielo, 9,50 €, o 11,50 € con guantes",
+"Ulaz besplatan. Klizalište 9,50 €, ili 11,50 € s rukavicama",
+"Free entry. Ice rink, €9.50, or €11.50 with gloves"
+],
+"bk": [
+"El 31 de diciembre y el 5 de enero cierra antes. Unas fuentes dicen a las 18:00 y otra a las 14:00.",
+"Ranije se zatvara 31. prosinca i 5. siječnja. Neki izvori navode 18:00, a jedan 14:00.",
+"It closes earlier on 31 December and 5 January. Some sources say 18:00 and another says 14:00."
+],
+"g": [
+"Dad una vuelta por las casetas y ved el espectáculo de ese día.",
+"Prošećite među kućicama i pogledajte predstavu tog dana.",
+"Walk round the stalls and see that day's show."
+],
+"web": "https://lanavidena.com",
+"rs": "https://lanavidena.com",
+"ig": "lanavidenaplazadespana",
+"kw": "mercadillo, artesanía, pista de hielo, conciertos, plaza de España",
+"src": [
+"https://www.madrid24horas.com/madrid/navidena-vuelve-plaza-espana-pista-hielo-36-casetas-espectaculos-gratuitos/20261124125059108698.html",
+"https://www.eldebate.com/espana/madrid/20261126/36-casetas-arbol-14-metros-mercado-navidad-plaza-espana-vuelve-ano-hasta-7-enero_485432.html",
+"https://www.esmadrid.com/agenda/navidena-mercadillo-plaza-espana"
+],
+"si": "la-navidena"
+},
+{
+"id": "pop-matadero-nieve-y-hielo",
+"pop": 1,
+"n": "Navidad en Matadero: nieve y pista de hielo",
+"k": "spot",
+"t": "evento",
+"cl": "navidad",
+"a": "Plaza de Legazpi, 8, 28045",
+"b": "Arganzuela",
+"m": "Legazpi",
+"ll": [
+40.39107,
+-3.69586
+],
+"h": [
+"11:00-21:30",
+"11:00-21:30",
+"11:00-21:30",
+"11:00-21:30",
+"11:00-21:30",
+"11:00-21:30",
+"11:00-21:30"
+],
+"hb": "l",
+"w": [
+"Cae nieve artificial en la plaza cada tarde hasta el 4 de enero. La pista de hielo es de las más baratas.",
+"Na trgu svake večeri do 4. siječnja pada umjetni snijeg. Klizalište je među najjeftinijima.",
+"Artificial snow falls in the square every evening until 4 January. The ice rink is one of the cheapest."
+],
+"un": "2027-01-08",
+"de": "2026-12-04",
+"hx": {
+"2026-12-31": "cerrado",
+"2027-01-01": "cerrado"
+},
+"p": [
+"Nieve gratis. Pista de hielo, 6,50 € los 30 minutos",
+"Snijeg je besplatan. Klizalište 6,50 € za 30 minuta",
+"The snow is free. Ice rink, €6.50 for 30 minutes"
+],
+"bk": [
+"El Ayuntamiento mantiene la pista hasta el 8 de enero, aunque algún medio dice el 6. Los guantes son obligatorios.",
+"Prema gradskoj upravi klizalište radi do 8. siječnja, iako neki mediji navode 6. siječnja. Rukavice su obavezne.",
+"The city council keeps the rink open until 8 January, although one paper says 6 January. Gloves are required."
+],
+"g": [
+"Id entre las 18:00 y las 20:00, que es cuando nieva.",
+"Dođite između 18:00 i 20:00, tada pada snijeg.",
+"Go between 18:00 and 20:00, which is when it snows."
+],
+"web": "https://www.navidadmadrid.com/evento/madrid-navidad-de-encuentro/pista-de-hielo-en-matadero",
+"ig": "mataderomadrid",
+"kw": "nieve, pista de hielo, patinar, niños, Matadero, Legazpi",
+"src": [
+"https://gacetinmadrid.com/2026/12/05/pistas-hielo-madrid-navidad-2627-horarios-precios/",
+"https://www.navidadmadrid.com/evento/madrid-navidad-de-encuentro/pista-de-hielo-en-matadero"
+],
+"si": "navidad-en-matadero-nieve-y-pista-de-hie"
+},
+{
+"id": "pop-bernabeu-skywalk-cirque",
+"pop": 1,
+"n": "Bernabéu Skywalk, con Cirque du Soleil",
+"k": "spot",
+"t": "evento",
+"cl": "expo",
+"a": "Avenida de Concha Espina, 1, 28036",
+"b": "Chamartín",
+"m": "Nuevos Ministerios",
+"ll": [
+40.45226,
+-3.68851
+],
+"h": [
+"17:00-23:00",
+"17:00-23:00",
+"17:00-23:00",
+"17:00-23:00",
+"17:00-23:00",
+"12:00-23:00",
+"12:00-23:00"
+],
+"hb": "l",
+"w": [
+"Un paseo por lo alto del estadio entre decorados del espectáculo Kurios, del Cirque du Soleil. Se entra con hora.",
+"Šetnja vrhom stadiona među scenografijom predstave Kurios Cirque du Soleila. Ulazi se u točno vrijeme.",
+"A walk along the top of the stadium among sets from the Cirque du Soleil show Kurios. Entry is timed."
+],
+"un": "2027-01-10",
+"de": "2026-11-13",
+"hx": {
+"2026-12-31": "",
+"2027-01-01": "",
+"2027-01-06": ""
+},
+"p": [
+"Desde 27 €",
+"Od 27 €",
+"From €27"
+],
+"bk": [
+"Último pase a las 22:00. La estación de metro Santiago Bernabéu está cerrada.",
+"Zadnji ulaz je u 22:00. Stanica metroa Santiago Bernabéu zatvorena je.",
+"Last entry at 22:00. Santiago Bernabéu metro station is closed."
+],
+"g": [
+"Subid al anochecer para ver las luces de la ciudad.",
+"Popnite se u sumrak da vidite svjetla grada.",
+"Go up at dusk to see the city lights."
+],
+"web": "https://bernabeuskybycirquedusoleil.com/en/",
+"rs": "https://bernabeuskybycirquedusoleil.com/en/",
+"kw": "Bernabéu, Real Madrid, Cirque du Soleil, vistas, estadio, circo",
+"src": [
+"https://bernabeuskybycirquedusoleil.com/en/",
+"https://bernabeu.realmadrid.com/en-US/news/el-bernabeu-skywalk-imaginado-por-el-cirque-du-soleil"
+],
+"si": "bernabeu-skywalk-imaginado-por-cirque-du-sol"
+},
+{
+"id": "pop-bulevarte",
+"pop": 1,
+"n": "Bulevarte",
+"k": "spot",
+"t": "evento",
+"cl": "mercado",
+"a": "Bulevar de Peña Gorbea, 28053",
+"b": "Vallecas",
+"m": "Nueva Numancia",
+"ll": [
+40.39514,
+-3.66635
+],
+"h": [
+"11:00-21:30",
+"11:00-21:30",
+"11:00-21:30",
+"11:00-21:30",
+"11:00-21:30",
+"11:00-21:30",
+"11:00-21:30"
+],
+"hb": "l",
+"w": [
+"Mercadillo de artesanía en un bulevar de Vallecas, con talleres y conciertos. Sigue abierto después de Reyes.",
+"Sajam rukotvorina na bulevaru u Vallecasu, s radionicama i koncertima. Otvoren je i nakon Sveta tri kralja.",
+"A craft market on a boulevard in Vallecas, with workshops and concerts. It stays open after Three Kings' Day."
+],
+"un": "2027-01-10",
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"bk": [
+"Son unos 20 puestos al aire libre. Si llueve, miradlo antes de ir.",
+"Ima oko 20 štandova na otvorenom. Ako pada kiša, provjerite prije dolaska.",
+"There are about 20 stalls, all outdoors. If it rains, check before you go."
+],
+"g": [
+"Mirad la artesanía y quedaos por los bares del bulevar.",
+"Pogledajte rukotvorine i zadržite se u barovima na bulevaru.",
+"Look at the crafts and stay for the bars on the boulevard."
+],
+"web": "https://diario.madrid.es/blog/2026/12/11/mercadillos-navidad-madrid-2026-2027/",
+"kw": "Vallecas, artesanía, talleres, conciertos, barrio",
+"src": [
+"https://diario.madrid.es/blog/2026/12/11/mercadillos-navidad-madrid-2026-2027/"
+],
+"si": "bulevarte"
+},
+{
+"id": "pop-christmas-village-arturo-soria",
+"pop": 1,
+"n": "Christmas Village de Arturo Soria Plaza",
+"k": "spot",
+"t": "mercado",
+"cl": "mercado",
+"a": "Calle de Arturo Soria, 126, 28043",
+"b": "Ciudad Lineal",
+"m": "Arturo Soria",
+"ll": [
+40.44986,
+-3.65101
+],
+"h": [
+"12:00-22:00",
+"12:00-22:00",
+"12:00-22:00",
+"12:00-22:00",
+"12:00-22:00",
+"12:00-22:00",
+"12:00-22:00"
+],
+"hb": "l",
+"w": [
+"Casetas de comida, artesanía y papelería en las terrazas de un centro comercial. Sigue abierto después de Reyes.",
+"Kućice s hranom, rukotvorinama i papirnatom robom na terasama trgovačkog centra. Otvoreno je i nakon Sveta tri kralja.",
+"Stalls of food, crafts and stationery on the terraces of a shopping centre. It stays open after Three Kings' Day."
+],
+"un": "2027-01-10",
+"de": "2026-11-26",
+"hx": {
+"2026-12-31": "12:00-17:00",
+"2027-01-01": "cerrado"
+},
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"bk": [
+"Las fuentes no coinciden en el horario. Entre las 12:00 y las 21:00 todas lo dan por abierto.",
+"Izvori se ne slažu oko radnog vremena. Između 12:00 i 21:00 svi navode da je otvoreno.",
+"The sources do not agree on the hours. They all have it open between 12:00 and 21:00."
+],
+"g": [
+"Comed en las casetas y mirad los puestos de artesanía.",
+"Jedite u kućicama i pogledajte štandove s rukotvorinama.",
+"Eat at the stalls and look at the crafts."
+],
+"kw": "casetas, comida, artesanía, niños, Melchor, terraza",
+"src": [
+"https://hiretail.es/ocio-cine-y-libros/arturo-soria-plaza-inaugura-su-primer-christmas-village/",
+"https://www.familyplanet.es/ocio/christmas-village-arturo-soria/",
+"https://www.noroestemadrid.com/2026/12/arturo-soria-plaza-despliega-una-navidad-magica-con-actividades-para-disfrutar-en-familia"
+]
+},
+{
+"id": "pop-getavoli",
+"pop": 1,
+"n": "Getávoli, la Navidad de Getafe",
+"k": "spot",
+"t": "parque",
+"cl": "navidad",
+"a": "Recinto Ferial, 28903",
+"b": "Getafe",
+"m": "El Casar",
+"ll": [
+40.31366,
+-3.71308
+],
+"h": [
+"10:45-23:00",
+"10:45-23:00",
+"10:45-23:00",
+"10:45-23:00",
+"10:45-23:00",
+"10:45-23:00",
+"10:45-23:00"
+],
+"hb": "l",
+"w": [
+"Parque de Navidad nuevo con figuras de Playmobil, pista de hielo y atracciones. Entrar es gratis.",
+"Novi božićni park s Playmobil figurama, klizalištem i atrakcijama. Ulaz je besplatan.",
+"A new Christmas park with Playmobil figures, an ice rink and rides. Entry is free."
+],
+"un": "2027-01-10",
+"de": "2026-12-03",
+"hx": {
+"2026-12-31": "10:45-18:30",
+"2027-01-01": "18:15-23:00",
+"2027-01-05": "",
+"2027-01-06": "10:45-14:00, 16:45-23:00",
+"2027-01-08": "16:00-23:00"
+},
+"p": [
+"Entrada gratis. Pista de hielo, 12 €",
+"Ulaz besplatan. Klizalište 12 €",
+"Free entry. Ice rink, €12"
+],
+"g": [
+"Ved gratis el belén de Playmobil, de 12 metros.",
+"Besplatno pogledajte Playmobil jaslice od 12 metara.",
+"See the 12-metre Playmobil nativity scene for free."
+],
+"web": "https://www.getavoli.com/",
+"rs": "https://www.getavoli.com/",
+"z": 1,
+"kw": "Playmobil, niños, atracciones, pista de hielo, belén, Getafe",
+"src": [
+"https://www.planinfantil.es/plan/getavoli-el-parque-de-navidad-de-getafe/",
+"https://guiadelocio.es/madrid/plan/navidad-2026-getafe/",
+"https://www.getavoli.com/"
+]
+},
+{
+"id": "pop-magicas-navidades-torrejon",
+"pop": 1,
+"n": "Mágicas Navidades de Torrejón",
+"k": "spot",
+"t": "parque",
+"cl": "navidad",
+"a": "Recinto Ferial, s/n, 28850",
+"b": "Torrejón de Ardoz",
+"m": "Torrejón de Ardoz (Cercanías)",
+"ll": [
+40.44971,
+-3.47485
+],
+"h": [
+"16:00-23:00",
+"16:00-23:00",
+"16:00-23:00",
+"16:00-23:00",
+"16:00-00:00",
+"16:00-00:00",
+"16:00-23:00"
+],
+"hb": "l",
+"w": [
+"Un parque entero de luces, con noria y pista de hielo. Sigue abierto hasta el domingo después de Reyes.",
+"Cijeli park svjetala, s panoramskim kotačem i klizalištem. Otvoren je do nedjelje nakon Sveta tri kralja.",
+"A whole park of lights, with a big wheel and an ice rink. It stays open until the Sunday after Three Kings' Day."
+],
+"un": "2027-01-10",
+"de": "2026-11-14",
+"hx": {
+"2026-12-31": "cerrado",
+"2027-01-01": "16:00-23:00",
+"2027-01-05": "cerrado",
+"2027-01-07": "cerrado"
+},
+"p": [
+"7 €; los sábados, 10 €. Algunas atracciones se pagan aparte",
+"7 €; subotom 10 €. Neke se atrakcije plaćaju zasebno",
+"€7; €10 on Saturdays. Some rides cost extra"
+],
+"bk": [
+"Comprad antes por internet. Cierra el 31 de diciembre y el 5 y el 7 de enero.",
+"Kupite unaprijed na internetu. Zatvoreno je 31. prosinca te 5. i 7. siječnja.",
+"Buy online first. It is closed on 31 December and on 5 and 7 January."
+],
+"g": [
+"Evitad el sábado, que cuesta más.",
+"Izbjegavajte subotu, tada je skuplje.",
+"Avoid Saturday, which costs more."
+],
+"rs": "https://parquemagicasnavidades.es/es/",
+"ig": "magicasnavidadesmadrid",
+"z": 1,
+"kw": "luces, noria, pista de hielo, niños, atracciones, Torrejón",
+"src": [
+"https://parquemagicasnavidades.es/es/",
+"https://fiestasdetorrejon.es/magicas-navidades-2026-torrejon/"
+],
+"si": "magicas-navidades-de-torrejon"
+},
+{
+"id": "pop-mercado-colon",
+"pop": 1,
+"n": "Mercado y pista de hielo de Colón",
+"k": "spot",
+"t": "evento",
+"cl": "mercado",
+"a": "Plaza de Colón, 28001",
+"b": "Salamanca",
+"m": "Colón",
+"ll": [
+40.42535,
+-3.69051
+],
+"h": [
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00",
+"11:00-22:00"
+],
+"hb": "l",
+"w": [
+"Unos 40 puestos de moda, regalos y comida alrededor de la pista de hielo de Javier Fernández. Es de los pocos que siguen después de Reyes.",
+"Oko 40 štandova s modom, darovima i hranom oko klizališta Javiera Fernándeza. Jedan je od rijetkih otvorenih i nakon Sveta tri kralja.",
+"About 40 stalls of fashion, gifts and food around Javier Fernández's ice rink. It is one of the few that stay open after Three Kings' Day."
+],
+"un": "2027-01-10",
+"de": "2026-12-04",
+"hx": {
+"2026-12-31": "11:00-19:00",
+"2027-01-01": "16:00-22:00",
+"2027-01-05": "11:00-19:00",
+"2027-01-06": "16:00-22:00",
+"2027-01-10": "11:00-20:00"
+},
+"p": [
+"Entrada gratis. Pista de hielo, 9 € en taquilla y 10,50 € por internet; guantes, 2 €",
+"Ulaz besplatan. Klizalište 9 € na blagajni i 10,50 € preko interneta; rukavice 2 €",
+"Free entry. Ice rink, €9 at the ticket office and €10.50 online; gloves, €2"
+],
+"bk": [
+"Los horarios de los festivos son los de la pista. Una fuente dice que los puestos acaban el 6 de enero.",
+"Radno vrijeme blagdanom odnosi se na klizalište. Jedan izvor navodi da štandovi rade do 6. siječnja.",
+"The public holiday hours are for the rink. One source says the stalls finish on 6 January."
+],
+"g": [
+"Patinad media hora y mirad los puestos y la casa de Lancôme, que está al lado.",
+"Kližite pola sata i pogledajte štandove i Lancômeovu kućicu, koja je odmah do njih.",
+"Skate for half an hour and look at the stalls and the Lancôme house next to them."
+],
+"web": "https://pistadehielojavierfernandez.es",
+"rs": "https://pistadehielojavierfernandez.es",
+"kw": "mercadillo, pista de hielo, Javier Fernández, carrusel, regalos, Colón",
+"src": [
+"https://guiadelocio.es/madrid/plan/mercadillo-de-navidad-en-la-plaza-de-colon/",
+"https://diario.madrid.es/blog/2026/12/04/pistas-hielo-madrid-navidad-2026/",
+"https://www.periodistadigital.com/por-todo-lo-alto/20261202/pista-hielo-colon-madrid-navidad-2026-horarios-entradas-689405273587/"
+],
+"si": "mercado-de-navidad-de-colon"
+},
+{
+"id": "pop-mercado-de-motores-enero",
+"pop": 1,
+"n": "Mercado de Motores, edición de enero",
+"k": "spot",
+"t": "mercado",
+"cl": "mercado",
+"a": "Paseo de las Delicias, 61, 28045",
+"b": "Arganzuela",
+"m": "Delicias",
+"ll": [
+40.40039,
+-3.69384
+],
+"h": [
+"cerrado",
+"cerrado",
+"cerrado",
+"cerrado",
+"cerrado",
+"11:00-21:00",
+"11:00-20:00"
+],
+"hb": "w",
+"w": [
+"Ropa, muebles y cosas antiguas entre trenes de verdad, en el Museo del Ferrocarril. Se monta un fin de semana al mes.",
+"Odjeća, namještaj i starine među pravim vlakovima u Željezničkom muzeju. Održava se jedan vikend mjesečno.",
+"Clothes, furniture and old things among real trains at the railway museum. It is held one weekend a month."
+],
+"un": "2027-01-10",
+"de": "2027-01-09",
+"p": [
+"Entrada gratis",
+"Ulaz besplatan",
+"Free entry"
+],
+"bk": [
+"Las fechas son de la guía de turismo de Madrid. La web del mercado aún no las tiene, así que miradla antes de ir.",
+"Datumi su iz turističkog vodiča Madrida. Na stranici sajma još ih nema, pa je provjerite prije dolaska.",
+"The dates come from Madrid's tourism guide. The market's own site does not have them yet, so check it before you go."
+],
+"g": [
+"Buscad piezas de segunda mano y comed en los puestos de fuera.",
+"Potražite rabljene komade i jedite na štandovima vani.",
+"Look for second-hand pieces and eat at the stalls outside."
+],
+"web": "https://mercadodemotores.es/",
+"ig": "mercadodemotores",
+"kw": "vintage, segunda mano, trenes, muebles, antigüedades, Delicias",
+"src": [
+"https://mercadodemotores.es/",
+"https://www.madridcitytourism.com/agenda/mercado-de-motores-museo-del-ferrocarril"
+],
+"si": "mercado-de-motores"
+},
+{
+"id": "pop-naturaleza-encendida-alicia",
+"pop": 1,
+"n": "Naturaleza Encendida: Alicia",
+"k": "spot",
+"t": "experiencia",
+"cl": "navidad",
+"a": "Avenida Complutense, s/n, 28040",
+"b": "Argüelles",
+"m": "Ciudad Universitaria",
+"ll": [
+40.4436,
+-3.72816
+],
+"h": [
+"18:00-22:00",
+"18:00-22:00",
+"18:00-22:00",
+"18:00-22:00",
+"18:00-22:00",
+"18:00-22:00",
+"18:00-22:00"
+],
+"hb": "l",
+"w": [
+"Paseo de noche entre luces de Alicia en el País de las Maravillas, en el jardín botánico de la Complutense. Dura unos 45 minutos.",
+"Noćna šetnja među svjetlima iz Alise u Zemlji čudesa u botaničkom vrtu sveučilišta Complutense. Traje oko 45 minuta.",
+"A night walk among Alice in Wonderland lights, in the Complutense botanical garden. It takes about 45 minutes."
+],
+"un": "2027-01-10",
+"de": "2026-11-24",
+"hx": {
+"2026-12-31": "cerrado"
+},
+"p": [
+"Unos 18, 21 o 24 € según el día; pista de hielo aparte",
+"Oko 18, 21 ili 24 €, ovisno o danu; klizalište se plaća zasebno",
+"About €18, €21 or €24 depending on the day; the ice rink costs extra"
+],
+"bk": [
+"Entrada con hora, con pases cada 15 minutos. El 31 de diciembre cierra.",
+"Ulaznica vrijedi za točan sat, a ulazi se svakih 15 minuta. Zatvoreno je 31. prosinca.",
+"Timed tickets, with entry every 15 minutes. It is closed on 31 December."
+],
+"g": [
+"Id abrigados, que es al aire libre.",
+"Toplo se obucite, staza je na otvorenom.",
+"Wrap up warm, as it is outdoors."
+],
+"web": "https://www.naturalezaencendida.com/madrid/",
+"rs": "https://tickets.oneboxtds.com/naturalezaencendidamadrid/events",
+"kw": "luces, Alicia, jardín botánico, noche, paseo, niños",
+"src": [
+"https://www.naturalezaencendida.com/madrid/",
+"https://tickets.oneboxtds.com/naturalezaencendidamadrid/events"
+],
+"si": "naturaleza-encendida-alicia"
+},
+{
+"id": "pop-parquesur-hielo",
+"pop": 1,
+"n": "Pista de hielo sobre el lago de Parquesur",
+"k": "spot",
+"t": "evento",
+"cl": "navidad",
+"a": "Avenida de Gran Bretaña, s/n, 28916",
+"b": "Leganés",
+"m": "El Carrascal",
+"ll": [
+40.3394,
+-3.73486
+],
+"h": [
+"",
+"",
+"",
+"",
+"",
+"",
+""
+],
+"hb": "l",
+"w": [
+"Pista de hielo de 700 metros cuadrados sobre el lago del centro comercial, con 14 casetas y noria.",
+"Klizalište od 700 četvornih metara na jezeru trgovačkog centra, s 14 kućica i panoramskim kotačem.",
+"A 700-square-metre ice rink on the lake of the shopping centre, with 14 stalls and a big wheel."
+],
+"un": "2027-01-10",
+"p": [
+"Entrada gratis. Pista de hielo, de unos 9,60 a 12 € según la web de venta",
+"Ulaz besplatan. Klizalište od oko 9,60 do 12 €, ovisno o stranici za prodaju",
+"Free entry. Ice rink, about €9.60 to €12 depending on the ticket site"
+],
+"bk": [
+"No hemos encontrado el horario. Elegid la hora al comprar.",
+"Nismo pronašli radno vrijeme. Termin odaberite pri kupnji.",
+"We could not find the hours. Choose your time when you buy."
+],
+"g": [
+"Patinad sobre el lago y mirad las casetas.",
+"Kližite na jezeru i pogledajte kućice.",
+"Skate on the lake and look at the stalls."
+],
+"rs": "https://feverup.com/m/845579",
+"z": 1,
+"kw": "pista de hielo, lago, noria, casetas, Leganés, Westfield",
+"src": [
+"https://madrid365.es/cultura/westfield-parquesur-estrena-una-pista-de-hielo-natural-de-700-metros-cuadrados-sobre-su-lago-por-navidad-20261211-0857/",
+"https://leganesactivo.com/2026/12/04/pista-hielo-leganes-parquesur-fechas-precios/"
+],
+"web": "https://www.westfield.com/es/spain/parquesur/navidad-2026"
+},
+{
+"id": "pop-la-bola-negra",
+"pop": 1,
+"n": "La bola negra, la exposición",
+"k": "spot",
+"t": "evento",
+"cl": "expo",
+"a": "Gran Vía, 28, 28013",
+"b": "Sol",
+"m": "Gran Vía",
+"ll": [
+40.42036,
+-3.70191
+],
+"h": [
+"",
+"",
+"",
+"",
+"",
+"",
+""
+],
+"hb": "l",
+"w": [
+"Cómo se hizo la película de Los Javis, con vestuario y piezas del rodaje. Abre el 8 de enero en Espacio Movistar.",
+"Kako je nastao film dvojca Los Javis, s kostimima i predmetima sa snimanja. Otvara se 8. siječnja u prostoru Espacio Movistar.",
+"How the film by Los Javis was made, with costumes and pieces from the shoot. It opens on 8 January at Espacio Movistar."
+],
+"un": "2027-01-24",
+"de": "2027-01-08",
+"p": [
+"Gratis",
+"Besplatno",
+"Free"
+],
+"bk": [
+"En Barcelona piden reserva. Mirad en la web de Espacio Movistar si aquí también.",
+"U Barceloni je potrebna rezervacija. Na stranici prostora Espacio Movistar provjerite vrijedi li to i ovdje.",
+"In Barcelona you need to book. Check the Espacio Movistar website to see if you do here too."
+],
+"g": [
+"Buscad la escultura de tres metros y medio y el vestuario de Penélope Cruz.",
+"Potražite skulpturu visoku tri i pol metra i kostime Penélope Cruz.",
+"Look for the three-and-a-half-metre sculpture and Penélope Cruz's costumes."
+],
+"web": "https://espacio.movistar.es",
+"kw": "cine, Los Javis, Penélope Cruz, vestuario, gratis, Gran Vía",
+"src": [
+"https://www.infobae.com/espana/cultura/2026/12/30/la-exposicion-gratuita-sobre-la-bola-negra-en-madrid-y-barcelona-que-muestra-secretos-que-no-caben-en-la-pelicula/",
+"https://www.planomato.com/es/madrid/p/exposicion-la-bola-negra-madrid"
+]
+},
+{
+"id": "pop-playmobil-valdebebas",
+"pop": 1,
+"n": "Figuras gigantes de Playmobil",
+"k": "spot",
+"t": "evento",
+"cl": "expo",
+"a": "Calle de Jordi Solé Tura, 34, 28055",
+"b": "Hortaleza",
+"m": "Valdebebas (Cercanías)",
+"ll": [
+40.49288,
+-3.607
+],
+"h": [
+"09:00-22:00",
+"09:00-22:00",
+"09:00-22:00",
+"09:00-22:00",
+"09:00-22:00",
+"09:00-22:00",
+"09:00-22:00"
+],
+"hb": "l",
+"w": [
+"Muñecos de Playmobil de hasta 1,60 metros en un centro cultural. Hay también un belén con figuras de 60 centímetros.",
+"Playmobil figure visoke do 1,60 metara u kulturnom centru. Tu su i jaslice s figurama od 60 centimetara.",
+"Playmobil figures up to 1.60 metres tall in an arts centre. There is also a nativity scene with 60-centimetre figures."
+],
+"un": "2027-01-31",
+"de": "2026-12-01",
+"hx": {
+"2026-12-31": "09:00-15:00",
+"2027-01-01": "cerrado"
+},
+"p": [
+"Gratis",
+"Besplatno",
+"Free"
+],
+"bk": [
+"Está en el Centro Cultural Alfonso Ussía, en Valdebebas. El horario es el del centro.",
+"Izložba je u Centru Cultural Alfonso Ussía u Valdebebasu. Radno vrijeme je ono centra.",
+"It is in the Centro Cultural Alfonso Ussía, in Valdebebas. The hours are the centre's."
+],
+"g": [
+"Haceos una foto con los más altos.",
+"Fotografirajte se s najvišima.",
+"Take a photo with the tallest ones."
+],
+"kw": "Playmobil, muñecos, belén, niños, gratis, Valdebebas",
+"src": [
+"https://www.elespanol.com/madrid/ocio/20261211/exposicion-xxl-madrid-belen-figuras-centimetros-playmobil-llegan-altura/1003744480768_0.html",
+"https://eldistrito.es/playmobil-en-valdebebas-donde-ver-las-figuras-gigantes/"
+]
+},
+{
+"id": "pop-villa-magna-hielo",
+"pop": 1,
+"n": "Pista de hielo del Rosewood Villa Magna",
+"k": "spot",
+"t": "experiencia",
+"cl": "navidad",
+"a": "Paseo de la Castellana, 22, 28046",
+"b": "Salamanca",
+"m": "Rubén Darío",
+"ll": [
+40.42994,
+-3.68817
+],
+"h": [
+"17:00-22:00",
+"17:00-22:00",
+"17:00-22:00",
+"17:00-22:00",
+"17:00-22:00",
+"14:00-22:00",
+"14:00-22:00"
+],
+"hb": "w",
+"w": [
+"El jardín del hotel se convierte en pista de hielo, con chocolate y churros. Sigue todo enero.",
+"Hotelski vrt pretvoren je u klizalište, uz čokoladu i churrose. Radi cijeli siječanj.",
+"The hotel garden becomes an ice rink, with hot chocolate and churros. It stays all January."
+],
+"un": "2027-01-31",
+"de": "2026-11-27",
+"hx": {
+"2026-12-31": "",
+"2027-01-01": "14:00-22:00",
+"2027-01-06": "14:00-22:00",
+"2027-01-11": "cerrado",
+"2027-01-12": "cerrado",
+"2027-01-13": "cerrado",
+"2027-01-14": "cerrado",
+"2027-01-18": "cerrado",
+"2027-01-19": "cerrado",
+"2027-01-20": "cerrado",
+"2027-01-21": "cerrado",
+"2027-01-25": "cerrado",
+"2027-01-26": "cerrado",
+"2027-01-27": "cerrado",
+"2027-01-28": "cerrado"
+},
+"p": [
+"Unos 24 o 25 € con chocolate y churros, según la fuente",
+"Oko 24 ili 25 € s čokoladom i churrosima, ovisno o izvoru",
+"About €24 or €25 with hot chocolate and churros, depending on the source"
+],
+"bk": [
+"Los guantes son obligatorios. Desde el 10 de enero solo abre de viernes a domingo, y una página del hotel da el 25 de enero como último día.",
+"Rukavice su obavezne. Od 10. siječnja otvoreno je samo od petka do nedjelje, a jedna stranica hotela kao zadnji dan navodi 25. siječnja.",
+"Gloves are required. From 10 January it only opens from Friday to Sunday, and one page of the hotel's website gives 25 January as the last day."
+],
+"g": [
+"Tomad el chocolate con churros después de patinar.",
+"Nakon klizanja naručite čokoladu s churrosima.",
+"Have the hot chocolate with churros after skating."
+],
+"web": "https://www.rosewoodhotels.com/es/villa-magna/experiences/calendar/apres-skate-lounge",
+"kw": "pista de hielo, hotel, chocolate, churros, jardín, Castellana",
+"src": [
+"https://www.rosewoodhotels.com/es/villa-magna/experiences/calendar/apres-skate-lounge",
+"https://picasso.rosewoodhotelgroup.com/asset/d895cfd0-6e6a-4011-9fb4-e9d27f5bdda8/Rosewood-Villa-Magna-Brochure-Festive-2026-ESP-ENG.pdf"
+]
+},
+{
+"id": "pop-la-odisea-matadero",
+"pop": 1,
+"n": "La Odisea, el viaje inmersivo",
+"k": "spot",
+"t": "experiencia",
+"cl": "expo",
+"a": "Plaza de Legazpi, 8, Nave 16, 28045",
+"b": "Arganzuela",
+"m": "Legazpi",
+"ll": [
+40.39162,
+-3.69907
+],
+"h": [
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-20:00"
+],
+"hb": "w",
+"w": [
+"El viaje de Ulises con proyecciones gigantes en una nave de Matadero. Dura unos 90 minutos.",
+"Odisejevo putovanje s golemim projekcijama u dvorani Matadera. Traje oko 90 minuta.",
+"The journey of Ulysses with giant projections in a hall at Matadero. It lasts about 90 minutes."
+],
+"un": "2027-02-01",
+"hx": {
+"2026-12-31": "cerrado",
+"2027-01-01": "cerrado",
+"2027-01-02": "10:00-20:00",
+"2027-01-05": "10:00-13:00",
+"2027-01-06": "cerrado"
+},
+"p": [
+"Desde 14,90 € los lunes que no son festivos; el resto de días, desde 19,90 €",
+"Od 14,90 € ponedjeljkom kad nije blagdan; ostalim danima od 19,90 €",
+"From €14.90 on Mondays that are not public holidays; from €19.90 on other days"
+],
+"bk": [
+"Comprad con hora. Hay entradas hasta el 1 de febrero y su web dice que saldrán más fechas.",
+"Kupite ulaznicu za točan sat. Ulaznica ima do 1. veljače, a na stranici piše da će biti i novih datuma.",
+"Buy a timed ticket. There are tickets until 1 February and their website says more dates will be released."
+],
+"g": [
+"Id un lunes, que es el día más barato, y ved luego la nieve de la plaza.",
+"Idite ponedjeljkom, kad je najjeftinije, a zatim pogledajte snijeg na trgu.",
+"Go on a Monday, the cheapest day, and then see the snow in the square."
+],
+"web": "https://madridartesdigitales.com/en/exhibitions/the-odyssey/",
+"rs": "https://madridartesdigitales.com/en/exhibitions/the-odyssey/",
+"kw": "Ulises, inmersiva, proyecciones, Matadero, mitología",
+"src": [
+"https://madridartesdigitales.com/en/exhibitions/the-odyssey/",
+"https://www.esmadrid.com/en/whats-on/odyssey-immersive-journey-mad-madrid-artes-digitales-immersive-experiences-centre",
+"https://www.atrapalo.com/entradas/la-odisea-el-viaje-inmersivo_e4952964/"
+],
+"si": "la-odisea-el-viaje-inmersivo-mad"
+},
+{
+"id": "pop-carne-y-arena",
+"pop": 1,
+"n": "Carne y Arena, de Alejandro G. Iñárritu",
+"k": "spot",
+"t": "experiencia",
+"cl": "expo",
+"a": "Calle de Fuencarral, 3, 28004",
+"b": "Sol",
+"m": "Gran Vía",
+"ll": [
+40.42043,
+-3.70161
+],
+"h": [
+"cerrado",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"11:00-20:00",
+"11:00-20:00"
+],
+"hb": "w",
+"w": [
+"Realidad virtual que os pone en la piel de quienes cruzan la frontera. Ganó un Óscar especial.",
+"Virtualna stvarnost koja vas stavlja u kožu ljudi koji prelaze granicu. Dobila je posebnog Oscara.",
+"Virtual reality that puts you in the shoes of people crossing the border. It won a special Oscar."
+],
+"un": "2027-02-14",
+"de": "2026-12-12",
+"hx": {
+"2027-01-01": "cerrado",
+"2027-01-06": "cerrado"
+},
+"p": [
+"Gratis con reserva",
+"Besplatno uz rezervaciju",
+"Free with a booking"
+],
+"bk": [
+"Desde 15 años. Cierra los lunes y el 1 y el 6 de enero.",
+"Od 15 godina. Zatvoreno je ponedjeljkom te 1. i 6. siječnja.",
+"From age 15. It closes on Mondays and on 1 and 6 January."
+],
+"g": [
+"Reservad el lunes, que es cuando salen las plazas de la semana siguiente.",
+"Rezervirajte ponedjeljkom, kad se objavljuju mjesta za sljedeći tjedan.",
+"Book on a Monday, when the places for the following week come out."
+],
+"web": "https://espacio.fundaciontelefonica.com/evento/carne-y-arena-alejandro-g-inarritu/",
+"rs": "https://espacio.fundaciontelefonica.com/evento/carne-y-arena-alejandro-g-inarritu/",
+"ig": "espacioftef",
+"kw": "realidad virtual, cine, Iñárritu, Óscar, gratis, Gran Vía",
+"src": [
+"https://espacio.fundaciontelefonica.com/evento/carne-y-arena-alejandro-g-inarritu/"
+],
+"si": "carne-y-arena-de-alejandro-g-inarritu"
+},
+{
+"id": "pop-van-cleef-ode-to-nature",
+"pop": 1,
+"n": "An Ode to Nature, Van Cleef & Arpels",
+"k": "spot",
+"t": "evento",
+"cl": "expo",
+"a": "Calle de José Ortega y Gasset, 8, 28006",
+"b": "Salamanca",
+"m": "Rubén Darío",
+"ll": [
+40.43026,
+-3.68611
+],
+"h": [
+"11:00-20:00",
+"11:00-20:00",
+"11:00-20:00",
+"11:00-20:00",
+"11:00-20:00",
+"11:00-20:00",
+"cerrado"
+],
+"hb": "w",
+"w": [
+"38 joyas antiguas inspiradas en flores y animales, con documentos del archivo. Está dentro de la tienda.",
+"38 starih komada nakita nadahnutih cvijećem i životinjama, uz dokumente iz arhiva. Izložba je u trgovini.",
+"38 vintage jewels inspired by flowers and animals, with papers from the archive. It is inside the shop."
+],
+"un": "2027-02-14",
+"de": "2026-09-15",
+"hx": {
+"2026-12-31": "",
+"2027-01-01": "",
+"2027-01-06": ""
+},
+"bk": [
+"No hemos encontrado las condiciones de entrada, así que preguntad antes de ir. La marca da el 14 de febrero como último día y una revista el 18 de enero.",
+"Nismo pronašli uvjete ulaska, pa pitajte prije dolaska. Marka kao zadnji dan navodi 14. veljače, a jedan časopis 18. siječnja.",
+"We could not find the entry conditions, so ask before you go. The brand gives 14 February as the last day and one magazine says 18 January."
+],
+"g": [
+"Mirad las piezas y los documentos del archivo.",
+"Pogledajte komade i dokumente iz arhiva.",
+"Look at the pieces and the archive papers."
+],
+"web": "https://www.vancleefarpels.com/cz/en/the-maison/newsroom/an-ode-to-nature-an-exhibition-in-madrid-spain.html",
+"ig": "vancleefarpels",
+"kw": "joyas, lujo, flores, animales, exposición, Salamanca",
+"src": [
+"https://www.vancleefarpels.com/cz/en/the-maison/newsroom/an-ode-to-nature-an-exhibition-in-madrid-spain.html"
+],
+"si": "an-ode-to-nature-van-cleef-arpels"
+},
+{
+"id": "pop-madrid-brick-city",
+"pop": 1,
+"n": "Madrid Brick City",
+"k": "spot",
+"t": "evento",
+"cl": "expo",
+"a": "Calle de Hortaleza, 63, 28004",
+"b": "Chueca",
+"m": "Chueca",
+"ll": [
+40.42408,
+-3.69849
+],
+"h": [
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"11:00-19:00",
+"11:00-15:00"
+],
+"hb": "w",
+"w": [
+"Edificios de Madrid hechos con piezas de LEGO, en la sede de los arquitectos. Es gratis.",
+"Madridske zgrade složene od LEGO kockica u sjedištu komore arhitekata. Ulaz je besplatan.",
+"Madrid buildings made from LEGO bricks, at the architects' headquarters. It is free."
+],
+"un": "2027-02-19",
+"de": "2026-12-21",
+"hx": {
+"2026-12-31": "cerrado",
+"2027-01-01": "cerrado",
+"2027-01-06": "cerrado"
+},
+"p": [
+"Gratis",
+"Besplatno",
+"Free"
+],
+"bk": [
+"Cierra el 1 y el 6 de enero. Los talleres de Navidad para niños ya estaban completos.",
+"Zatvoreno je 1. i 6. siječnja. Božićne radionice za djecu već su bile popunjene.",
+"It closes on 1 and 6 January. The Christmas workshops for children were already full."
+],
+"g": [
+"Buscad los edificios que conocéis.",
+"Potražite zgrade koje poznajete.",
+"Look for the buildings you know."
+],
+"web": "https://www.fundacionibercaja.es/actividades/exposiciones/madrid-brick-city-madrid/",
+"kw": "LEGO, arquitectura, maquetas, niños, gratis, Chueca",
+"src": [
+"https://www.fundacionibercaja.es/actividades/exposiciones/madrid-brick-city-madrid/",
+"https://www.coam.org/actualidad-agenda-coam-madrid-brick-city-arquitectura-viva-a-escala-lego/"
+],
+"si": "madrid-brick-city"
+},
+{
+"id": "pop-human-universe",
+"pop": 1,
+"n": "Human Universe, The Experience",
+"k": "spot",
+"t": "evento",
+"cl": "expo",
+"a": "Paseo de las Delicias, 61, 28045",
+"b": "Arganzuela",
+"m": "Delicias",
+"ll": [
+40.39794,
+-3.68879
+],
+"h": [
+"cerrado",
+"cerrado",
+"16:00-19:30",
+"16:00-19:30",
+"16:00-20:00",
+"11:00-13:30, 16:00-20:00",
+"11:00-13:30, 16:00-20:00"
+],
+"hb": "l",
+"w": [
+"Exposición sobre el interior del cuerpo humano, con proyecciones y realidad virtual. Dura unos 70 minutos.",
+"Izložba o unutrašnjosti ljudskog tijela, s projekcijama i virtualnom stvarnošću. Traje oko 70 minuta.",
+"An exhibition about the inside of the human body, with projections and virtual reality. It lasts about 70 minutes."
+],
+"un": "2027-02-28",
+"de": "2026-09-11",
+"hx": {
+"2026-12-31": "",
+"2027-01-01": "",
+"2027-01-06": ""
+},
+"p": [
+"16,50 € de miércoles a viernes; 17,50 € fines de semana y festivos",
+"16,50 € od srijede do petka; 17,50 € vikendom i blagdanom",
+"€16.50 from Wednesday to Friday; €17.50 at weekends and on public holidays"
+],
+"bk": [
+"Se entra por el Museo del Ferrocarril. La han alargado hasta el 28 de febrero.",
+"Ulazi se kroz Željeznički muzej. Produljena je do 28. veljače.",
+"You go in through the railway museum. It has been extended until 28 February."
+],
+"g": [
+"Haced las dos experiencias de realidad virtual, que van con la entrada.",
+"Isprobajte oba iskustva virtualne stvarnosti, uključena su u ulaznicu.",
+"Do both virtual reality experiences, which are included in the ticket."
+],
+"web": "https://humanuniverse.com/en/",
+"rs": "https://humanuniverse.com/en/tickets/",
+"kw": "cuerpo humano, inmersiva, realidad virtual, ciencia, Delicias",
+"src": [
+"https://humanuniverse.com/en/tickets/",
+"https://lunaspasajeras.com/2026/12/01/human-universe-amplia-su-estancia-en-madrid-hasta-febrero-de-2027/"
+],
+"si": "human-universe-the-experience"
+},
+{
+"id": "pop-smithsonian-entre-estrellas",
+"pop": 1,
+"n": "Smithsonian Entre Estrellas",
+"k": "spot",
+"t": "experiencia",
+"cl": "expo",
+"a": "Calle de Raimundo Fernández Villaverde, 57, 28003",
+"b": "Tetuán",
+"m": "Nuevos Ministerios",
+"ll": [
+40.44668,
+-3.69625
+],
+"h": [
+"cerrado",
+"cerrado",
+"",
+"",
+"",
+"",
+""
+],
+"hb": "l",
+"w": [
+"Viaje por el espacio con gafas de realidad virtual. Dura unos 40 minutos.",
+"Putovanje svemirom s naočalama za virtualnu stvarnost. Traje oko 40 minuta.",
+"A trip through space with virtual reality glasses. It lasts about 40 minutes."
+],
+"un": "2027-02-28",
+"de": "2026-10-02",
+"p": [
+"Desde unos 17 €",
+"Od oko 17 €",
+"From about €17"
+],
+"bk": [
+"Abre de miércoles a domingo, con pases a una hora fija. A partir de 10 años; se entra entre Orense 3 y 5.",
+"Otvoreno je od srijede do nedjelje, a ulazi se u točno vrijeme. Za starije od 10 godina; ulaz je između brojeva 3 i 5 u ulici Orense.",
+"It opens Wednesday to Sunday, with timed entry. For ages 10 and over; the entrance is between numbers 3 and 5 on Calle de Orense."
+],
+"g": [
+"Sacad la entrada en Fever y calculad una hora en total.",
+"Kupite ulaznicu na Feveru i računajte na sat vremena ukupno.",
+"Buy the ticket on Fever and allow an hour in all."
+],
+"rs": "https://feverup.com/m/736739/en",
+"kw": "espacio, planetas, realidad virtual, Smithsonian, Fever",
+"src": [
+"https://newsroom.feverup.com/es-ES/272783-madrid-da-la-bienvenida-a-smithsonian-entre-estrellas-adentrate-en-su-nuevo-universo/",
+"https://www.madrid24horas.com/event/madrid/smithsonian-entre-estrellas-experiencia-inmersiva/20261005140030107936.html"
+]
+}
+]
+}
