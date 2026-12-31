@@ -51,7 +51,7 @@ Para cada envío nuevo, subid uno `CURRENT_PROJECT_VERSION`.
 ## Hasta la App Store
 
 1. Textos: están en `tienda/`. Leedlos antes. Si alguna función no está en esa versión, quitad su línea.
-2. Capturas, al menos una de cada: iPhone mediano con Dynamic Island (1206 × 2622) e iPad de 13 pulgadas (2064 × 2752). Las fotos del paseo de GitHub ya tienen la medida del iPhone.
+2. Capturas, al menos una de cada: iPhone mediano con Dynamic Island (1206 × 2622) e iPad de 13 pulgadas (2064 × 2752). Las fotos del paseo de GitHub ya tienen la medida del iPhone. No saquéis a Nuska con los zapatos de suela roja ni a Pip con el forro de cuadros: recuerdan a marcas conocidas.
 3. Política de privacidad: una dirección pública, obligatoria. El enlace tiene que estar también dentro de la app.
 4. Dirección de ayuda: una página pública donde os puedan escribir.
 5. Privacidad: lo de abajo.
@@ -79,6 +79,8 @@ El reproductor de TikTok es lo más delicado. Apple pide un permiso aparte si lo
 **Que es una web metida en una app (norma 4.2).** Es el riesgo principal. Lo que ayuda: mapa y sitios sin conexión, distancia y brújula del iPhone, citas en el calendario, compartir con la hoja del sistema, vibración, juegos y ninguna barra de navegador. No hay garantía. Contadlo en la nota.
 
 **Que usáis vídeos o el nombre de TikTok sin permiso (5.2).** Se usa su reproductor oficial y no se descarga nada. El nombre no va en el título, en el subtítulo ni en las palabras clave. No lo pongáis en las capturas.
+
+**Que ya hay otra app con ese nombre.** «Viral Radar» existe en la App Store. Reservad pronto «vAIral Radar» en App Store Connect y mirad antes el nombre en [TMview](https://www.tmdn.org/tmview/), el buscador de marcas europeo.
 
 **Que «viral» es una promesa.** En la app de iPhone el orden sale de cuántas cuentas distintas enseñan cada sitio en los vídeos que la app enlaza, y la app lo explica.
 
