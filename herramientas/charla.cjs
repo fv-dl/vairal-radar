@@ -41,7 +41,7 @@ const P = [
   ['hr', [['kava i muzej sutra u jedanaest i pol kod Santa Ane, složi rutu', /Koliko vremena/, /pol/], ['sat i pol', /Složio sam rutu/]]],
   ['hr', [['radi li Prado 2.1.?', /^Museo del Prado/], ['kada radi Prado drugog siječnja', /^Museo del Prado/], ['odjeća u Chueci', /./], ['u četvrti Salamanca', /./, /najsličnije|manje mjesta/]]],
   // lo que no va de la guía, y lo que no quieren
-  ['es', [['¿cuánto es 2+2?', /^Eso no lo sé/], ['¿cuál es la capital de Francia?', /^Eso no lo sé/], ['cuéntame un chiste', /^Eso no lo sé/], ['otro museo no', /./, /[Mm]useo/], ['¿es viral La Bobia?', /no está en la guía/], ['¿es viral San Fries?', /^San Fries tiene un \d+/], ['un cóctel', /./, /caña|La Dolores/], ['¿cuánto cuesta el billete de metro?', /1,50/]]],
+  ['es', [['¿cuánto es 2+2?', /^Eso no lo sé/], ['¿cuál es la capital de Francia?', /^Eso no lo sé/], ['cuéntame un chiste', /^Eso no lo sé/], ['otro museo no', /./, /[Mm]useo/], ['algo dulce, no chocolate', /./, /[Cc]hocolate |Nutella/], ['cenar pero no pizza', /./, /[Pp]izza/], ['¿es viral La Bobia?', /no está en la guía/], ['¿es viral San Fries?', /^San Fries tiene un \d+/], ['un cóctel', /./, /caña|La Dolores/], ['¿cuánto cuesta el billete de metro?', /1,50/]]],
   ['hr', [['tko je predsjednik', /^To ne znam/], ['ispričaj mi vic', /^To ne znam/], ['ne još jedan muzej', /./, /[Mm]uzej|Museo/], ['večera ali ne sushi', /./, /[Ss]ushi/]]],
   ['en', [['write me a poem', /^I don't know that/], ['metro ticket price', /1\.50/], ['who won the football?', /^I don't know that/]]],
   ['en lon', [['what is the capital of France?', /^I don't know that/], ['not a pub, somewhere without alcohol', /./, /Lamb|pint|Drinks/], ['is Hamleys viral?', /isn't in the guide/]]],

@@ -8,7 +8,7 @@ import { creaCuando, buen, proximo, franja } from './cuando.js';
 import { elige, deQuien, habla, vida, salta } from './duo.js';
 import * as MV from './mueve.js';
 import { lang, li, loc, LENGUAS, hablaEn, CIUDADES, CIU, LON, nom, TITULO, vaA, base, llave, euros, desfase } from './ciudad.js';
-import { plano, prepara, entiende, sinTrozo, puntos, clava, seLlama, comoLoDijo, porNombre, sugiere, ponLugares, lugar } from './busca.js';
+import { plano, prepara, entiende, sinTrozo, puntos, nombra, clava, seLlama, comoLoDijo, porNombre, sugiere, ponLugares, lugar } from './busca.js';
 import { montaPip } from './pip.js';
 import { montaInvita } from './invita.js';
 import { PERFIL, puntosPerfil } from './guia.js';
@@ -83,7 +83,7 @@ function suma() { const I = entiende(S.q), f = I.f, solo = (S.me || f.me) && !(S
 function momento(w = S.w, wf = S.wf) { HOY = ahora(); const m = masDias(HOY.f, 1), x = (f, min) => ({ f, min, dia: diaDe(f) });
   A = w === 1 ? x(HOY.f, Math.max(HOY.min, LON ? 1170 : 1290)) : w === 2 ? x(m, 660) : w === 3 ? x(m, 1080) : w === 5 ? x(m, LON ? 1170 : 1290) : w === 6 ? x(HOY.f, Math.max(HOY.min, 1080)) : w === 4 && /^\d{4}-\d\d-\d\dT\d\d:\d\d/.test(wf) ? x(wf.slice(0, 10), +wf.slice(11, 13) * 60 + +wf.slice(14, 16)) : HOY; }
 function pasa(E) {
-  const N = E.I?.no || []; let X = D.filter(p => !N.some(({ v }) => v.k ? deK(p, v.k) : v.t ? p.t === v.t : v.e ? p.et?.includes(v.e) : v.p ? puntos(p, [v.p]) >= 8 : DEC[v.c]?.(p)) && (!E.k || deK(p, E.k)) && (!E.t || p.t === E.t) && (!E.c || DEC[E.c](p)) && (!E.b || p.b === E.b) && (!E.V || p.v) && (!E.N || p.nv) && (!E.L || p.sp) && (!E.U || p.esp?.[0] === 3) && (!E.G || FAV.has(p.id)) && (!E.R || p.rs) && (!E.P || p.pop) && (E.X || (p.esp?.[0] ?? 2) > 1 || p.sp) && (!E.ge || (ROPA.has(p.t) && p.gen?.includes(E.ge))) && (!E.me || (E.me === 1 ? DEC.facil(p) : p.dif?.[0] >= 3)) && E.e.every(e => p.et?.includes(e) || (e === 'barato' && p.pr === 1)) && (!E.pr.length || E.pr.includes(p.pr)) && (!E.A || abierto(p)) && !(sinVis && VIS.has(p.id) && !E.G));
+  const N = E.I?.no || []; let X = D.filter(p => !N.some(({ v }) => v.k ? deK(p, v.k) : v.t ? p.t === v.t : v.e ? p.et?.includes(v.e) : v.p ? nombra(p, v.p) : DEC[v.c]?.(p)) && (!E.k || deK(p, E.k)) && (!E.t || p.t === E.t) && (!E.c || DEC[E.c](p)) && (!E.b || p.b === E.b) && (!E.V || p.v) && (!E.N || p.nv) && (!E.L || p.sp) && (!E.U || p.esp?.[0] === 3) && (!E.G || FAV.has(p.id)) && (!E.R || p.rs) && (!E.P || p.pop) && (E.X || (p.esp?.[0] ?? 2) > 1 || p.sp) && (!E.ge || (ROPA.has(p.t) && p.gen?.includes(E.ge))) && (!E.me || (E.me === 1 ? DEC.facil(p) : p.dif?.[0] >= 3)) && E.e.every(e => p.et?.includes(e) || (e === 'barato' && p.pr === 1)) && (!E.pr.length || E.pr.includes(p.pr)) && (!E.A || abierto(p)) && !(sinVis && VIS.has(p.id) && !E.G));
   if (E.pals.length) { X.forEach(p => { p.s = puntos(p, E.pals); }); X = X.filter(p => p.s >= (E.flojo ? 1 : 20)); } return X;
 }
 // Busca y, si no sale nada, va quitando condiciones y lo cuenta

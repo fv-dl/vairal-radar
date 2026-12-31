@@ -3,7 +3,7 @@ import { P, ANTOJOS, NOMBRES, PROPONE, NIVELES, TRAJES2, MEDALLAS, RETOS, mision
 import { TIPOS, CATS, PLANES, TRAJES, ETIQ, IDEAS } from './textos.js';
 import { CIU, LON, TITULO, loc, llave, euros } from './ciudad.js';
 const MEM = llave('vr-mad'), FOTO = `vairal-radar-${CIU.id}.png`;
-import { desea, puntos, plano, clava } from './busca.js';
+import { desea, puntos, nombra, plano, clava } from './busca.js';
 import { arma, cuenta, momentoEn, viaje, aPie, queda, hueco } from './ruta.js';
 import { ahora, estado, masDias, entre, diaDe, limpio } from './horas.js';
 import { creaCharla } from './charla.js';
@@ -55,7 +55,7 @@ export function montaPip(c) {
   const justo = (p, tm) => tm.o.some(x => dentro(p, x) && (x.ids || ((!x.pals.length || clava(p, x.pals)) && (x.e || []).every(e => p.et?.includes(e)) && justoP(p))));
   const justoP = p => (!come(p) || obl().every(e => p.et?.includes(e))) && (!PIDO.pr?.length || !p.pr || PIDO.pr.includes(p.pr) || !come(p));
   const alterna = (p, tm) => { const E = [...new Set([...tm.o.flatMap(x => x.e || []), ...obl()])].filter(e => DURAS.includes(e)); return E.length > 0 && come(p) && E.every(e => p.et?.includes(e)) && tm.o.some(x => x.y.length || x.pals.length); };
-  const fuera1 = p => PIDO.no.some(({ v, f, w }) => v ? v.e ? !!p.et?.includes(v.e) : v.b ? p.b === v.b : v.p ? puntos(p, [v.p]) > 23 : cumple(p, v) : f ? !!{ V: p.v, L: p.sp, N: p.nv }[f] : puntos(p, [w]) > 23);
+  const fuera1 = p => PIDO.no.some(({ v, f, w }) => v ? v.e ? !!p.et?.includes(v.e) : v.b ? p.b === v.b : v.p ? nombra(p, v.p) : cumple(p, v) : f ? !!{ V: p.v, L: p.sp, N: p.nv }[f] : nombra(p, w)); // basta con que la ficha lo nombre
   const nomV = v => v.k ? (v.k[0] === 'g' && v.k.length === 2 ? ['Tiendas', 'Trgovine', 'Shops'][li] : CATS.find(x => x.id === v.k).n[li]) : v.t ? TIPOS[v.t][li + 1] : IDEAS.find(x => x.id === v.c)?.n[li] || '';
   // el nombre de la ruta: lo que se ha pedido («Museos, comer y vistas»)
   const titR = d => { const L = [...new Set((d?.temas || []).filter(x => !x.nom && !x.rep).map(nomT).filter(Boolean))].sort((a, b) => / [yi] /.test(a) - / [yi] /.test(b)).map((x, i) => i && !/^[A-ZÁÉÍÓÚÑŠŽČĆĐ][^ ]* [A-ZÁÉÍÓÚÑŠŽČĆĐ]/.test(x) ? x[0].toLowerCase() + x.slice(1) : x[0].toUpperCase() + x.slice(1)), dobles = L.filter(x => / [yi] /.test(x)).length, s = dobles > 1 ? '' : dobles && L.length > 1 && L.length < 5 ? L.join(', ') : L.length > 1 && L.length < 5 ? `${L.slice(0, -1).join(', ')} ${li ? ['', 'i', 'and'][li] : /^h?i(?!e)/i.test(L.at(-1)) ? 'e' : 'y'} ${L.at(-1)}` : ''; return s.length < 60 ? s : ''; };
