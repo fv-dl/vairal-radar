@@ -86,7 +86,7 @@ ix={s:i for i,s in enumerate(IN)}; T=pr(V).astype(np.float16)
 WL=[]; WT=[]
 D=dict(zip(*(lambda s:(s,pr(Ma(s))))(list(dict.fromkeys([x for o in O for x in o[2]]+top)))))
 for l,w,en,pw,s,f in O: v=sum(a*D[e] for a,e in zip(pw,en)); WL.append((0 if l=='es' else 1,w,f)); WT.append(v/np.linalg.norm(v))
-import wordfreq
-for w in top: WL.append((2,w,wordfreq.word_frequency(w,'en'))); WT.append(D[w])
+import frecuencia
+for w in top: WL.append((2,w,frecuencia.veces(w,'en'))); WT.append(D[w])
 f=lambda X:[(x[0],x[1],x[2],ix[x[2]],x[3],x[4]) for x in X]
 pickle.dump(dict(K=K,TI=TI,LAR=f(LAR),COR=f(COR),KW=[(a,ix[b],i) for a,b,i in KW],T=T,WL=WL,WT=np.stack(WT).astype(np.float16)),open(A+'/datos.pkl','wb')); print('palabras',len(WL))

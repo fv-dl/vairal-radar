@@ -1,5 +1,7 @@
-import gzip,numpy as np,collections,wordfreq,unicodedata,json,re
-V={'es':{},'sh':{},'en':{}}; ES=set(wordfreq.top_n_list('es',120000)); EN=set(wordfreq.top_n_list('en',30000))
+# Se lanza desde cualquier sitio: trabaja en esta carpeta
+import os,sys; _P=os.path.dirname(os.path.abspath(__file__)); sys.path.append(_P+'/..'); os.chdir(_P)
+import gzip,numpy as np,collections,frecuencia,unicodedata,json,re
+V={'es':{},'sh':{},'en':{}}; ES=set(frecuencia.primeras('es',120000)); EN=set(frecuencia.primeras('en',30000))
 n=0
 with gzip.open('nb.txt.gz','rt') as f:
     for l in f:

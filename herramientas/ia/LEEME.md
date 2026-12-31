@@ -57,9 +57,15 @@ El número de cuentas (`vc`) no se pudo usar: solo lo tienen los sitios sin nota
 
 ## Volver a entrenar
 
-Hace falta Python 3.11 o más con `numpy jax optax onnxruntime tokenizers wordfreq scipy scikit-learn`, y el maestro en `maestro/x/onnx/` (`model.onnx` y `tokenizer.json` de all-MiniLM-L6-v2 en formato ONNX). Todo desde esta carpeta:
+Hace falta Python 3.11 o más con `numpy jax optax onnxruntime tokenizers scipy scikit-learn spacy`, el maestro en `maestro/x/onnx/` (`model.onnx` y `tokenizer.json` de all-MiniLM-L6-v2 en formato ONNX) y tres descargas más:
 
-    python palabras/lee_nb.py       lee Numberbatch 19.08 (es.npy, en.npy y sh.npy en palabras/; mirad las rutas)
+- `palabras/nb.txt.gz`: las líneas en español, serbocroata e inglés de Numberbatch 19.08.
+- `palabras/hrm/hr_core_news_lg/`: el modelo croata de spaCy, versión 3.8.0.
+- `frec/es_full.txt`, `frec/hr_full.txt` y `frec/en_full.txt`: las listas de 2018 de FrequencyWords.
+
+Todo desde esta carpeta:
+
+    python palabras/lee_nb.py       lee Numberbatch (es.npy, en.npy y sh.npy en palabras/)
     python palabras/alinea.py       añade palabras croatas (hr.npy)
     python lexico.py                cada palabra, con sus vecinas en inglés
     python prepara.py               junta frases, plantillas y textos con los vectores del maestro
@@ -75,36 +81,35 @@ Para medir: `node mia.mjs prueba`, `node kapa.mjs prueba`, `node rechazo.mjs`, `
 
 ## Cuánto acierta
 
-Con 150 peticiones que la red no ha visto (50 significados en tres idiomas). Las respuestas buenas las marcó, ficha por ficha, la misma IA que hizo la red, no una persona de fuera:
+Con 150 peticiones que la red no ha visto (50 significados en tres idiomas). Las respuestas buenas las marcó, ficha por ficha, la misma IA que hizo la red, no una persona de fuera. Son las cifras de la red que se reparte, medidas con `node mia.mjs prueba` y `node kapa.mjs prueba`:
 
 | Motor | Uno bueno entre los cinco primeros | MRR |
 |---|---|---|
-| palabras (`busca.js`) | 0,79 | 0,71 |
-| motor anterior (`app/voz`) | 0,43 (0 en inglés) | 0,34 |
-| lector solo | 0,95 | 0,85 |
-| lector y rasgos, lo que usa Pip | 0,96 | 0,92 |
-| lector, rasgos y palabras | 0,97 | 0,90 |
+| palabras (`busca.js`) | 0,81 | 0,75 |
+| lector solo | 0,90 | 0,83 |
+| lector y rasgos, lo que usa Pip | 0,94 | 0,89 |
 
-Esas 150 se miraron varias veces mientras se hacía la red, y parte de las respuestas buenas se marcó viendo ya lo que contestaba. Una revisión aparte, con frases nuevas y las respuestas mezcladas para no saber de qué motor venían, da menos:
+En el examen de 240 frases en español y croata, los rasgos aciertan 0,731 (`node rasgos240.mjs`). El motor de antes de la red daba 0,638.
 
-| Uno bueno entre los cinco primeros | antes | ahora |
+Las 150 se miraron varias veces mientras se hacía la primera red, y parte de las respuestas buenas se marcó viendo ya lo que contestaba. El peso del significado frente a los rasgos (`PESO` en `app/ia.js`) se eligió mirando las frases de ajuste y también el examen de 240. Así que ninguno de los dos exámenes es del todo ciego.
+
+### El cambio de wordfreq a FrequencyWords
+
+La primera red usaba wordfreq y la de ahora, FrequencyWords. Para saber si se perdía algo se compararon con 285 frases nuevas (95 significados en tres idiomas), en la app entera y con las respuestas mezcladas para no saber de cuál venían. Dos jueces por respuesta, también IA:
+
+| La app entera | con wordfreq | la de ahora |
 |---|---|---|
-| motor solo, 87 frases de Madrid y Londres | 0,41 | 0,86 |
-| motor solo, otras 48 frases escritas al final | sin medir | 0,88 |
-| la app, buscador, las 87 | 0,57 | 0,83 |
-| la app, Pip, las 87 | 0,59 | 0,74 |
+| uno bueno entre los cinco primeros | 0,916 | 0,905 |
+| buenos entre los cinco primeros | 0,728 | 0,722 |
+| MRR | 0,835 | 0,815 |
 
-Londres va algo peor que Madrid (0,78 frente a 0,85 en el buscador). También esta revisión la hizo una IA, no una persona.
-
-El peso del significado frente a los rasgos (`PESO` en `app/ia.js`) se eligió mirando las frases de ajuste y también el examen de 240, así que ese examen ya no es del todo ciego.
-
-En el examen de 240 frases en español y croata, los rasgos pasan de 0,638 a 0,724. Con las 156 frases que no se parecen a ninguna de entrenamiento, de 0,610 a 0,690.
+La diferencia es menor que el margen de error, unos cuatro puntos.
 
 ## De dónde sale y con qué licencia
 
 - **all-MiniLM-L6-v2**, de sentence-transformers. Apache 2.0. Solo se usa para entrenar; no se reparte.
 - **ConceptNet Numberbatch 19.08**, de Robyn Speer, Joshua Chin y Catherine Havasi. CC BY-SA 4.0. Da las parejas de palabras entre idiomas. Para las palabras croatas que faltan se alinearon los vectores de `hr_core_news_lg` de spaCy, también CC BY-SA 4.0.
-- **wordfreq**, de Robyn Speer. Código Apache 2.0, datos CC BY-SA 4.0. Dice qué palabras son frecuentes.
+- **FrequencyWords**, de Hermit Dave: listas de palabras de OpenSubtitles 2018. Código MIT, listas CC BY-SA 4.0. Dice qué palabras son frecuentes. Las primeras redes usaban wordfreq; se cambió porque su repositorio pide que los programas de IA no lo usen.
 - Las frases de `frases/` y `pruebas/` están escritas para este proyecto. No hay ninguna de usuarios.
 
 Por Numberbatch, `app/ia/lector.bin` y `lector.json` se comparten con la licencia CC BY-SA 4.0. Está escrito en `app/ia/LICENCIA.txt`.

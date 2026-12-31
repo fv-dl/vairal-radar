@@ -1,5 +1,6 @@
 # Viralómetro: lee las cifras reales de los vídeos de TikTok de cada sitio y pone una nota de 0 a 100.
 #   python3 herramientas/viral.py            no lee nada: deja las notas que hay y cuenta las cuentas que enseñan cada sitio sin nota
+#   python3 herramientas/viral.py londres    lo mismo en londres.json, que nunca lleva notas: solo cuenta las cuentas
 #   python3 herramientas/viral.py --cache F  recalcula las notas con las cifras ya leídas en el archivo F ({url: cifras})
 #   python3 herramientas/viral.py --leer     lee TikTok (se puede unir a --cache F). SOLO si lo decide la persona dueña de la guía: el robots.txt de
 #                                            TikTok pide a los asistentes automáticos que no lean sus páginas, así que un asistente no lo usa por su cuenta
@@ -145,9 +146,17 @@ def probar():
     assert N(v(g=6000,s=3000))['n']>a['n']+4,'que lo guarden sube'
     assert N(v(fo=2000,he=2e4,nv=100))['n']>N(v(fo=4e6,he=9e7,nv=900))['n'],'salirse de lo normal sube'
     assert nota([],h) is None and nota([{'ok':False}],h) is None; print('viralómetro: cuentas de prueba, bien')
+def londres(): # sin cifras: cuántas cuentas enseñan cada sitio y de qué mes es cada vídeo. La cabecera y las líneas de los demás sitios se quedan como están
+    f=R.replace('madrid.json','londres.json'); T=open(f).read().split('\n'); n=0
+    for i,l in enumerate(T):
+        if not l.startswith('{"id": '): continue
+        c=',' if l.endswith(',') else ''; p=json.loads(l[:-1] if c else l); a=json.dumps(p,ensure_ascii=False); sin_cifras(p); b=json.dumps(p,ensure_ascii=False)
+        if json.loads(a)!=json.loads(b): T[i]=b+c; n+=1
+    s='\n'.join(T); S=json.loads(s)['sitios']; open(f,'w').write(s); print('londres:',len(S),'sitios,',sum(1 for p in S if p.get('vc')),'con cuentas,',n,'cambiados')
 def main():
     arg=sys.argv[1:]; probar()
     if '--probar' in arg: return
+    if 'londres' in arg: return londres()
     D,leidas=abre(); hoy=time.time(); C={}; F=arg[arg.index('--cache')+1] if '--cache' in arg else None
     if F and os.path.exists(F): C=json.load(open(F))
     if not F and '--leer' not in arg:
