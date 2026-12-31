@@ -15,7 +15,7 @@ const vid = u => u.match(/\/video\/(\d+)/)?.[1] || '';
 // Todos los vídeos de un sitio, del más visto al menos: [dirección, vistas, mes]
 export const videosDe = p => { const L = [...(p.tk ? [[p.tk.split('?')[0], p.tk0 || 0, p.tkm || '']] : []), ...(p.tks || [])], ya = new Set(); return L.filter(x => { const i = vid(x[0]); if (!i || ya.has(i)) return false; ya.add(i); return true; }); };
 
-export function creaViral({ T, t, li, esc, cifra, mesDe }) {
+export function creaViral({ T, t, li, esc, cifra, mesDe, dia = () => '' }) {
   const nom = p => T.vmT[li][nivel(p)], pct = p => { const [, v, , g, s] = p.vm; return v ? (g + s) / v * 100 : 0; };
   const cuantosDe = p => { const x = pct(p), n = x >= 0.95 ? Math.round(x) : 0; return n ? t('vmG', { n }) : x >= 0.1 ? t('vmGm', { n: Math.round(x * 10) }) : ''; };
   const grado = x => x >= 80 ? 4 : x >= 58 ? 3 : x >= 36 ? 2 : x >= 15 ? 1 : 0;
@@ -28,7 +28,7 @@ export function creaViral({ T, t, li, esc, cifra, mesDe }) {
     const k = nivel(p), n = p.vm[0], d = p.va === undefined ? 0 : n - p.va, V = videosDe(p);
     return `<section class="viral v${k}" id="viralS"><h3>${t('vmH')}</h3><div class="viC">${ondaDe(p, 'onda--g')}<div><p class="viN" role="img" aria-label="${t('vmDe', { n })}">${n}</p><p class="viT">${nom(p)}</p>${d > 1 || d < -1 ? `<p class="nota">${t(d > 0 ? 'vmS' : 'vmBj', { n: Math.abs(d) })}</p>` : ''}</div></div><p>${frase(p)}</p>
     ${lista(p, V)}<div id="tkv">${dentro}</div>
-    <details class="viD"><summary>${t('vmQ')}</summary>${p.vp ? `<dl class="viB">${p.vp.map((x, i) => `<div><dt>${T.vmP[li][i]}</dt><dd><i style="--x:${(x / 100).toFixed(2)}" role="img" aria-label="${T.vmGr[li][grado(x)]}"></i></dd></div>`).join('')}</dl>` : ''}<p class="nota">${t('vmE')}</p></details></section>`; };
+    <details class="viD"><summary>${t('vmQ')}</summary>${p.vp ? `<dl class="viB">${p.vp.map((x, i) => `<div><dt>${T.vmP[li][i]}</dt><dd><i style="--x:${(x / 100).toFixed(2)}" role="img" aria-label="${T.vmGr[li][grado(x)]}"></i></dd></div>`).join('')}</dl>` : ''}<p class="nota">${t('vmE')}${dia() ? ` ${t('vmFe', { f: dia() })}` : ''}</p></details></section>`; };
   const lista = (p, V) => V.length ? `<ul class="viV">${V.map(([u, v, m], i) => `<li><button type="button" data-tkv="${p.id}" data-vid="${vid(u)}"><svg class="i" aria-hidden="true"><use href="#i-video"/></svg><span><b>${t(V.length > 1 ? 'vmVi' : 'verV', { n: i + 1 })}</b>${v || m ? `<small>${[v && t('vistasN', { n: cifra(v) }), m && mesDe(m)].filter(Boolean).join(', ')}</small>` : ''}</span></button></li>`).join('')}</ul>` : '';
   return { boton, panel, nom, frase, grado };
 }

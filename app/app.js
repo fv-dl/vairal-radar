@@ -98,7 +98,7 @@ function resuelve() {
 // ---------- viralómetro ----------
 const cifra = n => { const f = (x, d) => x.toFixed(d).replace(/\.0$/, '').replace('.', li === 2 ? '.' : ','); return n >= 995000 ? t(n < 1050000 ? 'mill1' : 'mill', { n: f(n / 1e6, n < 9.95e6 ? 1 : 0) }) : n >= 1000 ? t('miles', { n: f(n / 1000, 0) }) : String(n); };
 const mesDe = m => new Intl.DateTimeFormat(loc, { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(m + '-15T12:00:00Z'));
-const VM = creaViral({ T, t, li, esc, cifra, mesDe }), CU = creaCuando({ T, t, li, esc, tx, fecha });
+const VM = creaViral({ T, t, li, esc, cifra, mesDe, dia: () => META?.actualizado ? `${fecha(META.actualizado)} ${META.actualizado.slice(0, 4)}` : '' }), CU = creaCuando({ T, t, li, esc, tx, fecha });
 
 const lejosT = p => p.m < 2400 ? `${andar(p.m)} ${t('min')}` : dist(p.m), aPie = p => p.mc !== undefined && CEN && p.mc < 3200 ? t('minDe', { n: andar(p.mc), z: esc(CEN) }) : p.m < 3200 ? t('minAp', { n: andar(p.m) }) : dist(p.m); let CEN = '';
 const mesaT = p => { const n = p.dif?.[0] || 0; return n && n !== 2 && esMesa(p) ? T.mesaN[li][n - 1] : p.k === 'spot' && /reserva (previa )?(obligatoria|imprescindible|necesaria)|(solo|siempre) con (reserva|cita)|hay que reservar/i.test(p.bk?.[0] || '') ? t('hayRes') : ''; };
