@@ -1,0 +1,103 @@
+# cómo, con quién, cuándo: es | hr | en | rasgos | rasgos que no
+barato|jeftino|cheap|barato3|lujo2
+que no sea caro|da nije skupo|that isn't expensive|barato3|lujo3
+de lujo|luksuzno|luxury|lujo3|barato2
+elegante|otmjeno|elegant|elegante3|
+bonito|lijepo|pretty|bonito3|
+con encanto|sa šarmom|with charm|acogedor2 bonito2|
+tranquilo|mirno|quiet|tranquilo3|animado3
+sin ruido|bez buke|without noise|tranquilo3|animado3 musica2
+sin musica alta|bez glasne glazbe|without loud music|tranquilo3|musica3 animado2
+con ambiente|gdje je živo|with a lively atmosphere|animado3|tranquilo2
+con musica en directo|uz glazbu uživo|with live music|musica3|
+con vistas|s pogledom|with a view|vistas3|
+con terraza|s terasom|with a terrace|naturaleza1|
+al aire libre|na otvorenom|outdoors|naturaleza3|techo2
+a cubierto|pod krovom|indoors|techo3|naturaleza2
+si llueve|ako pada kiša|if it rains|techo3|naturaleza3
+que llueve|jer pada kiša|because it's raining|techo3|naturaleza3
+con este frio|po ovoj hladnoći|in this cold|techo3|naturaleza2
+con este calor|po ovoj vrućini|in this heat|techo1|
+con niños|s djecom|with children|ninos3|noche2
+para niños pequeños|za malu djecu|for small children|ninos3|noche2
+con mi hijo de cinco años|sa sinom od pet godina|with my five-year-old son|ninos3|
+con un bebe|s bebom|with a baby|ninos2 tranquilo1|
+con adolescentes|s tinejdžerima|with teenagers|animado1 friki1|
+con mi perro|s mojim psom|with my dog||
+con amigos|s prijateljima|with friends|grupo3 animado1|
+para un grupo grande|za veliku grupu|for a big group|grupo3|
+para diez personas|za deset ljudi|for ten people|grupo3|
+con mis padres|s roditeljima|with my parents|tranquilo1 elegante1|alternativo1
+con mi madre|s mamom|with my mum|bonito2 tranquilo1|
+con mis abuelos|s bakom i djedom|with my grandparents|tranquilo2 castizo1|aventura3
+con mi novia|s curom|with my girlfriend|romantico3|
+con mi novio|s dečkom|with my boyfriend|romantico3|
+con mi pareja|s partnerom|with my partner|romantico3|
+para dos|za dvoje|for two|romantico3|grupo2
+para una primera cita|za prvi spoj|for a first date|romantico3 tranquilo1|
+para una cita|za spoj|for a date|romantico3|
+para nuestro aniversario|za našu godišnjicu|for our anniversary|romantico3 elegante2|barato1
+para un cumpleaños|za rođendan|for a birthday|grupo2 animado1|
+para ir solo|za jednu osobu|on my own|solo3|grupo2
+para leer un rato|za malo čitanja|to read for a while|tranquilo3 solo2|animado3
+para estudiar|za učenje|to study|tranquilo3 largo2|animado3
+para trabajar con el portatil|za rad na laptopu|to work on a laptop|tranquilo2 largo3|
+para charlar|za razgovor|to chat|tranquilo2 acogedor2|musica2
+para celebrar|za slavlje|to celebrate|animado2 grupo1|
+para impresionar|da ostavim dojam|to impress|wow3 elegante2|
+para mi madre|za moju mamu|for my mum|regalo3|
+para mi padre|za mog tatu|for my dad|regalo3|
+para mi novia|za moju curu|for my girlfriend|regalo2 romantico2|
+para mi novio|za mog dečka|for my boyfriend|regalo2 romantico2|
+para una amiga|za prijateljicu|for a friend|regalo2|
+para mi jefe|za mog šefa|for my boss|regalo2 elegante2|
+para hombre|za muškarce|for men|moda1|
+para mujer|za žene|for women|moda1|
+para llevar|za van|to take away|rapido3|largo2
+rapido|na brzinu|quick|rapido3|largo3
+para toda la tarde|za cijelo popodne|for the whole afternoon|largo3|rapido2
+sin colas|bez reda|without queues||
+sin reservar|bez rezervacije|without booking||
+sin gluten|bez glutena|gluten free||
+sin azucar|bez šećera|sugar free||
+sin lactosa|bez laktoze|lactose free||
+sin alcohol|bez alkohola|alcohol free||vino2 coctel2
+vegano|vegansko|vegan|verde3|carne3
+casero|domaće|homemade|artesano2|
+artesano|ručno rađeno|handmade|artesano3|
+hecho a mano|ručni rad|made by hand|artesano3|
+autentico|autentično|authentic|castizo2 barrio2|
+de toda la vida|starinski|old-school|castizo3 historia2|moderno3
+antiguo|staro|old|historia3|moderno2
+moderno|moderno|modern|moderno3|castizo2
+raro|neobično|unusual|raro3|
+unico en la ciudad|jedinstveno u gradu|one of a kind in the city|raro3 wow2|
+escondido|skriveno|hidden|secreto3|primera2
+que no conozca nadie|koje nitko ne zna|that nobody knows|secreto3 raro2|primera3
+sin turistas|bez turista|without tourists|barrio3 secreto1|primera3
+imprescindible|nezaobilazno|unmissable|primera3|
+famoso|poznato|famous|primera2|
+de barrio|u kvartu|in the neighbourhood|barrio3|
+en el centro|u centru|in the centre||
+cerca de aqui|blizu|near here||
+esta noche|večeras|tonight|noche3|manana2
+esta tarde|danas poslijepodne|this afternoon||
+por la mañana|ujutro|in the morning|manana3|noche2
+el domingo|u nedjelju|on Sunday||
+mañana|sutra|tomorrow||
+este fin de semana|ovaj vikend|this weekend||
+hasta tarde|do kasno|open late|noche3|
+gratis|besplatno|for free|barato3|lujo3
+por poco dinero|za malo novaca|on a small budget|barato3|lujo3
+para una boda|za svadbu|for a wedding|elegante2|
+para coleccionar|za kolekciju|to collect|coleccion3|
+de segunda mano|iz druge ruke|second hand|alternativo1 barato1|
+de edicion limitada|u limitiranom izdanju|limited edition|coleccion3|
+picante|ljuto|spicy|picante3|
+dulce|slatko|sweet|dulce3|
+sano|zdravo|healthy|verde3|
+abundante|obilno|filling|contundente3|
+que merezca la pena|što se isplati|that is worth it|wow1|
+para descansar|za odmor|to rest|relax3 tranquilo2|aventura3
+divertido|zabavno|fun|animado2|
+romantico|romantično|romantic|romantico3|

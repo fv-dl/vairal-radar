@@ -1,0 +1,10 @@
+maestro/
+ve/
+*.pkl
+*.npz
+*.npy
+ig.json
+frases.json
+frases.bin
+cerca240.json
+__pycache__/

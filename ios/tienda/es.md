@@ -18,7 +18,7 @@ Decid qué os apetece y vAIral Radar os dice adónde ir. Restaurantes, cafés, t
 Qué podéis hacer
 
 Encontrar un sitio en dos toques. Elegid comer, desayunar, copas, ropa o museos y ved la lista o el mapa.
-Buscar como habláis. Por ejemplo, desayunar cerca del Retiro mañana a las diez.
+Buscar como habláis. Una IA pequeña que funciona dentro del móvil entiende lo que pedís, aunque no uséis las palabras exactas. No envía nada.
 Saber cuánto suena un sitio. El viralómetro lo calcula con cifras públicas y explica de dónde sale la nota.
 Votar si un sitio merece la pena y ver qué piensan los demás.
 Ver los pop-ups de la semana antes de que cierren.

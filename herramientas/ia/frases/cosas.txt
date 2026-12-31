@@ -1,0 +1,334 @@
+# lo que se pide: es | hr (acusativo) | en | tipos | rasgos
+un cafe|kavu|a coffee|cafe|cafe3
+cafe de especialidad|specijalnu kavu|speciality coffee|cafe|cafe3
+un cafe con leche|bijelu kavu|a white coffee|cafe|cafe3
+un cafe para llevar|kavu za van|a takeaway coffee|cafe|cafe3 rapido3
+un cafe helado|ledenu kavu|an iced coffee|cafe|cafe3
+un matcha latte|matcha latte|a matcha latte|matcha|cafe2 asia2 moderno2
+una taza de te|šalicu čaja|a cup of tea|matcha cafe|cafe2 tranquilo2
+una tetería|čajanu|a tea house|matcha|cafe2 tranquilo2 asia1
+bubble tea|bubble tea|bubble tea|matcha|asia2 dulce2
+un desayuno|doručak|breakfast|cafe brunch|manana3 cafe2
+un desayuno completo|cijeli doručak|a full breakfast|brunch|manana3 contundente2
+un brunch|brunch|brunch|brunch|manana2 cafe2 moderno2
+tortitas|palačinke|pancakes|brunch|dulce3 manana2
+huevos benedictinos|jaja benedict|eggs benedict|brunch|manana3 contundente1
+una tostada de aguacate|tost s avokadom|avocado toast|brunch cafe|verde2 manana2
+un croissant|kroasan|a croissant|pasteleria|dulce3 manana2
+un croissant de mantequilla|kroasan s maslacem|a buttery croissant|pasteleria|dulce3 artesano2
+bolleria artesana|domaća peciva|handmade pastries|pasteleria|dulce3 artesano3
+una panaderia|pekaru|a bakery|pasteleria|artesano2 manana2
+pan artesano|domaći kruh|artisan bread|pasteleria|artesano3
+una pasteleria|slastičarnu|a cake shop|pasteleria|dulce3
+una tarta de cumpleaños|rođendansku tortu|a birthday cake|pasteleria|dulce3 grupo1
+tarta de chocolate|čokoladnu tortu|chocolate cake|pasteleria|dulce3
+tarta de zanahoria|tortu od mrkve|carrot cake|pasteleria cafe|dulce3
+tarta de manzana|pitu od jabuka|apple pie|pasteleria|dulce3
+un trozo de tarta|komad torte|a slice of cake|pasteleria|dulce3
+galletas|kekse|cookies|pasteleria|dulce3
+galletas gigantes de chocolate|velike čokoladne kekse|giant chocolate cookies|pasteleria|dulce3
+donuts|krafne|doughnuts|pasteleria|dulce3
+gofres|vafle|waffles|pasteleria|dulce3
+churros con chocolate|churros s čokoladom|churros with chocolate|pasteleria|dulce3 castizo3
+chocolate a la taza|vruću čokoladu|hot chocolate|pasteleria cafe|dulce3
+bombones|čokoladne bombone|chocolates|pasteleria|dulce3 regalo3
+macarons|macaronse|macarons|pasteleria|dulce3 elegante1
+turron|turrón|nougat|pasteleria|dulce3 castizo2 regalo2
+roscon de reyes|kraljevski kolač|Epiphany ring cake|pasteleria|dulce3 castizo2
+dulces japoneses|japanske slatkiše|Japanese sweets|pasteleria|dulce3 asia3
+mochis|mochije|mochi|pasteleria|dulce3 asia3
+pasteles de nata portugueses|portugalske pasteis de nata|Portuguese custard tarts|pasteleria|dulce3
+un helado|sladoled|an ice cream|helado|dulce3
+un helado de pistacho|sladoled od pistacija|pistachio ice cream|helado|dulce3
+yogur helado|smrznuti jogurt|frozen yoghurt|helado|dulce3
+chuches|bombone i gumene slatkiše|sweets and candy|pasteleria regalos|dulce3
+una hamburguesa|hamburger|a burger|hamburguesa|carne3 contundente3
+una smash burger|smash burger|a smash burger|hamburguesa|carne3 contundente3 moderno1
+patatas fritas|pomfrit|chips|callejera hamburguesa|contundente2 rapido2
+pollo frito|pohanu piletinu|fried chicken|callejera|contundente3 rapido2
+alitas de pollo|pileća krilca|chicken wings|callejera hamburguesa|carne2 picante1
+un perrito caliente|hot dog|a hot dog|callejera|rapido3 barato2
+un kebab|kebab|a kebab|callejera|rapido3 barato2 carne2
+una pizza|pizzu|a pizza|pizza|contundente2
+pizza napolitana|napuljsku pizzu|Neapolitan pizza|pizza|contundente2 artesano1
+una porcion de pizza|komad pizze|a slice of pizza|pizza callejera|rapido3 barato2
+pasta fresca|svježu tjesteninu|fresh pasta|restaurante|contundente2 artesano2
+comida italiana|talijansku hranu|Italian food|restaurante pizza|contundente2
+comida china|kinesku hranu|Chinese food|asiatico|asia3
+comida coreana|korejsku hranu|Korean food|asiatico|asia3 picante1
+comida tailandesa|tajlandsku hranu|Thai food|asiatico|asia3 picante2
+comida vietnamita|vijetnamsku hranu|Vietnamese food|asiatico|asia3
+comida india|indijsku hranu|Indian food|asiatico restaurante|asia2 picante2
+comida japonesa|japansku hranu|Japanese food|asiatico|asia3
+sushi|sushi|sushi|asiatico|asia3 mar3
+un omakase|omakase|an omakase dinner|asiatico|asia3 lujo2 mar2
+ramen|ramen|ramen|asiatico|asia3 contundente2
+udon|udon|udon noodles|asiatico|asia3
+gyozas|gyoze|gyoza dumplings|asiatico|asia3
+dim sum|dim sum|dim sum|asiatico|asia3
+baos|bao peciva|bao buns|asiatico|asia3
+un hot pot|hot pot|a hot pot|asiatico|asia3 grupo2 contundente2
+barbacoa coreana|korejski roštilj|Korean barbecue|asiatico|asia3 carne3 grupo2
+un curry|curry|a curry|asiatico|asia2 picante2
+un poke|poke|a poke bowl|asiatico|verde2 mar2
+tacos|tacose|tacos|callejera restaurante|picante2
+comida mexicana|meksičku hranu|Mexican food|restaurante|picante2
+comida peruana|peruansku hranu|Peruvian food|restaurante|mar2
+ceviche|ceviche|ceviche|restaurante|mar3
+arepas|arepe|arepas|callejera restaurante|contundente2 barato1
+empanadas argentinas|argentinske empanade|Argentinian empanadas|callejera|rapido2
+asado argentino|argentinski roštilj|Argentinian barbecue|restaurante|carne3 contundente3
+comida libanesa|libanonsku hranu|Lebanese food|restaurante|verde1
+falafel|falafel|falafel|callejera|verde3 barato2
+comida griega|grčku hranu|Greek food|restaurante|contundente1
+comida turca|tursku hranu|Turkish food|restaurante callejera|carne1
+comida etiope|etiopsku hranu|Ethiopian food|restaurante|raro2
+comida georgiana|gruzijsku hranu|Georgian food|restaurante|raro2
+comida francesa|francusku hranu|French food|restaurante|elegante2
+una fondue|fondue|a fondue|restaurante|contundente2 romantico1
+una crep|palačinku|a crêpe|callejera pasteleria|dulce2
+un buen filete|dobar odrezak|a good steak|restaurante espanola|carne3
+carne a la brasa|meso s roštilja|grilled meat|restaurante espanola|carne3 contundente2
+costillas|rebarca|ribs|hamburguesa restaurante|carne3 contundente3
+cochinillo asado|pečeno odojče|roast suckling pig|espanola|carne3 castizo3
+cordero asado|pečenu janjetinu|roast lamb|espanola|carne3 castizo2
+cocido madrileño|madridski cocido|Madrid chickpea stew|espanola|castizo3 contundente3
+callos|tripice|tripe stew|espanola|castizo3 contundente3
+una tortilla de patatas|španjolsku tortilju|a Spanish omelette|espanola|castizo3
+croquetas|krokete|croquettes|espanola|castizo2
+patatas bravas|krumpiriće s ljutim umakom|spicy fried potatoes|espanola|castizo2 picante1
+tapas|tapas|tapas|espanola|castizo3 grupo1
+pinchos vascos|baskijske pinchose|Basque pintxos|espanola|castizo1
+huevos rotos|jaja na krumpiru|broken eggs with potatoes|espanola|castizo2 contundente2
+jamon iberico|iberijski pršut|Iberian ham|espanola mercado|castizo3
+tabla de quesos|platu sireva|a cheese board|copas espanola|vino2
+una taberna de toda la vida|starinsku tavernu|an old traditional tavern|espanola|castizo3 historia2 barrio2
+una arroceria|restoran s rižom|a rice restaurant|espanola|contundente2 mar1
+pulpo a la gallega|hobotnicu na galicijski|Galician octopus|espanola|mar3
+pescado fresco|svježu ribu|fresh fish|restaurante espanola|mar3
+ostras|kamenice|oysters|restaurante|mar3 lujo2
+pescaito frito|prženu ribu|fried fish|espanola|mar3
+una sopa caliente|toplu juhu|a hot soup|asiatico espanola|contundente2
+una ensalada|salatu|a salad|restaurante|verde3
+comida sana|zdravu hranu|healthy food|restaurante brunch|verde3
+comida vegetariana|vegetarijansku hranu|vegetarian food|restaurante|verde3
+una hamburguesa vegana|veganski burger|a vegan burger|hamburguesa|verde3
+comida sin lactosa|hranu bez laktoze|lactose-free food|restaurante|verde1
+un menu del dia|dnevni meni|a set lunch|espanola|barato2 contundente2
+un menu degustacion|degustacijski meni|a tasting menu|restaurante|lujo3 largo2
+un restaurante con estrella michelin|restoran s Michelinovom zvjezdicom|a Michelin star restaurant|restaurante|lujo3 elegante3
+un restaurante romantico|romantičan restoran|a romantic restaurant|restaurante|romantico3 elegante1
+un restaurante con terraza|restoran s terasom|a restaurant with a terrace|restaurante|naturaleza1
+un buffet libre|švedski stol|an all-you-can-eat buffet|asiatico|contundente3 barato2 grupo1
+puestos de comida callejera|štandove s uličnom hranom|street food stalls|callejera mercado|rapido3 barato2
+un mercado de comida|tržnicu s hranom|a food market|mercado|animado2
+un mercadillo|buvljak|a flea market|mercado|animado2 barato2
+un mercado navideño|božićni sajam|a Christmas market|evento mercado|animado2 bonito1
+una bodega|vinariju|a wine cellar|copas|vino3
+una copa de vino|čašu vina|a glass of wine|copas|vino3
+un vino tinto|crno vino|a red wine|copas|vino3
+una cata de vinos|degustaciju vina|a wine tasting|experiencia copas|vino3 aprender2
+unas cañas|pivo s ekipom|a few beers|copas espanola|vino3 grupo2
+una cerveceria|pivnicu|a beer bar|copas|vino3 animado2
+un coctel|koktel|a cocktail|copas|coctel3 noche2
+un gin tonic|gin tonic|a gin and tonic|copas|coctel3 noche2
+una margarita|margaritu|a margarita|copas|coctel3 noche1
+cocteles sin alcohol|bezalkoholne koktele|alcohol-free cocktails|copas|coctel2
+una cocteleria elegante|otmjen koktel bar|an elegant cocktail bar|copas|coctel3 elegante3 noche2
+una azotea|krovni bar|a rooftop bar|copas mirador|vistas3 coctel2
+un bar con encanto|bar sa šarmom|a charming bar|copas|acogedor2 coctel1
+un pub irlandes|irski pub|an Irish pub|copas|vino2 animado2
+una discoteca|noćni klub|a nightclub|copas|noche3 musica3 animado3
+un karaoke|karaoke|karaoke|experiencia copas|musica3 grupo3 noche2
+musica en directo|glazbu uživo|live music|copas experiencia|musica3 noche2
+un concierto|koncert|a concert|evento experiencia|musica3 noche2
+una obra de teatro|kazališnu predstavu|a play at the theatre|experiencia|arte2 noche2
+un musical|mjuzikl|a musical|experiencia evento|musica3 noche2
+opera|operu|opera|experiencia|musica3 elegante2
+un monologo|stand up|stand-up comedy|experiencia|animado2 noche2
+un espectaculo de magia|mađioničarsku predstavu|a magic show|experiencia|wow2 ninos1
+un circo|cirkus|a circus|evento|ninos2 wow2
+un cine|kino|a cinema|experiencia|arte2 techo2
+un museo|muzej|a museum|museo|arte2 aprender2 techo2
+un museo de historia|povijesni muzej|a history museum|museo|historia3 aprender3
+un museo de ciencias|muzej znanosti|a science museum|museo|aprender3 ninos2
+cuadros de Goya|Goyine slike|paintings by Goya|museo|arte3
+arte moderno|modernu umjetnost|modern art|museo|arte3 moderno2
+una galeria de arte|umjetničku galeriju|an art gallery|museo|arte3
+una exposicion de fotografia|izložbu fotografija|a photography exhibition|museo evento|arte3
+una exposicion inmersiva|imerzivnu izložbu|an immersive exhibition|evento experiencia|wow3 moderno2
+arte urbano|uličnu umjetnost|street art|fotos|arte3 alternativo2
+murales|murale|murals|fotos|arte2 alternativo2
+un palacio|palaču|a palace|museo|historia3 elegante2
+una iglesia bonita|lijepu crkvu|a beautiful church|secreto museo|historia3 arte2
+un cementerio historico|povijesno groblje|a historic cemetery|secreto|historia3 raro2
+una estacion fantasma|stanicu duhova|a ghost station|museo secreto|historia3 raro3
+una casa museo|kuću muzej|a historic house museum|museo|historia3 arte2
+edificios bonitos|lijepe zgrade|beautiful buildings|fotos secreto|bonito2 historia2
+arquitectura moderna|modernu arhitekturu|modern architecture|fotos|moderno3 arte2
+una biblioteca antigua|staru knjižnicu|an old library|secreto|historia3 tranquilo2
+un mirador|vidikovac|a viewpoint|mirador|vistas3
+vistas de la ciudad|pogled na grad|views of the city|mirador copas|vistas3
+un amanecer|izlazak sunca|a sunrise|mirador|vistas3 manana3
+un sitio para fotos|mjesto za fotke|a photo spot|fotos|bonito3
+un parque|park|a park|parque|naturaleza3 barato2
+un parque grande|veliki park|a big park|parque|naturaleza3
+un lago|jezero|a lake|parque|naturaleza3
+barcas de remos|čamce na vesla|rowing boats|parque experiencia|naturaleza2 romantico2
+flores y rosas|cvijeće i ruže|flowers and roses|parque|naturaleza3 bonito2
+un jardin botanico|botanički vrt|a botanical garden|parque|naturaleza3 aprender1
+un invernadero|staklenik|a greenhouse|parque|naturaleza3 techo2
+un bosque|šumu|a forest|parque montana|naturaleza3
+una cascada|slap|a waterfall|parque montana|naturaleza3 wow2
+una ruta de senderismo|planinarsku stazu|a hiking trail|parque montana|naturaleza3 aventura2
+una excursion de un dia|jednodnevni izlet|a day trip|experiencia parque|naturaleza2 largo2
+un pueblo con encanto|slikovito selo|a charming village|secreto experiencia|historia2 bonito2
+un castillo|dvorac|a castle|museo secreto|historia3
+nieve|snijeg|snow|parque experiencia|naturaleza3 aventura2
+animales|životinje|animals|parque experiencia|naturaleza2 ninos3
+un zoo|zoološki vrt|a zoo|parque experiencia|ninos3 naturaleza2
+un acuario|akvarij|an aquarium|experiencia|ninos3 techo2
+un parque de atracciones|zabavni park|a theme park|parque experiencia|aventura3 ninos3
+una pista de hielo|klizalište|an ice rink|experiencia evento|aventura2 ninos2
+karts|karting|go-karts|experiencia|aventura3 grupo2
+una bolera|kuglanu|a bowling alley|experiencia|grupo3 techo2
+camas elasticas|trampoline|trampolines|experiencia|aventura3 ninos3
+lanzamiento de hachas|bacanje sjekira|axe throwing|experiencia|aventura3 grupo2
+realidad virtual|virtualnu stvarnost|virtual reality|experiencia|friki2 wow2 grupo2
+una sala de escape|escape room|an escape room|experiencia|grupo3 hacer3
+maquinas recreativas|arkadne igre|arcade machines|experiencia friki copas|friki3 grupo2
+un partido de futbol|nogometnu utakmicu|a football match|experiencia|grupo2 animado3
+un spa|spa|a spa|belleza experiencia|relax3
+unos baños arabes|arapske kupke|Arab baths|experiencia|relax3 romantico2
+una sauna|saunu|a sauna|experiencia|relax3
+yoga|jogu|yoga|experiencia|relax2 hacer2
+una peluqueria|frizerski salon|a hairdresser|belleza|bonito1
+una barberia|brijačnicu|a barber shop|belleza|castizo1
+una manicura|manikuru|a manicure|belleza|relax2
+un tatuaje|tetovažu|a tattoo|belleza|alternativo2
+un taller de cocina|tečaj kuhanja|a cooking class|experiencia|hacer3 aprender3
+un taller de ceramica|radionicu keramike|a pottery workshop|experiencia|hacer3 artesano3
+un taller de pintura|radionicu slikanja|a painting workshop|experiencia|hacer3 arte2
+una clase de baile|sat plesa|a dance class|experiencia|hacer3 musica2
+una visita guiada|vođeni obilazak|a guided tour|experiencia|aprender3 historia2
+una ruta de fantasmas|turu s duhovima|a ghost tour|experiencia|historia2 raro2 noche2
+un paseo en barco|vožnju brodom|a boat trip|experiencia|vistas2
+un paseo en globo|let balonom|a hot-air balloon ride|experiencia|aventura3 vistas3
+ropa|odjeću|clothes|ropa|moda3
+ropa vintage|vintage odjeću|vintage clothes|vintage|moda3 alternativo2
+ropa barata|jeftinu odjeću|cheap clothes|ropa vintage|moda3 barato3
+ropa de lujo|luksuznu odjeću|luxury clothes|ropa|moda3 lujo3
+ropa deportiva|sportsku odjeću|sportswear|ropa montana|moda2
+ropa de montaña|planinarsku odjeću|outdoor clothing|montana|moda2 aventura2
+ropa sostenible|održivu odjeću|sustainable clothing|ropa|moda3
+ropa de niño|dječju odjeću|children's clothes|ropa|moda2 ninos3
+ropa japonesa|japansku odjeću|Japanese clothing|ropa|moda3 asia2
+ropa inglesa clasica|klasičnu englesku odjeću|classic English clothing|ropa|moda3 elegante2
+un vestido|haljinu|a dress|ropa vintage|moda3
+un vestido de boda|vjenčanicu|a wedding dress|ropa|moda3 elegante3
+una camisa|košulju|a shirt|ropa|moda3
+vaqueros|traperice|jeans|ropa vintage|moda3
+un abrigo|kaput|a coat|ropa|moda3
+una chaqueta encerada|voštanu jaknu|a waxed jacket|ropa|moda3
+una chaqueta de cuero|kožnu jaknu|a leather jacket|vintage ropa|moda3 alternativo1
+una sudadera|dukserica|a hoodie|streetwear|moda3
+una gorra|kapu sa šiltom|a cap|streetwear ropa|moda3
+un traje|odijelo|a suit|ropa|moda3 elegante3
+una corbata|kravatu|a tie|ropa|moda2 elegante3
+una capa española|španjolski plašt|a Spanish cape|ropa|castizo3 artesano2
+guantes|rukavice|gloves|ropa|artesano1 moda2
+un paraguas|kišobran|an umbrella|regalos|artesano1
+un abanico|lepezu|a fan|regalos|castizo3 artesano2
+calcetines divertidos|smiješne čarape|funny socks|ropa regalos|moda2
+bañadores|kupaće kostime|swimwear|ropa|moda3
+zapatos|cipele|shoes|zapatos|moda3
+zapatos de caballero|muške kožne cipele|men's leather shoes|zapatos|moda3 elegante2
+botas|čizme|boots|zapatos|moda3
+zapatillas|tenisice|trainers|zapatos streetwear|moda3
+zapatillas de correr|tenisice za trčanje|running shoes|montana zapatos|moda2
+alpargatas|espadrile|espadrilles|zapatos|castizo2 artesano3
+un bolso|torbicu|a handbag|bolsas|moda3
+un bolso de lujo|luksuznu torbicu|a luxury handbag|bolsas vintage|moda3 lujo3
+una mochila|ruksak|a backpack|bolsas|moda2
+una maleta|kofer|a suitcase|bolsas|moda1
+una cartera de piel|kožni novčanik|a leather wallet|bolsas|artesano2 regalo2
+gafas de sol|sunčane naočale|sunglasses|ropa regalos|moda3
+joyas|nakit|jewellery|joyas|bonito2 regalo2
+un anillo|prsten|a ring|joyas|bonito2 regalo2
+un anillo de compromiso|zaručnički prsten|an engagement ring|joyas|romantico3 lujo2
+pendientes|naušnice|earrings|joyas|bonito2 regalo2
+un collar de perlas|bisernu ogrlicu|a pearl necklace|joyas|elegante3
+un reloj|sat|a watch|relojes|elegante2 regalo1
+un reloj de lujo|luksuzni sat|a luxury watch|relojes|lujo3 elegante3
+un relojero que arregle relojes|urara koji popravlja satove|a watchmaker who repairs watches|relojes|artesano3 castizo1
+un perfume|parfem|a perfume|perfume|regalo2
+velas aromaticas|mirisne svijeće|scented candles|perfume regalos|regalo3
+jabones|sapune|soaps|perfume belleza regalos|regalo2
+maquillaje|šminku|make-up|belleza|bonito2
+cosmetica coreana|korejsku kozmetiku|Korean skincare|belleza|asia2
+un regalo|poklon|a gift|regalos|regalo3
+un regalo original|originalan poklon|an original gift|regalos|regalo3 raro2
+un recuerdo de la ciudad|suvenir iz grada|a souvenir of the city|regalos|regalo3
+un detalle pequeño|sitan poklon|a small present|regalos|regalo3 barato1
+cosas para la casa|stvari za dom|things for the home|regalos|regalo2 bonito2
+muebles antiguos|stari namještaj|antique furniture|regalos vintage|historia2
+antigüedades|antikvitete|antiques|regalos|historia3 raro1
+ceramica|keramiku|ceramics|regalos|artesano3
+plantas|biljke|plants|regalos|naturaleza2
+un ramo de flores|buket cvijeća|a bunch of flowers|regalos|regalo3 romantico2
+utensilios de cocina|kuhinjski pribor|kitchenware|regalos|regalo2
+especias|začine|spices|regalos mercado|picante1
+aceite de oliva|maslinovo ulje|olive oil|regalos mercado|regalo2
+una papeleria bonita|lijepu papirnicu|a pretty stationery shop|regalos|bonito2 regalo2
+cuadernos y boligrafos|bilježnice i kemijske|notebooks and pens|regalos|regalo2
+plumas estilograficas|nalivpera|fountain pens|regalos|coleccion1 elegante2
+material de dibujo|pribor za crtanje|drawing materials|regalos|arte2
+postales antiguas|stare razglednice|old postcards|regalos|historia2 coleccion2
+sellos y monedas|marke i kovanice|stamps and coins|regalos|coleccion3
+juguetes|igračke|toys|regalos friki|ninos3 regalo2
+juguetes de madera|drvene igračke|wooden toys|regalos|ninos3 artesano2
+peluches|plišance|soft toys|regalos friki|ninos2 regalo2
+marionetas|lutke na koncu|puppets|regalos experiencia|ninos3
+un libro|knjigu|a book|libros|aprender1 tranquilo1
+una libreria|knjižaru|a bookshop|libros|tranquilo2
+libros antiguos|stare knjige|antique books|libros|historia2 coleccion2
+libros de cocina|kuharice|cookbooks|libros|aprender2
+libros infantiles|dječje knjige|children's books|libros|ninos3
+libros de viajes|putopisne knjige|travel books|libros|aprender2
+comics|stripove|comics|friki libros|friki3
+manga|mange|manga|friki libros|friki3 asia2
+figuras de anime|anime figurice|anime figures|friki|friki3 asia2 coleccion3
+juegos de mesa|društvene igre|board games|friki|friki3 grupo2
+cartas coleccionables|kolekcionarske karte|collectable cards|friki|friki3 coleccion3
+miniaturas y maquetas|minijature i makete|miniatures and model kits|friki|friki3 coleccion2
+videojuegos retro|stare videoigre|retro video games|friki|friki3 coleccion2
+legos|lego kocke|LEGO sets|friki|friki3 ninos2
+cosas de Star Wars|stvari iz Ratova zvijezda|Star Wars stuff|friki|friki3
+una camara de fotos|fotoaparat|a camera|gadgets|friki1
+una camara analogica|analogni fotoaparat|a film camera|gadgets|coleccion2 alternativo1
+un gadget|gadget|a gadget|gadgets|friki2 moderno2
+auriculares|slušalice|headphones|gadgets|friki1
+una guitarra|gitaru|a guitar|regalos|musica3 artesano2
+instrumentos musicales|glazbene instrumente|musical instruments|regalos|musica3
+discos|ploče|records|regalos libros|musica3 coleccion2
+una ferreteria antigua|staru željezariju|an old hardware shop|regalos|castizo3 historia2
+una farmacia antigua|staru ljekarnu|an old pharmacy|secreto regalos|historia3 castizo2
+ingredientes asiaticos|azijske namirnice|Asian groceries|mercado|asia3
+una tienda de cometas|trgovinu zmajevima|a kite shop|regalos|raro2
+un disfraz|kostim|a costume|regalos ropa|raro1
+una tienda rara|neobičnu trgovinu|an unusual shop|regalos|raro3
+una tienda centenaria|stoljetnu trgovinu|a hundred-year-old shop|regalos ropa|historia3 castizo3
+un centro comercial|trgovački centar|a shopping centre|centro|techo3
+rebajas|rasprodaje|sales and bargains|centro ropa|barato3 moda2
+una tienda de diseño|dizajnersku trgovinu|a design shop|regalos|moderno3 bonito2
+una colaboracion de marcas|suradnju brendova|a brand collaboration|streetwear zapatos|coleccion3 moda3
+una tienda efimera|pop up trgovinu|a pop-up shop|evento|coleccion2 moderno2
+un rincon secreto|skriveni kutak|a secret corner|secreto|secreto3
+un patio escondido|skriveno dvorište|a hidden courtyard|secreto|secreto3 tranquilo2
+un pasadizo|prolaz|a passageway|secreto|secreto3 historia2
+una leyenda|legendu|a legend|secreto|historia3 raro2
+un sitio con historia|mjesto s poviješću|a place with history|secreto museo|historia3
+un sitio de rodaje|mjesto snimanja filma|a filming location|secreto fotos|arte1 raro1
+luces de navidad|božićne lampice|Christmas lights|evento fotos|bonito3 noche2
+un festival|festival|a festival|evento|animado3 musica2
+una feria|sajam|a fair|evento|animado3

@@ -10,7 +10,7 @@ a { color: var(--cobalto); font-weight: 600; text-decoration: underline; text-un
 /* cabecera azul cielo, como la de la app. Sirve también para volver */
 .barra { background: var(--cielo); border-bottom: var(--borde); padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left); }
 .barra-in { max-width: 900px; min-height: var(--barrah); margin-inline: auto; padding: 0 var(--s4); display: flex; align-items: center; justify-content: space-between; gap: var(--s3); }
-.marca { display: flex; align-items: center; gap: var(--s2); min-height: 44px; color: var(--marino); font-weight: 900; font-stretch: var(--estrecha); font-size: 1.5rem; line-height: 1; text-decoration: none; white-space: nowrap; } .marca img { width: 40px; height: 40px; border: var(--borde); } .marca:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.marca { display: flex; align-items: center; gap: var(--s2); min-height: 44px; color: var(--tinta); font-weight: 900; font-stretch: var(--estrecha); font-size: 1.5rem; line-height: 1; text-decoration: none; white-space: nowrap; } .marca img { width: 40px; height: 40px; } .marca i { font-style: normal; color: var(--cobalto); } .marca:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 
 /* Idiomas sin JavaScript: se ve la parte que dice la dirección (#hr, #en) y, si no dice nada, la española, que por eso va la última */
 main { max-width: 900px; margin-inline: auto; padding: var(--s4) var(--s4) var(--s6); }

@@ -4,9 +4,9 @@ const lee = k => { try { return localStorage.getItem(k) || ''; } catch { return 
 export const LENGUAS = [['es', 'Español', 'es-ES'], ['hr', 'Hrvatski', 'hr-HR'], ['en', 'English', 'en-GB']];
 const delMovil = () => { const l = (navigator.language || '').toLowerCase(); return /^(hr|bs|sr)/.test(l) ? 'hr' : /^(es|ca|gl|eu)/.test(l) ? 'es' : 'en'; };
 const pidL = dir.get('lang'); if (LENGUAS.some(x => x[0] === pidL)) try { localStorage.setItem('lon-lang', pidL); } catch {} const guardada = LENGUAS.some(x => x[0] === pidL) ? pidL : lee('lon-lang'); export const lang = LENGUAS.some(x => x[0] === guardada) ? guardada : delMovil(), li = LENGUAS.findIndex(x => x[0] === lang), loc = LENGUAS[li][2];
-export const hablaEn = l => { try { localStorage.setItem('lon-lang', l); } catch {} location.reload(); };
+export const hablaEn = l => { try { localStorage.setItem('lon-lang', l); } catch {} const u = new URL(location.href); if (u.searchParams.has('lang')) { u.searchParams.set('lang', l); history.replaceState(history.state, '', u); } location.reload(); };
 // ---------- ciudades ----------
-export const CIUDADES = {
+export const CIUDADES = { __proto__: null,
   madrid: { id: 'madrid', n: ['Madrid', 'Madrid', 'Madrid'], en: ['en Madrid', 'u Madridu', 'in Madrid'], tz: 'Europe/Madrid', ll: [40.4169, -3.7035], z: 'Sol', caja: [[38.6, -6.6], [42.3, -1.4]], mon: '€', datos: 'datos/madrid', rasgos: 'datos/rasgos.json', preguntas: 'datos/preguntas', plano: 'plano/', pip: 'p', traje: 'chulapo', voz: 'es-ES', cierran: /-(01-01|01-06|12-25)$/, busca: 'Madrid' },
   londres: { id: 'londres', n: ['Londres', 'London', 'London'], en: ['en Londres', 'u Londonu', 'in London'], tz: 'Europe/London', ll: [51.5137, -0.1337], z: 'Soho', caja: [[50, -3], [53, 2]], mon: '£', datos: 'datos/londres', rasgos: 'datos/rasgos-londres.json', preguntas: 'datos/preguntas-londres', plano: 'plano/londres/', pip: 'l', traje: 'chaqueta', voz: 'en-GB', cierran: /-(01-01|12-25|12-26)$/, busca: 'London' },
 };
@@ -18,7 +18,7 @@ export const CIU = CIUDADES[cual], LON = cual === 'londres', nom = CIU.n[li], TI
 export const vaA = id => { if (!CIUDADES[id] || id === cual) return; try { localStorage.setItem('vr-ciudad', id); } catch {} location.href = location.pathname + '?ciudad=' + id; };
 // La dirección de esta página para compartir: siempre dice la ciudad
 const PUB = 'https://fv-dl.github.io/vairal-radar/'; // dentro de la app de iOS la dirección propia no la abre nadie
-export const base = () => (/^https?:$/.test(location.protocol) ? location.origin + location.pathname : PUB) + (LON ? '?ciudad=londres' : '');
+export const base = () => (/^https?:$/.test(location.protocol) ? location.origin + location.pathname : PUB) + '?ciudad=' + cual;
 // Lo guardado de cada ciudad va aparte; el idioma y los permisos, no
 export const llave = k => LON ? k + '-lon' : k;
 export const euros = n => CIU.mon.repeat(n);

@@ -1,0 +1,550 @@
+{"q": "un ramen que queme los labios", "si": {"asia": 3, "picante": 3, "contundente": 2}, "no": {"dulce": 1}, "tipos": ["asiatico"]}
+{"q": "gyozas caseras", "si": {"asia": 3, "artesano": 1}, "no": {"lujo": 1}, "tipos": ["asiatico"]}
+{"q": "callos como los de mi abuela", "si": {"castizo": 3, "contundente": 3, "barrio": 1}, "no": {"moderno": 2, "verde": 2}, "tipos": ["espanola"]}
+{"q": "cocido sin reservar tres semanas antes", "si": {"contundente": 3, "castizo": 3}, "no": {"rapido": 2}, "tipos": ["espanola", "restaurante"]}
+{"q": "bocata de calamares para llevar", "si": {"castizo": 3, "mar": 2, "rapido": 3, "barato": 2}, "no": {"lujo": 2}, "tipos": ["callejera", "espanola"]}
+{"q": "ostras y champán, un capricho", "si": {"mar": 3, "lujo": 3, "elegante": 2}, "no": {"barato": 3}, "tipos": ["restaurante", "mercado"]}
+{"q": "pulpo a la gallega", "si": {"mar": 3, "castizo": 1}, "no": {"verde": 2}, "tipos": ["espanola", "restaurante"]}
+{"q": "gambas al ajillo en barra", "si": {"mar": 3, "castizo": 2, "animado": 1}, "no": {"elegante": 1}, "tipos": ["espanola"]}
+{"q": "ceviche fresquito que hace un calor horrible", "si": {"mar": 3, "verde": 1}, "no": {"contundente": 2}, "tipos": ["restaurante", "mercado"]}
+{"q": "sushi bueno pero que no me cueste un riñón", "si": {"asia": 3, "mar": 3, "barato": 2}, "no": {"lujo": 3}, "tipos": ["asiatico"]}
+{"q": "tacos al pastor con su salsita", "si": {"picante": 2, "rapido": 1, "barato": 1}, "no": {"elegante": 2}, "tipos": ["callejera", "restaurante"]}
+{"q": "quiero comida etíope, comer con las manos", "si": {"raro": 3, "grupo": 2, "aprender": 1}, "no": {"primera": 2}, "tipos": ["restaurante"]}
+{"q": "injera", "si": {"raro": 3, "picante": 2, "verde": 1}, "no": {"castizo": 2}, "tipos": ["restaurante"]}
+{"q": "un curry indio de los que te hacen llorar", "si": {"picante": 3, "asia": 2, "contundente": 2}, "no": {"dulce": 1}, "tipos": ["asiatico"]}
+{"q": "bibimbap", "si": {"asia": 3, "verde": 1, "picante": 1}, "no": {"castizo": 2}, "tipos": ["asiatico"]}
+{"q": "dumplings a las once de la noche", "si": {"asia": 3, "noche": 2, "rapido": 1}, "no": {"manana": 2}, "tipos": ["asiatico", "callejera"]}
+{"q": "pho calentito, estoy pillando un trancazo", "si": {"asia": 3, "acogedor": 2, "techo": 2}, "no": {"vistas": 1}, "tipos": ["asiatico"]}
+{"q": "arepas con mi gente", "si": {"grupo": 2, "contundente": 2, "barato": 2}, "no": {"elegante": 2}, "tipos": ["callejera", "restaurante"]}
+{"q": "empanadas argentinas para el camino", "si": {"rapido": 3, "barato": 2, "carne": 1}, "no": {"largo": 2}, "tipos": ["callejera", "pasteleria"]}
+{"q": "un buen chuletón para dos", "si": {"carne": 3, "contundente": 3, "romantico": 1}, "no": {"verde": 3}, "tipos": ["restaurante"]}
+{"q": "torreznos y una caña", "si": {"castizo": 3, "carne": 2, "vino": 2}, "no": {"verde": 3, "elegante": 1}, "tipos": ["espanola"]}
+{"q": "un brisket ahumado de esos que se deshacen", "si": {"carne": 3, "contundente": 2}, "no": {"verde": 3}, "tipos": ["restaurante", "callejera"]}
+{"q": "smash burger chorreando queso", "si": {"carne": 3, "contundente": 2, "moderno": 1}, "no": {"verde": 2}, "tipos": ["hamburguesa"]}
+{"q": "una hamburguesa vegana que engañe a mi hermano", "si": {"verde": 3, "contundente": 2}, "no": {"carne": 2}, "tipos": ["hamburguesa"]}
+{"q": "pizza napolitana con la masa inflada", "si": {"contundente": 2, "artesano": 2}, "no": {"asia": 2}, "tipos": ["pizza"]}
+{"q": "porción de pizza y a seguir de fiesta", "si": {"rapido": 3, "noche": 3, "barato": 2}, "no": {"largo": 2, "tranquilo": 2}, "tipos": ["pizza", "callejera"]}
+{"q": "fondue de queso, que está nevando en la sierra y yo con antojo", "si": {"contundente": 3, "acogedor": 3, "techo": 2}, "no": {"rapido": 2}, "tipos": ["restaurante"]}
+{"q": "tabla de quesos y un tinto", "si": {"vino": 3, "acogedor": 2, "tranquilo": 1}, "no": {"rapido": 1, "ninos": 1}, "tipos": ["copas", "restaurante"]}
+{"q": "jamón ibérico del bueno para llevarme a Alemania", "si": {"regalo": 3, "castizo": 2, "carne": 2}, "no": {"verde": 3}, "tipos": ["mercado"]}
+{"q": "croquetas", "si": {"castizo": 2, "barrio": 1, "grupo": 1}, "no": {"lujo": 1}, "tipos": ["espanola"]}
+{"q": "la mejor tortilla poco hecha", "si": {"castizo": 2, "barato": 1, "contundente": 1}, "no": {"lujo": 1}, "tipos": ["espanola"]}
+{"q": "huevos benedictinos un domingo sin prisa", "si": {"manana": 3, "largo": 2, "moderno": 1}, "no": {"rapido": 2, "noche": 2}, "tipos": ["brunch"]}
+{"q": "tostada de aguacate y algo de fruta", "si": {"verde": 3, "manana": 2, "moderno": 1}, "no": {"carne": 2, "contundente": 1}, "tipos": ["brunch", "cafe"]}
+{"q": "un bol de açaí", "si": {"verde": 3, "dulce": 2, "rapido": 1}, "no": {"carne": 2}, "tipos": ["brunch", "helado"]}
+{"q": "tofu bien hecho, no la cosa sosa de siempre", "si": {"verde": 3, "asia": 2, "wow": 1}, "no": {"carne": 3}, "tipos": ["asiatico", "restaurante"]}
+{"q": "menú sin nada animal", "si": {"verde": 3, "barrio": 1}, "no": {"carne": 3, "mar": 2}, "tipos": ["restaurante", "brunch"]}
+{"q": "celíaco perdido, algo sin gluten que esté rico", "si": {"verde": 2, "acogedor": 1, "barrio": 1}, "no": {"rapido": 1}, "tipos": ["pasteleria", "restaurante"]}
+{"q": "churros a las seis de la mañana después de salir", "si": {"dulce": 3, "castizo": 2, "manana": 2}, "no": {"lujo": 2}, "tipos": ["cafe", "pasteleria"]}
+{"q": "porras y un café con leche", "si": {"castizo": 3, "manana": 3, "cafe": 2, "barato": 2}, "no": {"moderno": 2}, "tipos": ["cafe"]}
+{"q": "torrijas fuera de temporada, existen?", "si": {"dulce": 3, "castizo": 2, "raro": 1}, "no": {"carne": 2}, "tipos": ["pasteleria"]}
+{"q": "rosquillas de las de San Isidro", "si": {"dulce": 3, "castizo": 3, "artesano": 1}, "no": {"moderno": 2}, "tipos": ["pasteleria"]}
+{"q": "una tarta de queso que se derrita", "si": {"dulce": 3, "wow": 1}, "no": {"picante": 2}, "tipos": ["pasteleria", "restaurante"]}
+{"q": "cruasanes de mantequilla recién horneados", "si": {"dulce": 3, "artesano": 3, "manana": 2}, "no": {"noche": 2}, "tipos": ["pasteleria"]}
+{"q": "roscón relleno de nata para llevar", "si": {"dulce": 3, "artesano": 2, "regalo": 1, "rapido": 1}, "no": {"verde": 1}, "tipos": ["pasteleria"]}
+{"q": "bombones para quedar bien con los vecinos", "si": {"dulce": 3, "regalo": 3, "artesano": 2}, "no": {"carne": 2}, "tipos": ["pasteleria", "regalos"]}
+{"q": "caramelos de violeta", "si": {"castizo": 3, "dulce": 3, "historia": 2, "regalo": 1}, "no": {"moderno": 2}, "tipos": ["pasteleria", "regalos"]}
+{"q": "dulces hechos por monjas de clausura", "si": {"secreto": 3, "historia": 3, "dulce": 3, "raro": 2}, "no": {"moderno": 3}, "tipos": ["secreto", "pasteleria"]}
+{"q": "mochis", "si": {"asia": 3, "dulce": 3}, "no": {"carne": 2}, "tipos": ["pasteleria", "asiatico"]}
+{"q": "gofres calentitos con los críos", "si": {"dulce": 3, "ninos": 3}, "no": {"coctel": 2}, "tipos": ["helado", "cafe"]}
+{"q": "un helado de sabores rarísimos", "si": {"dulce": 2, "raro": 3, "rapido": 1}, "no": {"contundente": 2}, "tipos": ["helado"]}
+{"q": "horchata bien fría", "si": {"dulce": 2, "castizo": 1, "rapido": 2}, "no": {"noche": 1}, "tipos": ["helado"]}
+{"q": "limón granizado, me derrito", "si": {"rapido": 3, "barato": 2, "dulce": 1}, "no": {"techo": 1, "contundente": 2}, "tipos": ["helado"]}
+{"q": "algo de chocolate, urgente", "si": {"dulce": 3, "rapido": 2}, "no": {"verde": 1}, "tipos": ["pasteleria"]}
+{"q": "chocolate espeso con picatostes", "si": {"dulce": 3, "castizo": 2, "acogedor": 2}, "no": {"verde": 1}, "tipos": ["cafe", "pasteleria"]}
+{"q": "café de especialidad, tostado allí mismo", "si": {"cafe": 3, "artesano": 2, "moderno": 2}, "no": {"coctel": 2}, "tipos": ["cafe"]}
+{"q": "un flat white decente, por favor", "si": {"cafe": 3, "moderno": 2}, "no": {"castizo": 1}, "tipos": ["cafe"]}
+{"q": "matcha latte", "si": {"cafe": 2, "asia": 2, "moderno": 2}, "no": {"castizo": 2}, "tipos": ["matcha"]}
+{"q": "té con menta en teteras de metal", "si": {"cafe": 3, "raro": 2, "relax": 2}, "no": {"animado": 1}, "tipos": ["cafe"]}
+{"q": "ceremonia del té japonesa", "si": {"asia": 3, "aprender": 3, "tranquilo": 3, "cafe": 1}, "no": {"animado": 3}, "tipos": ["experiencia", "matcha"]}
+{"q": "bubble tea pa los nenes", "si": {"asia": 3, "dulce": 2, "ninos": 2, "rapido": 2}, "no": {"vino": 2}, "tipos": ["matcha", "asiatico"]}
+{"q": "infusiones raras y silencio para leer", "si": {"tranquilo": 3, "cafe": 2, "solo": 2}, "no": {"animado": 3, "musica": 2}, "tipos": ["cafe"]}
+{"q": "vermut de grifo y aceitunas", "si": {"vino": 3, "castizo": 3, "barato": 1}, "no": {"cafe": 1}, "tipos": ["copas", "espanola"]}
+{"q": "una cañita bien tirada", "si": {"vino": 3, "castizo": 2, "barato": 2}, "no": {"lujo": 2}, "tipos": ["copas"]}
+{"q": "cerveza artesana con muchos grifos", "si": {"vino": 3, "artesano": 3, "grupo": 1}, "no": {"elegante": 1}, "tipos": ["copas"]}
+{"q": "sidra escanciada", "si": {"vino": 3, "animado": 2, "grupo": 2, "raro": 1}, "no": {"elegante": 2}, "tipos": ["copas", "restaurante"]}
+{"q": "cata de vinos para novatos", "si": {"vino": 3, "aprender": 3, "hacer": 2}, "no": {"ninos": 3}, "tipos": ["experiencia"]}
+{"q": "txikiteo de pinchos", "si": {"vino": 2, "animado": 2, "grupo": 2, "barato": 1}, "no": {"tranquilo": 1}, "tipos": ["espanola", "copas"]}
+{"q": "un negroni en un sitio con luz bajita", "si": {"coctel": 3, "romantico": 2, "noche": 2, "elegante": 1}, "no": {"ninos": 2, "manana": 2}, "tipos": ["copas"]}
+{"q": "mezcal y algo de picar que arda", "si": {"coctel": 2, "picante": 2, "noche": 1}, "no": {"ninos": 2}, "tipos": ["copas"]}
+{"q": "cócteles sin alcohol que no sean un zumo", "si": {"coctel": 3, "verde": 1, "elegante": 1}, "no": {"vino": 1}, "tipos": ["copas"]}
+{"q": "sake", "si": {"asia": 3, "vino": 2, "raro": 1}, "no": {"ninos": 2}, "tipos": ["asiatico", "copas"]}
+{"q": "licores caseros en una tasca vieja", "si": {"castizo": 3, "historia": 2, "vino": 2, "artesano": 1}, "no": {"moderno": 3}, "tipos": ["copas", "secreto"]}
+{"q": "aceite de oliva para regalar", "si": {"regalo": 3, "artesano": 2, "castizo": 1}, "no": {"moda": 2}, "tipos": ["mercado", "regalos"]}
+{"q": "especias de medio mundo", "si": {"raro": 2, "picante": 2, "aprender": 1, "regalo": 1}, "no": {"rapido": 1}, "tipos": ["mercado"]}
+{"q": "salsas picantes de coleccionista", "si": {"picante": 3, "coleccion": 3, "regalo": 1}, "no": {"dulce": 1}, "tipos": ["mercado", "regalos"]}
+{"q": "kimchi casero para llevarme a casa", "si": {"asia": 3, "picante": 2, "verde": 2, "artesano": 2}, "no": {"dulce": 1}, "tipos": ["mercado", "asiatico"]}
+{"q": "ingredientes japoneses para cocinar en casa", "si": {"asia": 3, "aprender": 1}, "no": {"vistas": 1}, "tipos": ["mercado"]}
+{"q": "taller para aprender a hacer pasta fresca", "si": {"hacer": 3, "aprender": 3, "artesano": 2}, "no": {"rapido": 2}, "tipos": ["experiencia"]}
+{"q": "curso de paella con los guiris que alojo", "si": {"hacer": 3, "castizo": 2, "grupo": 2, "aprender": 2}, "no": {"rapido": 2}, "tipos": ["experiencia"]}
+{"q": "amasar pan de masa madre", "si": {"hacer": 3, "artesano": 3, "aprender": 2}, "no": {"noche": 1}, "tipos": ["experiencia"]}
+{"q": "mercadillo de domingo a regatear", "si": {"barato": 3, "castizo": 2, "animado": 2, "manana": 2}, "no": {"lujo": 3, "tranquilo": 2}, "tipos": ["mercado"]}
+{"q": "puestos de productores con verdura de verdad", "si": {"verde": 3, "artesano": 2, "barrio": 2, "manana": 1}, "no": {"noche": 2}, "tipos": ["mercado"]}
+{"q": "mercado de abastos sin postureo", "si": {"barrio": 3, "castizo": 2, "barato": 1}, "no": {"moderno": 2, "primera": 2}, "tipos": ["mercado"]}
+{"q": "picotear de puesto en puesto", "si": {"animado": 2, "grupo": 2, "rapido": 1}, "no": {"tranquilo": 2}, "tipos": ["mercado", "callejera"]}
+{"q": "vaqueros de los noventa", "si": {"moda": 3, "alternativo": 2, "barato": 1}, "no": {"lujo": 2}, "tipos": ["vintage"]}
+{"q": "una cazadora de cuero usada que ya tenga vida", "si": {"moda": 3, "alternativo": 3, "historia": 1}, "no": {"lujo": 2}, "tipos": ["vintage"]}
+{"q": "ropa al peso", "si": {"barato": 3, "moda": 3, "alternativo": 2}, "no": {"lujo": 3, "elegante": 2}, "tipos": ["vintage"]}
+{"q": "un traje a medida", "si": {"moda": 3, "elegante": 3, "artesano": 3, "lujo": 2}, "no": {"barato": 3, "rapido": 2}, "tipos": ["ropa"]}
+{"q": "sudaderas de marcas pequeñas que nadie lleva", "si": {"moda": 3, "alternativo": 2, "coleccion": 2}, "no": {"elegante": 2}, "tipos": ["streetwear", "ropa"]}
+{"q": "drops de este viernes, quiero hacer cola", "si": {"coleccion": 3, "moda": 3}, "no": {"tranquilo": 2}, "tipos": ["streetwear"]}
+{"q": "gorras chulas", "si": {"moda": 3, "moderno": 1, "regalo": 1}, "no": {"elegante": 1}, "tipos": ["streetwear", "ropa"]}
+{"q": "un vestido para la boda de mi prima sin parecer disfrazada", "si": {"moda": 3, "elegante": 3, "bonito": 1}, "no": {"friki": 2}, "tipos": ["ropa"]}
+{"q": "mantón de Manila", "si": {"castizo": 3, "moda": 2, "artesano": 3, "historia": 2}, "no": {"moderno": 3}, "tipos": ["ropa", "regalos"]}
+{"q": "capa española de las antiguas", "si": {"castizo": 3, "historia": 3, "moda": 2, "raro": 1}, "no": {"moderno": 3}, "tipos": ["ropa"]}
+{"q": "guantes de piel", "si": {"moda": 3, "artesano": 2, "elegante": 2, "castizo": 1}, "no": {"friki": 2}, "tipos": ["ropa", "regalos"]}
+{"q": "un sombrero de fieltro bien hecho", "si": {"moda": 3, "artesano": 3, "castizo": 1, "elegante": 1}, "no": {"barato": 1}, "tipos": ["ropa"]}
+{"q": "alpargatas cosidas a mano", "si": {"artesano": 3, "castizo": 3, "moda": 2}, "no": {"moderno": 2}, "tipos": ["zapatos"]}
+{"q": "botas camperas a medida", "si": {"artesano": 3, "moda": 3, "lujo": 1}, "no": {"barato": 2, "rapido": 2}, "tipos": ["zapatos"]}
+{"q": "zapatero que me salve estos mocasines", "si": {"artesano": 3, "barrio": 2}, "no": {"moderno": 1, "lujo": 1}, "tipos": ["zapatos"]}
+{"q": "tacones con los que pueda bailar toda la noche", "si": {"moda": 3, "elegante": 2}, "no": {"friki": 2}, "tipos": ["zapatos"]}
+{"q": "deportivas de edición limitada", "si": {"coleccion": 3, "moda": 3, "moderno": 1}, "no": {"castizo": 2}, "tipos": ["streetwear", "zapatos"]}
+{"q": "playeras baratas que se me han roto estas", "si": {"barato": 3, "moda": 2, "rapido": 2}, "no": {"lujo": 3}, "tipos": ["zapatos"]}
+{"q": "un reloj antiguo de cuerda", "si": {"historia": 3, "moda": 2, "coleccion": 2}, "no": {"moderno": 2}, "tipos": ["relojes", "vintage"]}
+{"q": "cambiar la pila del peluco ya", "si": {"rapido": 3, "barrio": 2, "barato": 1}, "no": {"lujo": 2, "largo": 2}, "tipos": ["relojes"]}
+{"q": "relojero de toda la vida", "si": {"artesano": 3, "castizo": 2, "historia": 2}, "no": {"moderno": 3}, "tipos": ["relojes"]}
+{"q": "un reloj suizo para mi jubilación", "si": {"lujo": 3, "elegante": 2, "regalo": 1}, "no": {"barato": 3}, "tipos": ["relojes"]}
+{"q": "esfera rara, nada de smartwatch", "si": {"raro": 2, "coleccion": 2, "moda": 2}, "no": {"moderno": 1}, "tipos": ["relojes"]}
+{"q": "alianzas que podamos forjar nosotros", "si": {"hacer": 3, "romantico": 3, "artesano": 3}, "no": {"rapido": 2}, "tipos": ["experiencia", "joyas"]}
+{"q": "anillo de pedida, me tiemblan las piernas", "si": {"romantico": 3, "lujo": 2, "elegante": 2, "regalo": 2}, "no": {"barato": 1, "animado": 2}, "tipos": ["joyas"]}
+{"q": "pendientes de plata hechos a mano", "si": {"artesano": 3, "regalo": 3, "bonito": 2}, "no": {"friki": 2}, "tipos": ["joyas", "regalos"]}
+{"q": "piercing en oro y que sepan lo que hacen", "si": {"moda": 3, "moderno": 2, "alternativo": 1}, "no": {"castizo": 2}, "tipos": ["joyas"]}
+{"q": "colgante con piedras raras", "si": {"raro": 2, "regalo": 2, "bonito": 2, "moda": 1}, "no": {"carne": 1}, "tipos": ["joyas"]}
+{"q": "broche de la abuela que quiero restaurar", "si": {"artesano": 3, "historia": 2}, "no": {"moderno": 2}, "tipos": ["joyas"]}
+{"q": "fabricarme mi propia colonia", "si": {"hacer": 3, "artesano": 2, "aprender": 2, "raro": 1}, "no": {"rapido": 2}, "tipos": ["experiencia", "perfume"]}
+{"q": "perfume de nicho que no huela a duty free", "si": {"coleccion": 2, "raro": 2, "lujo": 2, "artesano": 2}, "no": {"barato": 2}, "tipos": ["perfume"]}
+{"q": "quiero oler a sacristía, a incienso", "si": {"raro": 3, "artesano": 1}, "no": {"dulce": 1}, "tipos": ["perfume"]}
+{"q": "colonia fresquita para el verano sin dejarme el sueldo", "si": {"barato": 3, "moda": 1, "rapido": 1}, "no": {"lujo": 3}, "tipos": ["perfume"]}
+{"q": "velas que huelan a biblioteca vieja", "si": {"regalo": 3, "raro": 3, "artesano": 2, "acogedor": 1}, "no": {"moda": 1}, "tipos": ["regalos", "perfume"]}
+{"q": "jabones artesanos", "si": {"artesano": 3, "regalo": 2, "verde": 1}, "no": {"moderno": 1}, "tipos": ["regalos", "belleza"]}
+{"q": "un bolso de piel que dure veinte años", "si": {"artesano": 3, "moda": 3, "elegante": 2}, "no": {"barato": 2}, "tipos": ["bolsas"]}
+{"q": "mochila molona para la uni", "si": {"moderno": 2, "moda": 2, "barato": 2}, "no": {"lujo": 2}, "tipos": ["bolsas"]}
+{"q": "tote bags con dibujos de ilustradores locales", "si": {"arte": 2, "artesano": 2, "regalo": 2, "alternativo": 1}, "no": {"lujo": 2}, "tipos": ["bolsas", "regalos"]}
+{"q": "maleta que se me ha reventado la cremallera", "si": {"rapido": 2, "barrio": 2}, "no": {"wow": 2}, "tipos": ["bolsas"]}
+{"q": "un abanico pintado a mano", "si": {"artesano": 3, "castizo": 3, "regalo": 3, "bonito": 2}, "no": {"friki": 2}, "tipos": ["regalos"]}
+{"q": "botijo", "si": {"castizo": 3, "artesano": 3, "raro": 1, "regalo": 1}, "no": {"moderno": 3}, "tipos": ["regalos", "mercado"]}
+{"q": "cerámica de autor para mi salón", "si": {"artesano": 3, "arte": 2, "bonito": 3}, "no": {"friki": 1}, "tipos": ["regalos"]}
+{"q": "pintar una taza mientras tomo algo", "si": {"hacer": 3, "artesano": 2, "cafe": 2, "relax": 1}, "no": {"rapido": 2}, "tipos": ["experiencia", "cafe"]}
+{"q": "torno de alfarero, quiero mancharme de barro", "si": {"hacer": 3, "artesano": 3, "aprender": 2}, "no": {"elegante": 2}, "tipos": ["experiencia", "centro"]}
+{"q": "soplado de vidrio", "si": {"hacer": 2, "artesano": 3, "raro": 2, "wow": 2}, "no": {"rapido": 1}, "tipos": ["experiencia"]}
+{"q": "encuadernar mi propio cuaderno", "si": {"hacer": 3, "artesano": 3, "tranquilo": 2, "solo": 1}, "no": {"animado": 2}, "tipos": ["experiencia"]}
+{"q": "taller de cuero, hacerme una cartera", "si": {"hacer": 3, "artesano": 3, "moda": 1}, "no": {"rapido": 2}, "tipos": ["experiencia"]}
+{"q": "macramé con amigas y vino", "si": {"hacer": 3, "grupo": 3, "vino": 2}, "no": {"aventura": 2}, "tipos": ["experiencia"]}
+{"q": "punto y ganchillo en compañía", "si": {"hacer": 3, "acogedor": 3, "artesano": 2, "solo": 1}, "no": {"noche": 1, "animado": 1}, "tipos": ["cafe", "experiencia"]}
+{"q": "lanas de colores", "si": {"artesano": 3, "barrio": 2, "hacer": 1}, "no": {"moderno": 1}, "tipos": ["regalos", "centro"]}
+{"q": "botones raros en una mercería antigua", "si": {"historia": 3, "castizo": 3, "raro": 2, "artesano": 1}, "no": {"moderno": 3}, "tipos": ["secreto", "regalos"]}
+{"q": "un luthier", "si": {"artesano": 3, "musica": 3, "raro": 2}, "no": {"rapido": 1}, "tipos": ["secreto"]}
+{"q": "imprenta de tipos móviles que aún funcione", "si": {"artesano": 3, "historia": 3, "raro": 2, "aprender": 2}, "no": {"moderno": 3}, "tipos": ["secreto", "experiencia"]}
+{"q": "talleres de oficios que se están perdiendo", "si": {"artesano": 3, "historia": 2, "aprender": 3}, "no": {"moderno": 2}, "tipos": ["secreto", "experiencia"]}
+{"q": "guitarreros de toda la vida", "si": {"artesano": 3, "musica": 3, "castizo": 3, "historia": 2}, "no": {"moderno": 3}, "tipos": ["secreto"]}
+{"q": "cerería antigua", "si": {"historia": 3, "artesano": 3, "castizo": 3}, "no": {"moderno": 3}, "tipos": ["regalos", "secreto"]}
+{"q": "espartería", "si": {"artesano": 3, "castizo": 3, "historia": 2, "raro": 1}, "no": {"moderno": 3}, "tipos": ["regalos"]}
+{"q": "corsetera a medida", "si": {"artesano": 3, "moda": 2, "raro": 2, "historia": 1}, "no": {"rapido": 2}, "tipos": ["ropa", "secreto"]}
+{"q": "afilar los cuchillos, queda algún afilador?", "si": {"artesano": 3, "barrio": 2, "castizo": 2}, "no": {"moderno": 2}, "tipos": ["secreto"]}
+{"q": "barbero clásico con toalla caliente", "si": {"castizo": 2, "relax": 3, "elegante": 1}, "no": {"rapido": 2, "moderno": 1}, "tipos": ["belleza"]}
+{"q": "corte de pelo atrevido y color fantasía", "si": {"alternativo": 3, "moderno": 3, "moda": 1}, "no": {"castizo": 3}, "tipos": ["belleza"]}
+{"q": "uñas con dibujitos de anime", "si": {"friki": 3, "asia": 2, "moda": 2}, "no": {"castizo": 2}, "tipos": ["belleza"]}
+{"q": "un masaje que me desmonte la contractura", "si": {"relax": 3, "tranquilo": 2, "techo": 1}, "no": {"animado": 3, "aventura": 2}, "tipos": ["belleza"]}
+{"q": "baños árabes para los dos", "si": {"relax": 3, "romantico": 3, "tranquilo": 2}, "no": {"animado": 3, "ninos": 2}, "tipos": ["belleza", "experiencia"]}
+{"q": "spa que no me desplume", "si": {"relax": 3, "barato": 2}, "no": {"lujo": 2, "animado": 2}, "tipos": ["belleza"]}
+{"q": "cosmética coreana", "si": {"asia": 3, "moda": 1, "moderno": 2, "regalo": 1}, "no": {"castizo": 2}, "tipos": ["belleza"]}
+{"q": "tatuaje fino con un artista de verdad", "si": {"arte": 2, "alternativo": 2, "artesano": 2}, "no": {"ninos": 3}, "tipos": ["belleza"]}
+{"q": "muñecas de porcelana antiguas, me dan yuyu pero me flipan", "si": {"raro": 3, "historia": 2, "coleccion": 2}, "no": {"moderno": 3}, "tipos": ["museo", "vintage"]}
+{"q": "juguetes de hojalata como los de mi padre", "si": {"historia": 3, "coleccion": 2, "castizo": 1, "regalo": 1}, "no": {"moderno": 3}, "tipos": ["vintage", "regalos"]}
+{"q": "peonzas y canicas para mi sobrino", "si": {"ninos": 3, "regalo": 3, "barato": 2, "castizo": 1}, "no": {"lujo": 2}, "tipos": ["regalos"]}
+{"q": "juguetes de madera sin pilas", "si": {"ninos": 3, "artesano": 3, "regalo": 2}, "no": {"moderno": 1}, "tipos": ["regalos"]}
+{"q": "peluches gigantes", "si": {"ninos": 3, "regalo": 2, "dulce": 1}, "no": {"elegante": 2}, "tipos": ["regalos", "friki"]}
+{"q": "piezas de LEGO sueltas", "si": {"friki": 3, "coleccion": 2, "ninos": 2}, "no": {"lujo": 1}, "tipos": ["friki"]}
+{"q": "una maqueta de tren para montar", "si": {"hacer": 2, "friki": 2, "coleccion": 2, "solo": 1}, "no": {"rapido": 1}, "tipos": ["friki", "regalos"]}
+{"q": "miniaturas de warhammer y mesa para pintarlas", "si": {"friki": 3, "hacer": 3, "largo": 2, "grupo": 1}, "no": {"elegante": 2}, "tipos": ["friki"]}
+{"q": "cartas Pokémon sueltas", "si": {"friki": 3, "coleccion": 3}, "no": {"lujo": 1}, "tipos": ["friki"]}
+{"q": "torneo de Magic esta semana", "si": {"friki": 3, "grupo": 2, "animado": 1, "largo": 2}, "no": {"romantico": 3}, "tipos": ["friki", "evento"]}
+{"q": "tomos de manga de segunda mano", "si": {"friki": 3, "asia": 2, "barato": 3}, "no": {"lujo": 2}, "tipos": ["friki", "libros"]}
+{"q": "el último tomo que me falta de Berserk", "si": {"friki": 3, "coleccion": 2, "asia": 2}, "no": {"moda": 2}, "tipos": ["friki"]}
+{"q": "figuras de anime originales, nada de imitaciones", "si": {"friki": 3, "asia": 2, "coleccion": 3}, "no": {"barato": 1}, "tipos": ["friki"]}
+{"q": "merch de Ghibli", "si": {"friki": 3, "asia": 2, "regalo": 2, "dulce": 1}, "no": {"carne": 1}, "tipos": ["friki", "regalos"]}
+{"q": "cómics americanos antiguos", "si": {"friki": 3, "coleccion": 3, "historia": 1}, "no": {"moderno": 1}, "tipos": ["friki", "libros"]}
+{"q": "disfraz de cosplay a última hora", "si": {"friki": 3, "hacer": 1, "rapido": 2}, "no": {"elegante": 2}, "tipos": ["friki", "ropa"]}
+{"q": "recreativas y pinball", "si": {"friki": 3, "grupo": 2, "hacer": 2, "animado": 2}, "no": {"elegante": 2, "tranquilo": 2}, "tipos": ["friki", "experiencia"]}
+{"q": "consolas retro y cartuchos", "si": {"friki": 3, "coleccion": 3, "historia": 1}, "no": {"lujo": 1}, "tipos": ["friki", "gadgets"]}
+{"q": "jugar a juegos de mesa con unas birras", "si": {"hacer": 3, "grupo": 3, "vino": 2, "friki": 2, "largo": 2}, "no": {"rapido": 3}, "tipos": ["cafe", "friki"]}
+{"q": "partida de rol para principiantes", "si": {"friki": 3, "hacer": 3, "grupo": 2, "aprender": 1}, "no": {"rapido": 2}, "tipos": ["friki", "evento"]}
+{"q": "teclados mecánicos para probar", "si": {"friki": 3, "moderno": 2}, "no": {"castizo": 2}, "tipos": ["gadgets"]}
+{"q": "un cachivache tecnológico curioso para mi cuñado", "si": {"regalo": 3, "raro": 2, "friki": 2}, "no": {"castizo": 2}, "tipos": ["gadgets", "regalos"]}
+{"q": "drones", "si": {"friki": 2, "moderno": 3, "aventura": 1}, "no": {"castizo": 2}, "tipos": ["gadgets"]}
+{"q": "auriculares para escuchar antes de comprar", "si": {"musica": 2, "moderno": 2, "friki": 1}, "no": {"animado": 1}, "tipos": ["gadgets"]}
+{"q": "arreglar la pantalla del móvil, urge", "si": {"rapido": 3, "barato": 2, "barrio": 1}, "no": {"lujo": 2, "largo": 2}, "tipos": ["gadgets"]}
+{"q": "cámaras analógicas y carretes", "si": {"historia": 2, "alternativo": 3, "arte": 2, "coleccion": 2}, "no": {"lujo": 1}, "tipos": ["fotos", "vintage"]}
+{"q": "revelar un carrete de las vacaciones", "si": {"artesano": 2, "alternativo": 2, "barrio": 1}, "no": {"lujo": 2}, "tipos": ["fotos"]}
+{"q": "fotomatón de los de antes", "si": {"alternativo": 2, "raro": 2, "rapido": 3, "grupo": 1}, "no": {"elegante": 1}, "tipos": ["fotos"]}
+{"q": "un sitio instagrameable a tope", "si": {"bonito": 3, "moderno": 2, "wow": 2}, "no": {"barrio": 1}, "tipos": ["fotos", "cafe", "mirador"]}
+{"q": "sesión de fotos vestidas de chulapas", "si": {"castizo": 3, "hacer": 2, "grupo": 2, "bonito": 2}, "no": {"alternativo": 1}, "tipos": ["experiencia", "fotos"]}
+{"q": "discos de soul y funk difíciles de encontrar", "si": {"musica": 3, "coleccion": 3, "alternativo": 2}, "no": {"animado": 1}, "tipos": ["vintage"]}
+{"q": "rebuscar entre cajas de cedés", "si": {"musica": 2, "barato": 3, "solo": 2, "largo": 1}, "no": {"lujo": 2}, "tipos": ["vintage"]}
+{"q": "un bar donde pinchen solo vinilo", "si": {"musica": 3, "alternativo": 2, "coctel": 1, "noche": 2}, "no": {"ninos": 2}, "tipos": ["copas"]}
+{"q": "jazz en un sótano con poca luz", "si": {"musica": 3, "noche": 3, "romantico": 2, "alternativo": 1}, "no": {"manana": 3}, "tipos": ["copas", "evento"]}
+{"q": "tablao flamenco sin timo para turistas", "si": {"musica": 3, "castizo": 3, "barrio": 2, "noche": 2}, "no": {"moderno": 2}, "tipos": ["evento", "copas"]}
+{"q": "zarzuela", "si": {"musica": 3, "castizo": 3, "historia": 2, "arte": 2}, "no": {"moderno": 3}, "tipos": ["evento"]}
+{"q": "ópera sin vender un órgano", "si": {"musica": 3, "elegante": 2, "barato": 2, "arte": 2}, "no": {"animado": 1}, "tipos": ["evento"]}
+{"q": "karaoke con sala privada", "si": {"musica": 3, "grupo": 3, "hacer": 2, "animado": 2}, "no": {"tranquilo": 3, "solo": 2}, "tipos": ["experiencia", "copas"]}
+{"q": "punk en directo y suelo pegajoso", "si": {"musica": 3, "alternativo": 3, "animado": 3, "noche": 2}, "no": {"elegante": 3, "lujo": 2}, "tipos": ["evento", "copas"]}
+{"q": "jam session donde pueda subirme a tocar", "si": {"musica": 3, "hacer": 3, "noche": 2}, "no": {"primera": 2}, "tipos": ["evento", "copas"]}
+{"q": "tocar un piano, me dejan?", "si": {"musica": 3, "raro": 2, "hacer": 2}, "no": {"animado": 1}, "tipos": ["centro", "cafe", "secreto"]}
+{"q": "partituras viejas", "si": {"musica": 2, "historia": 2, "coleccion": 2}, "no": {"moderno": 2}, "tipos": ["libros", "vintage"]}
+{"q": "clases de chotis", "si": {"castizo": 3, "hacer": 3, "musica": 2, "aprender": 2}, "no": {"relax": 2}, "tipos": ["experiencia"]}
+{"q": "bailar swing sin tener ni idea", "si": {"hacer": 3, "musica": 3, "animado": 2, "aprender": 2}, "no": {"tranquilo": 3}, "tipos": ["experiencia", "evento"]}
+{"q": "un librero que me recomiende poesía", "si": {"arte": 3, "tranquilo": 2, "solo": 2, "acogedor": 2}, "no": {"animado": 3}, "tipos": ["libros"]}
+{"q": "libros de viejo al aire libre", "si": {"historia": 2, "arte": 2, "barato": 3, "naturaleza": 1}, "no": {"lujo": 2}, "tipos": ["libros", "mercado"]}
+{"q": "primeras ediciones", "si": {"coleccion": 3, "historia": 3, "arte": 2, "lujo": 1}, "no": {"barato": 2}, "tipos": ["libros"]}
+{"q": "librería con gato", "si": {"acogedor": 3, "raro": 2, "tranquilo": 2}, "no": {"animado": 2}, "tipos": ["libros"]}
+{"q": "cuentacuentos el sábado", "si": {"ninos": 3, "arte": 2, "techo": 2}, "no": {"coctel": 3, "noche": 2}, "tipos": ["libros", "evento"]}
+{"q": "club de lectura para alguien tímido", "si": {"arte": 2, "aprender": 2, "tranquilo": 2, "solo": 3}, "no": {"animado": 2}, "tipos": ["libros", "evento"]}
+{"q": "novela negra y un café", "si": {"arte": 2, "cafe": 3, "acogedor": 2, "solo": 2}, "no": {"animado": 2}, "tipos": ["libros", "cafe"]}
+{"q": "mapas antiguos y grabados", "si": {"historia": 3, "arte": 3, "coleccion": 2, "regalo": 1}, "no": {"moderno": 3}, "tipos": ["libros", "vintage"]}
+{"q": "cine en versión original en sala pequeñita", "si": {"arte": 3, "techo": 3, "alternativo": 2}, "no": {"ninos": 1, "naturaleza": 2}, "tipos": ["centro", "evento"]}
+{"q": "peli de verano al fresco", "si": {"arte": 2, "noche": 2, "naturaleza": 2, "barato": 1}, "no": {"techo": 3}, "tipos": ["evento"]}
+{"q": "teatro improvisado que me saque unas risas", "si": {"animado": 2, "arte": 2, "noche": 2, "grupo": 1}, "no": {"tranquilo": 2}, "tipos": ["evento"]}
+{"q": "monólogos hoy", "si": {"animado": 3, "noche": 2, "grupo": 1, "techo": 1}, "no": {"tranquilo": 2}, "tipos": ["evento", "copas"]}
+{"q": "Velázquez", "si": {"arte": 3, "historia": 3, "primera": 3}, "no": {"moderno": 2}, "tipos": ["museo"]}
+{"q": "quiero ver las Pinturas Negras", "si": {"arte": 3, "historia": 3, "raro": 1}, "no": {"dulce": 2}, "tipos": ["museo"]}
+{"q": "el Guernica en hora sin colas", "si": {"arte": 3, "historia": 3, "primera": 2, "tranquilo": 2}, "no": {"animado": 2}, "tipos": ["museo"]}
+{"q": "arte contemporáneo que no entienda nadie", "si": {"arte": 3, "moderno": 3, "raro": 2}, "no": {"castizo": 2}, "tipos": ["museo", "centro"]}
+{"q": "galerías de Doctor Fourquet", "si": {"arte": 3, "alternativo": 2, "barato": 1, "moderno": 2}, "no": {"primera": 1}, "tipos": ["centro"]}
+{"q": "impresionismo, algo de luz", "si": {"arte": 3, "bonito": 2, "tranquilo": 2}, "no": {"animado": 2}, "tipos": ["museo"]}
+{"q": "casa de un pintor con jardín", "si": {"arte": 3, "secreto": 2, "bonito": 3, "tranquilo": 2}, "no": {"animado": 2}, "tipos": ["museo", "secreto"]}
+{"q": "Sorolla", "si": {"arte": 3, "bonito": 3, "tranquilo": 2}, "no": {"animado": 2}, "tipos": ["museo"]}
+{"q": "grafitis y murales paseando", "si": {"arte": 3, "alternativo": 3, "barato": 3, "barrio": 1}, "no": {"lujo": 2, "techo": 3}, "tipos": ["experiencia", "secreto"]}
+{"q": "clase de acuarela en el parque", "si": {"arte": 3, "hacer": 3, "naturaleza": 2, "relax": 2}, "no": {"noche": 2}, "tipos": ["experiencia"]}
+{"q": "dibujar modelo al natural", "si": {"arte": 3, "hacer": 3, "aprender": 2, "alternativo": 1}, "no": {"ninos": 3}, "tipos": ["experiencia", "centro"]}
+{"q": "material de bellas artes", "si": {"arte": 2, "artesano": 1, "regalo": 1}, "no": {"carne": 1}, "tipos": ["regalos", "centro"]}
+{"q": "azulejos bonitos por las fachadas", "si": {"arte": 3, "bonito": 3, "castizo": 2, "barato": 2}, "no": {"techo": 2}, "tipos": ["experiencia", "secreto"]}
+{"q": "edificios modernistas, que también los hay", "si": {"arte": 3, "historia": 2, "raro": 2, "bonito": 2}, "no": {"naturaleza": 2}, "tipos": ["experiencia", "secreto"]}
+{"q": "fachada con gárgolas raras", "si": {"arte": 2, "raro": 3, "historia": 2, "aprender": 1}, "no": {"techo": 2}, "tipos": ["secreto", "experiencia"]}
+{"q": "brutalismo", "si": {"arte": 3, "raro": 2, "alternativo": 2}, "no": {"castizo": 2, "dulce": 1}, "tipos": ["experiencia", "secreto"]}
+{"q": "una iglesia con una cúpula que te deje tonto", "si": {"arte": 3, "wow": 3, "historia": 2}, "no": {"animado": 2}, "tipos": ["experiencia", "secreto"]}
+{"q": "ruta de arquitectura de la Gran Vía", "si": {"arte": 3, "historia": 3, "aprender": 3, "primera": 2}, "no": {"relax": 1}, "tipos": ["experiencia"]}
+{"q": "ver las estrellas con telescopio", "si": {"aprender": 3, "noche": 3, "wow": 2, "ninos": 1}, "no": {"manana": 3}, "tipos": ["experiencia", "museo"]}
+{"q": "planetario con la peque", "si": {"ninos": 3, "aprender": 3, "techo": 2}, "no": {"vino": 2}, "tipos": ["museo", "experiencia"]}
+{"q": "dinosaurios!", "si": {"ninos": 3, "aprender": 2, "wow": 2, "techo": 1}, "no": {"elegante": 2}, "tipos": ["museo"]}
+{"q": "minerales y fósiles", "si": {"aprender": 3, "raro": 2, "coleccion": 1}, "no": {"animado": 1}, "tipos": ["museo"]}
+{"q": "bichos disecados y esqueletos raros", "si": {"raro": 3, "aprender": 2, "historia": 2}, "no": {"romantico": 1, "dulce": 1}, "tipos": ["museo"]}
+{"q": "experimentos donde se pueda tocar todo", "si": {"hacer": 3, "aprender": 3, "ninos": 2}, "no": {"elegante": 2}, "tipos": ["museo", "experiencia"]}
+{"q": "charlas de ciencia en un bar", "si": {"aprender": 3, "animado": 1, "vino": 1, "noche": 1}, "no": {"ninos": 2}, "tipos": ["evento"]}
+{"q": "aviones antiguos", "si": {"historia": 3, "aprender": 2, "ninos": 2, "wow": 1}, "no": {"moderno": 2}, "tipos": ["museo"]}
+{"q": "locomotoras de vapor", "si": {"historia": 3, "aprender": 2, "ninos": 3, "raro": 1}, "no": {"moderno": 2}, "tipos": ["museo"]}
+{"q": "cómo era un barco de Colón por dentro", "si": {"historia": 3, "aprender": 3, "techo": 2}, "no": {"carne": 1}, "tipos": ["museo"]}
+{"q": "instrumentos de navegación y astrolabios", "si": {"historia": 3, "aprender": 3, "raro": 2}, "no": {"animado": 2}, "tipos": ["museo"]}
+{"q": "autómatas que se muevan solos", "si": {"raro": 3, "wow": 3, "historia": 2, "artesano": 1}, "no": {"moderno": 1}, "tipos": ["museo", "secreto"]}
+{"q": "museo del traje", "si": {"moda": 3, "historia": 2, "arte": 2, "techo": 2}, "no": {"animado": 1}, "tipos": ["museo"]}
+{"q": "armaduras y espadas", "si": {"historia": 3, "ninos": 2, "wow": 2, "friki": 1}, "no": {"moderno": 3}, "tipos": ["museo"]}
+{"q": "momias", "si": {"historia": 3, "raro": 2, "aprender": 2, "ninos": 1}, "no": {"moderno": 3}, "tipos": ["museo"]}
+{"q": "refugios antiaéreos bajo tierra", "si": {"historia": 3, "secreto": 3, "aprender": 3, "raro": 2}, "no": {"vistas": 2}, "tipos": ["experiencia", "secreto"]}
+{"q": "la estación de metro fantasma", "si": {"historia": 3, "secreto": 2, "raro": 3, "barato": 2}, "no": {"naturaleza": 2}, "tipos": ["secreto", "museo"]}
+{"q": "pasadizos y sótanos con leyenda", "si": {"secreto": 3, "historia": 3, "raro": 2}, "no": {"moderno": 2}, "tipos": ["secreto", "experiencia"]}
+{"q": "ruta de fantasmas de noche", "si": {"noche": 3, "raro": 3, "historia": 2, "grupo": 1, "aventura": 1}, "no": {"manana": 3, "relax": 2}, "tipos": ["experiencia", "evento"]}
+{"q": "el palacio ese que dicen que está encantado", "si": {"historia": 3, "raro": 3, "secreto": 2}, "no": {"moderno": 3}, "tipos": ["secreto", "experiencia"]}
+{"q": "crímenes famosos del viejo Madrid", "si": {"historia": 3, "raro": 2, "castizo": 2, "aprender": 2}, "no": {"ninos": 3, "dulce": 1}, "tipos": ["experiencia"]}
+{"q": "cementerios con historia, sin mal rollo", "si": {"historia": 3, "raro": 3, "tranquilo": 3, "arte": 2}, "no": {"animado": 3}, "tipos": ["experiencia", "secreto"]}
+{"q": "un escape room que dé miedito", "si": {"hacer": 3, "grupo": 3, "aventura": 2, "friki": 1}, "no": {"relax": 3, "solo": 2}, "tipos": ["experiencia"]}
+{"q": "resolver un misterio por las calles", "si": {"hacer": 3, "aventura": 2, "raro": 2, "aprender": 1}, "no": {"relax": 2}, "tipos": ["experiencia", "evento"]}
+{"q": "que me lean el tarot", "si": {"raro": 3, "alternativo": 2, "secreto": 1}, "no": {"aprender": 1}, "tipos": ["secreto", "experiencia"]}
+{"q": "amuletos y cosas esotéricas", "si": {"raro": 3, "alternativo": 3, "regalo": 1}, "no": {"elegante": 2}, "tipos": ["regalos", "secreto"]}
+{"q": "magia de cerca en una mesa", "si": {"wow": 3, "raro": 3, "noche": 2, "romantico": 1}, "no": {"manana": 2}, "tipos": ["evento", "experiencia"]}
+{"q": "dónde dicen que se apareció el diablo", "si": {"raro": 3, "historia": 3, "secreto": 2}, "no": {"moderno": 3}, "tipos": ["secreto"]}
+{"q": "leyendas para contar a mis hijos paseando", "si": {"historia": 3, "ninos": 3, "aprender": 2}, "no": {"noche": 1}, "tipos": ["experiencia"]}
+{"q": "acertijos", "si": {"hacer": 3, "friki": 2, "grupo": 1}, "no": {"relax": 1}, "tipos": ["experiencia"]}
+{"q": "ver la sierra nevada desde arriba", "si": {"vistas": 3, "naturaleza": 2, "wow": 2}, "no": {"techo": 2}, "tipos": ["mirador", "montana"]}
+{"q": "nieve cerquita para que la niña la vea por primera vez", "si": {"naturaleza": 3, "ninos": 3, "wow": 2}, "no": {"techo": 3}, "tipos": ["montana"]}
+{"q": "esquiar sin ir muy lejos", "si": {"aventura": 3, "naturaleza": 3, "largo": 2}, "no": {"relax": 2, "techo": 1}, "tipos": ["montana"]}
+{"q": "raquetas de nieve", "si": {"aventura": 3, "naturaleza": 3, "hacer": 1}, "no": {"techo": 3}, "tipos": ["montana", "experiencia"]}
+{"q": "tirarnos en trineo", "si": {"ninos": 3, "aventura": 2, "naturaleza": 2, "grupo": 2}, "no": {"elegante": 2}, "tipos": ["montana"]}
+{"q": "pozas para darme un chapuzón", "si": {"naturaleza": 3, "aventura": 2, "barato": 2}, "no": {"techo": 3}, "tipos": ["montana"]}
+{"q": "una cascada", "si": {"naturaleza": 3, "bonito": 3, "wow": 2, "aventura": 1}, "no": {"techo": 3}, "tipos": ["montana"]}
+{"q": "embalse donde hacer paddle surf", "si": {"aventura": 3, "naturaleza": 3, "hacer": 2}, "no": {"techo": 3}, "tipos": ["montana", "experiencia"]}
+{"q": "remar en las barcas del Retiro", "si": {"naturaleza": 2, "romantico": 3, "primera": 2, "hacer": 2}, "no": {"techo": 3}, "tipos": ["parque"]}
+{"q": "un estanque con patos para echar la mañana", "si": {"naturaleza": 3, "ninos": 2, "tranquilo": 2, "manana": 2}, "no": {"noche": 2}, "tipos": ["parque"]}
+{"q": "fuentes con su juego de agua al anochecer", "si": {"bonito": 3, "noche": 2, "barato": 2, "romantico": 1}, "no": {"techo": 2}, "tipos": ["parque", "secreto"]}
+{"q": "acuario", "si": {"ninos": 3, "mar": 1, "techo": 2, "aprender": 2}, "no": {"vistas": 1}, "tipos": ["museo", "experiencia"]}
+{"q": "ver tiburones", "si": {"ninos": 3, "wow": 2, "techo": 1, "aprender": 1}, "no": {"tranquilo": 1}, "tipos": ["experiencia"]}
+{"q": "un café con gatos para acariciar", "si": {"naturaleza": 1, "acogedor": 3, "cafe": 2, "relax": 2}, "no": {"animado": 2}, "tipos": ["cafe"]}
+{"q": "pavos reales sueltos", "si": {"naturaleza": 3, "raro": 2, "bonito": 2, "barato": 2}, "no": {"techo": 3}, "tipos": ["parque"]}
+{"q": "ardillas y sombra", "si": {"naturaleza": 3, "tranquilo": 2, "relax": 1}, "no": {"techo": 2}, "tipos": ["parque"]}
+{"q": "montar a caballo", "si": {"aventura": 3, "naturaleza": 3, "hacer": 2}, "no": {"techo": 2}, "tipos": ["montana", "experiencia"]}
+{"q": "rapaces volando, tipo cetrería", "si": {"naturaleza": 3, "wow": 2, "aprender": 2, "ninos": 2}, "no": {"techo": 2}, "tipos": ["experiencia"]}
+{"q": "buitres y prismáticos al amanecer", "si": {"naturaleza": 3, "manana": 3, "aventura": 1, "aprender": 2}, "no": {"noche": 3}, "tipos": ["montana"]}
+{"q": "un invernadero cuando fuera hiela", "si": {"naturaleza": 3, "techo": 3, "bonito": 2, "tranquilo": 2}, "no": {"noche": 1}, "tipos": ["parque", "secreto"]}
+{"q": "orquídeas y cactus", "si": {"naturaleza": 2, "bonito": 2, "aprender": 2, "raro": 1}, "no": {"animado": 2}, "tipos": ["parque"]}
+{"q": "almendros en flor", "si": {"naturaleza": 3, "bonito": 3, "primera": 1}, "no": {"techo": 3}, "tipos": ["parque"]}
+{"q": "hojas amarillas en otoño, paseíto largo", "si": {"naturaleza": 3, "bonito": 2, "largo": 2, "tranquilo": 2}, "no": {"rapido": 2}, "tipos": ["parque"]}
+{"q": "una rosaleda para hacer fotos", "si": {"naturaleza": 2, "bonito": 3, "romantico": 2}, "no": {"techo": 3}, "tipos": ["parque", "fotos"]}
+{"q": "comprar plantas sin que se me mueran a la semana", "si": {"verde": 1, "aprender": 2, "barrio": 2}, "no": {"wow": 1}, "tipos": ["regalos", "mercado"]}
+{"q": "semillas y macetas", "si": {"barrio": 2, "naturaleza": 2, "barato": 2, "hacer": 1}, "no": {"noche": 2}, "tipos": ["mercado", "regalos"]}
+{"q": "montar un terrario", "si": {"hacer": 3, "naturaleza": 2, "artesano": 2, "relax": 1}, "no": {"rapido": 2}, "tipos": ["experiencia"]}
+{"q": "ramo de flores a medianoche, la he liado", "si": {"regalo": 3, "noche": 2, "rapido": 3, "romantico": 2}, "no": {"largo": 2}, "tipos": ["regalos", "mercado"]}
+{"q": "bonsáis", "si": {"naturaleza": 2, "asia": 2, "artesano": 2, "raro": 1}, "no": {"animado": 2}, "tipos": ["regalos", "parque"]}
+{"q": "ferretería de barrio de las que tienen de todo", "si": {"barrio": 3, "castizo": 2, "barato": 2}, "no": {"lujo": 2, "primera": 2}, "tipos": ["secreto"]}
+{"q": "herramientas para carpintería", "si": {"artesano": 3, "hacer": 2}, "no": {"moda": 2}, "tipos": ["centro", "secreto"]}
+{"q": "un sitio donde me presten un taladro y me enseñen", "si": {"hacer": 3, "aprender": 3, "artesano": 2, "barato": 1}, "no": {"lujo": 2}, "tipos": ["centro"]}
+{"q": "taller para arreglar mi propia bici", "si": {"hacer": 3, "aprender": 2, "alternativo": 2, "barato": 2}, "no": {"elegante": 2}, "tipos": ["centro"]}
+{"q": "alquilar bicis y perderme", "si": {"aventura": 2, "naturaleza": 2, "largo": 2}, "no": {"techo": 3}, "tipos": ["parque", "experiencia"]}
+{"q": "rocódromo, tengo los brazos de espagueti", "si": {"aventura": 3, "hacer": 2, "techo": 2, "aprender": 1}, "no": {"relax": 3}, "tipos": ["experiencia"]}
+{"q": "karting a ver quién gana", "si": {"aventura": 3, "grupo": 3, "hacer": 2}, "no": {"tranquilo": 3}, "tipos": ["experiencia"]}
+{"q": "lanzar hachas", "si": {"aventura": 2, "grupo": 3, "raro": 3, "hacer": 3}, "no": {"romantico": 1, "tranquilo": 2}, "tipos": ["experiencia"]}
+{"q": "tirolina", "si": {"aventura": 3, "naturaleza": 2, "wow": 2, "ninos": 1}, "no": {"relax": 3}, "tipos": ["experiencia", "montana"]}
+{"q": "patinar sobre hielo estas navidades", "si": {"hacer": 3, "ninos": 2, "aventura": 2}, "no": {"relax": 1}, "tipos": ["experiencia", "evento"]}
+{"q": "el Bernabéu por dentro", "si": {"primera": 3, "historia": 2, "wow": 2}, "no": {"tranquilo": 1}, "tipos": ["museo", "experiencia"]}
+{"q": "camisetas de fútbol antiguas", "si": {"moda": 2, "coleccion": 3, "historia": 2, "regalo": 2}, "no": {"elegante": 2}, "tipos": ["vintage", "streetwear"]}
+{"q": "dónde ver el derbi con ambiente", "si": {"animado": 3, "grupo": 2, "vino": 2, "noche": 1}, "no": {"tranquilo": 3, "romantico": 2}, "tipos": ["copas"]}
+{"q": "jugar a la petanca con jubilados", "si": {"barrio": 3, "hacer": 2, "barato": 3, "tranquilo": 1}, "no": {"lujo": 2, "moderno": 2}, "tipos": ["parque"]}
+{"q": "bolos un martes", "si": {"hacer": 3, "grupo": 3, "techo": 2}, "no": {"solo": 1}, "tipos": ["experiencia"]}
+{"q": "billar y cervezas baratas", "si": {"hacer": 2, "grupo": 3, "vino": 2, "barato": 2}, "no": {"lujo": 2}, "tipos": ["copas"]}
+{"q": "ajedrez al solecito", "si": {"solo": 2, "tranquilo": 2, "naturaleza": 2, "barato": 3}, "no": {"animado": 3}, "tipos": ["parque", "cafe"]}
+{"q": "yoga con vistas", "si": {"relax": 3, "vistas": 3, "manana": 1, "hacer": 1}, "no": {"contundente": 2, "animado": 2}, "tipos": ["experiencia"]}
+{"q": "correr por un sitio con cuestas", "si": {"aventura": 3, "naturaleza": 3, "manana": 1}, "no": {"techo": 3}, "tipos": ["parque", "montana"]}
+{"q": "zapatillas para mi primera maratón", "si": {"moda": 2, "aventura": 2}, "no": {"lujo": 1, "elegante": 2}, "tipos": ["zapatos"]}
+{"q": "botas de monte que no calen", "si": {"aventura": 3, "naturaleza": 2}, "no": {"elegante": 2}, "tipos": ["zapatos", "montana"]}
+{"q": "ruta facilita con mis padres, que les fallan las rodillas", "si": {"naturaleza": 3, "tranquilo": 2, "vistas": 1}, "no": {"aventura": 2}, "tipos": ["montana", "parque"]}
+{"q": "cuatro mil escalones no, pero quiero vistas", "si": {"vistas": 3, "relax": 2}, "no": {"aventura": 3}, "tipos": ["mirador"]}
+{"q": "una azotea con mantitas y calefactores", "si": {"vistas": 3, "acogedor": 2, "coctel": 1, "noche": 1}, "no": {"ninos": 1}, "tipos": ["copas", "mirador"]}
+{"q": "ver Madrid entero desde lo alto", "si": {"vistas": 3, "wow": 2, "primera": 2}, "no": {"techo": 1}, "tipos": ["mirador"]}
+{"q": "skyline al amanecer, soy de madrugar", "si": {"vistas": 3, "manana": 3, "solo": 1, "bonito": 2}, "no": {"noche": 3}, "tipos": ["mirador"]}
+{"q": "teleférico", "si": {"vistas": 3, "ninos": 2, "primera": 1, "aventura": 1}, "no": {"techo": 1}, "tipos": ["experiencia", "mirador"]}
+{"q": "cenar mirando los tejados y que sea especial", "si": {"vistas": 3, "romantico": 3, "elegante": 2, "lujo": 1}, "no": {"rapido": 2, "barato": 2}, "tipos": ["restaurante", "mirador"]}
+{"q": "un banco solitario con vistas para llorar un rato", "si": {"vistas": 2, "tranquilo": 3, "solo": 3, "secreto": 2}, "no": {"animado": 3, "grupo": 2}, "tipos": ["mirador", "parque"]}
+{"q": "merienda con vistas al Palacio", "si": {"vistas": 3, "bonito": 2, "dulce": 2, "cafe": 1}, "no": {"noche": 1}, "tipos": ["cafe", "mirador"]}
+{"q": "un cielo de esos de Velázquez", "si": {"vistas": 3, "bonito": 3, "naturaleza": 1, "barato": 1}, "no": {"techo": 3}, "tipos": ["mirador", "parque"]}
+{"q": "fotos del atardecer sin codazos", "si": {"vistas": 3, "secreto": 2, "bonito": 2}, "no": {"animado": 3, "primera": 1}, "tipos": ["mirador", "parque"]}
+{"q": "azotea donde no miren raro si voy en chándal", "si": {"vistas": 2, "barrio": 2, "barato": 1}, "no": {"elegante": 3, "lujo": 2}, "tipos": ["mirador"]}
+{"q": "algo que me ponga los pelos de punta de lo bonito", "si": {"wow": 3, "bonito": 3, "arte": 2}, "no": {"rapido": 1}, "tipos": ["museo", "mirador", "secreto"]}
+{"q": "quiero flipar en colores", "si": {"wow": 3, "raro": 2, "moderno": 1}, "no": {"tranquilo": 1}, "tipos": ["experiencia", "centro"]}
+{"q": "una expo inmersiva", "si": {"arte": 2, "wow": 2, "moderno": 3, "techo": 2, "bonito": 2}, "no": {"castizo": 2}, "tipos": ["experiencia", "evento"]}
+{"q": "luces de Navidad desde un bus", "si": {"bonito": 2, "ninos": 3, "noche": 3, "wow": 1}, "no": {"aventura": 1}, "tipos": ["experiencia", "evento"]}
+{"q": "belenes", "si": {"castizo": 3, "arte": 2, "ninos": 2, "historia": 1}, "no": {"moderno": 2}, "tipos": ["evento"]}
+{"q": "cotillón barato para esta noche", "si": {"noche": 3, "animado": 3, "barato": 2, "grupo": 2}, "no": {"tranquilo": 3}, "tipos": ["evento", "copas"]}
+{"q": "dónde comprar uvas y un gorrito ridículo ya", "si": {"rapido": 3, "barato": 2, "animado": 1}, "no": {"largo": 2, "lujo": 2}, "tipos": ["mercado", "regalos"]}
+{"q": "caldito para quitarme el frío de la cabalgata", "si": {"acogedor": 2, "contundente": 2, "castizo": 2, "rapido": 2}, "no": {"mar": 1}, "tipos": ["espanola", "mercado"]}
+{"q": "resopón", "si": {"noche": 3, "contundente": 3, "barato": 1}, "no": {"verde": 2, "manana": 1}, "tipos": ["callejera"]}
+{"q": "almuerzo de media mañana a lo bestia", "si": {"manana": 3, "contundente": 3, "barato": 2}, "no": {"noche": 2, "verde": 1}, "tipos": ["espanola"]}
+{"q": "cena temprana, que madrugo", "si": {"tranquilo": 2, "rapido": 2, "barrio": 1}, "no": {"noche": 2, "largo": 2}, "tipos": ["restaurante"]}
+{"q": "cenar a las mil, cocina aún abierta", "si": {"noche": 3, "contundente": 1}, "no": {"manana": 3}, "tipos": ["restaurante", "callejera"]}
+{"q": "menú del día honrado, nada de tonterías", "si": {"barato": 3, "barrio": 3, "contundente": 2}, "no": {"lujo": 3, "moderno": 1}, "tipos": ["espanola"]}
+{"q": "tupper de comida casera para no cocinar", "si": {"barato": 2, "rapido": 3, "barrio": 2, "contundente": 1}, "no": {"lujo": 2}, "tipos": ["mercado", "espanola"]}
+{"q": "picnic montado para llevar al césped", "si": {"naturaleza": 3, "rapido": 2, "romantico": 1}, "no": {"techo": 3}, "tipos": ["mercado", "parque"]}
+{"q": "merendola para veinte niños", "si": {"ninos": 3, "grupo": 3, "dulce": 2, "barato": 1}, "no": {"vino": 3, "coctel": 3}, "tipos": ["pasteleria"]}
+{"q": "tarta personalizada con forma de Pikachu", "si": {"friki": 3, "dulce": 3, "artesano": 2, "ninos": 2}, "no": {"elegante": 2}, "tipos": ["pasteleria"]}
+{"q": "galletas decoradas, hacerlas nosotros", "si": {"hacer": 3, "dulce": 3, "ninos": 3, "artesano": 1}, "no": {"rapido": 2}, "tipos": ["experiencia"]}
+{"q": "taller de bombones", "si": {"hacer": 3, "dulce": 3, "aprender": 2, "artesano": 2}, "no": {"carne": 1}, "tipos": ["experiencia"]}
+{"q": "heladería donde hagan el helado allí", "si": {"dulce": 3, "artesano": 3}, "no": {"noche": 1}, "tipos": ["helado"]}
+{"q": "miel de la sierra", "si": {"artesano": 2, "dulce": 2, "naturaleza": 1, "regalo": 2}, "no": {"moda": 1}, "tipos": ["mercado", "regalos"]}
+{"q": "turrón artesano", "si": {"dulce": 3, "castizo": 2, "artesano": 3, "regalo": 2}, "no": {"picante": 2}, "tipos": ["pasteleria", "regalos"]}
+{"q": "encurtidos de barril, pepinillos gigantes", "si": {"castizo": 3, "verde": 1, "barato": 2, "raro": 1}, "no": {"dulce": 2}, "tipos": ["mercado"]}
+{"q": "bacalao rebozado de toda la vida", "si": {"mar": 3, "castizo": 3, "barato": 2, "rapido": 1}, "no": {"moderno": 2}, "tipos": ["espanola"]}
+{"q": "marisco a cascoporro sin arruinarnos", "si": {"mar": 3, "barato": 2, "grupo": 2}, "no": {"lujo": 2}, "tipos": ["restaurante", "mercado"]}
+{"q": "boquerones en vinagre y caña", "si": {"mar": 2, "vino": 2, "castizo": 2}, "no": {"dulce": 1}, "tipos": ["espanola", "copas"]}
+{"q": "un arroz caldoso mirando verde", "si": {"mar": 2, "contundente": 2, "naturaleza": 2, "largo": 1}, "no": {"rapido": 2}, "tipos": ["restaurante"]}
+{"q": "poke", "si": {"asia": 2, "mar": 2, "verde": 2, "rapido": 2}, "no": {"contundente": 1}, "tipos": ["asiatico", "brunch"]}
+{"q": "omakase en barra pequeñita", "si": {"asia": 3, "mar": 3, "lujo": 3, "wow": 2}, "no": {"barato": 3, "grupo": 2}, "tipos": ["asiatico"]}
+{"q": "hot pot para juntarnos unos cuantos", "si": {"asia": 3, "grupo": 3, "picante": 2, "largo": 2}, "no": {"solo": 2, "rapido": 2}, "tipos": ["asiatico"]}
+{"q": "barbacoa coreana, cocinar en la mesa", "si": {"asia": 3, "carne": 3, "grupo": 2, "hacer": 2}, "no": {"verde": 2}, "tipos": ["asiatico"]}
+{"q": "fideos estirados a mano delante de ti", "si": {"asia": 3, "artesano": 3, "wow": 2}, "no": {"lujo": 1}, "tipos": ["asiatico"]}
+{"q": "pan bao", "si": {"asia": 3, "rapido": 2, "barato": 1}, "no": {"castizo": 2}, "tipos": ["asiatico", "callejera"]}
+{"q": "comida peruana", "si": {"picante": 2, "mar": 2, "raro": 1}, "no": {"castizo": 1}, "tipos": ["restaurante"]}
+{"q": "un mexicano con margaritas y jaleo", "si": {"picante": 2, "coctel": 2, "animado": 3, "grupo": 2}, "no": {"tranquilo": 2}, "tipos": ["restaurante"]}
+{"q": "alitas que me hagan sudar", "si": {"picante": 3, "carne": 3, "grupo": 1, "contundente": 1}, "no": {"verde": 2, "elegante": 2}, "tipos": ["hamburguesa", "restaurante"]}
+{"q": "kebab del bueno", "si": {"carne": 2, "rapido": 3, "barato": 3, "noche": 1}, "no": {"lujo": 3}, "tipos": ["callejera"]}
+{"q": "comida libanesa para picotear", "si": {"verde": 2, "grupo": 2, "raro": 1}, "no": {"contundente": 1}, "tipos": ["restaurante"]}
+{"q": "moussaka o algo griego", "si": {"contundente": 2, "raro": 1, "acogedor": 1}, "no": {"asia": 2}, "tipos": ["restaurante"]}
+{"q": "comida georgiana, a ver qué es eso", "si": {"raro": 3, "contundente": 2, "aprender": 1}, "no": {"primera": 2}, "tipos": ["restaurante"]}
+{"q": "probar insectos, me atreves?", "si": {"raro": 3, "wow": 2, "aventura": 2}, "no": {"verde": 2, "ninos": 1}, "tipos": ["mercado", "restaurante"]}
+{"q": "cenar completamente a oscuras", "si": {"raro": 3, "wow": 3, "romantico": 2, "aventura": 1}, "no": {"vistas": 3}, "tipos": ["restaurante", "experiencia"]}
+{"q": "una taberna centenaria con barra de zinc", "si": {"historia": 3, "castizo": 3, "vino": 2}, "no": {"moderno": 3}, "tipos": ["copas", "espanola"]}
+{"q": "donde comía Hemingway o alguien así", "si": {"historia": 3, "castizo": 2, "primera": 2, "elegante": 1}, "no": {"moderno": 3}, "tipos": ["restaurante"]}
+{"q": "mármol, espejos y camareros con pajarita", "si": {"historia": 3, "elegante": 2, "castizo": 2, "cafe": 2}, "no": {"alternativo": 2}, "tipos": ["cafe"]}
+{"q": "tertulia en un café antiguo", "si": {"historia": 3, "cafe": 2, "arte": 2, "largo": 2}, "no": {"rapido": 3}, "tipos": ["cafe"]}
+{"q": "un speakeasy con contraseña", "si": {"secreto": 3, "coctel": 3, "raro": 2, "noche": 2}, "no": {"ninos": 3}, "tipos": ["secreto", "copas"]}
+{"q": "bar escondido detrás de una puerta falsa", "si": {"secreto": 3, "coctel": 2, "wow": 2}, "no": {"ninos": 2, "primera": 2}, "tipos": ["secreto", "copas"]}
+{"q": "terraza interior que no se ve desde la calle", "si": {"secreto": 3, "tranquilo": 2, "bonito": 2}, "no": {"animado": 2}, "tipos": ["cafe", "secreto"]}
+{"q": "una tienda que parezca un gabinete de curiosidades", "si": {"raro": 3, "coleccion": 2, "bonito": 1}, "no": {"moderno": 2}, "tipos": ["regalos", "secreto"]}
+{"q": "tienda que solo venda una cosa", "si": {"raro": 3, "artesano": 2}, "no": {"moderno": 1}, "tipos": ["secreto", "regalos"]}
+{"q": "taxidermia y antigüedades extrañas", "si": {"raro": 3, "historia": 2, "alternativo": 2}, "no": {"dulce": 2, "ninos": 2}, "tipos": ["vintage", "secreto"]}
+{"q": "anticuarios del Rastro", "si": {"historia": 3, "coleccion": 2, "castizo": 2}, "no": {"moderno": 3}, "tipos": ["vintage", "mercado"]}
+{"q": "sellos y monedas", "si": {"coleccion": 3, "historia": 2, "castizo": 1}, "no": {"moderno": 3}, "tipos": ["mercado", "vintage"]}
+{"q": "cambiar cromos el domingo", "si": {"friki": 2, "coleccion": 3, "ninos": 2, "barato": 3, "manana": 2}, "no": {"lujo": 3}, "tipos": ["mercado", "evento"]}
+{"q": "postales antiguas de la ciudad", "si": {"historia": 3, "regalo": 2, "barato": 2, "coleccion": 1}, "no": {"moderno": 2}, "tipos": ["vintage", "libros"]}
+{"q": "souvenir que no sea un imán cutre", "si": {"regalo": 3, "artesano": 3, "raro": 1, "castizo": 1}, "no": {"barato": 1}, "tipos": ["regalos"]}
+{"q": "papelería japonesa, bolis monísimos", "si": {"asia": 3, "regalo": 2, "bonito": 2, "friki": 1}, "no": {"castizo": 2}, "tipos": ["regalos"]}
+{"q": "plumas estilográficas", "si": {"artesano": 2, "elegante": 2, "coleccion": 2, "regalo": 2}, "no": {"barato": 1}, "tipos": ["regalos"]}
+{"q": "pipas de fumar y cosas de caballero antiguo", "si": {"historia": 2, "castizo": 2, "elegante": 1, "coleccion": 1}, "no": {"moderno": 2}, "tipos": ["regalos"]}
+{"q": "paraguas que aguante, está cayendo la mundial", "si": {"rapido": 3, "artesano": 1, "techo": 1}, "no": {"largo": 2}, "tipos": ["regalos"]}
+{"q": "chanclas no, unas zuecas de diseño", "si": {"moda": 3, "moderno": 3}, "no": {"castizo": 2}, "tipos": ["zapatos"]}
+{"q": "números grandes, calzo un 48", "si": {"moda": 2, "barrio": 1}, "no": {"lujo": 1}, "tipos": ["zapatos"]}
+{"q": "ropa punki, tachuelas y botas militares", "si": {"alternativo": 3, "moda": 3}, "no": {"elegante": 3}, "tipos": ["ropa", "vintage"]}
+{"q": "moda sostenible y algodón ecológico", "si": {"moda": 3, "verde": 2, "artesano": 1}, "no": {"lujo": 1}, "tipos": ["ropa"]}
+{"q": "vestidos de los sesenta", "si": {"moda": 3, "historia": 2, "alternativo": 2, "bonito": 1}, "no": {"moderno": 1}, "tipos": ["vintage"]}
+{"q": "tallas grandes con rollo", "si": {"moda": 3, "moderno": 1}, "no": {"friki": 1}, "tipos": ["ropa"]}
+{"q": "jersey gordito que abrigue, tirado de precio", "si": {"barato": 3, "moda": 3}, "no": {"lujo": 3}, "tipos": ["ropa", "mercado"]}
+{"q": "kimono auténtico", "si": {"asia": 3, "moda": 2, "raro": 2, "regalo": 1}, "no": {"castizo": 2}, "tipos": ["vintage", "ropa"]}
+{"q": "yukata o algo japonés para estar por casa", "si": {"asia": 3, "moda": 2, "relax": 1}, "no": {"carne": 1}, "tipos": ["ropa", "regalos"]}
+{"q": "lencería fina para sorprenderle", "si": {"romantico": 3, "moda": 2, "elegante": 2}, "no": {"ninos": 3}, "tipos": ["ropa"]}
+{"q": "corbata y gemelos, tengo entrevista mañana", "si": {"elegante": 3, "moda": 3, "rapido": 2}, "no": {"alternativo": 2}, "tipos": ["ropa"]}
+{"q": "calcetines frikis", "si": {"friki": 2, "regalo": 2, "barato": 2, "moda": 1}, "no": {"elegante": 2}, "tipos": ["regalos"]}
+{"q": "joyería de segunda mano con historia", "si": {"historia": 2, "coleccion": 2, "moda": 2, "barato": 1}, "no": {"moderno": 2}, "tipos": ["joyas", "vintage"]}
+{"q": "mi primer sello de oro, tipo rapero", "si": {"moda": 3, "moderno": 2, "lujo": 1}, "no": {"castizo": 1}, "tipos": ["joyas"]}
+{"q": "pulseritas baratas para las tres", "si": {"barato": 3, "grupo": 3, "regalo": 2}, "no": {"lujo": 3}, "tipos": ["joyas", "mercado"]}
+{"q": "salir guapísima de aquí", "si": {"moda": 2, "relax": 2, "elegante": 1}, "no": {"aventura": 2}, "tipos": ["belleza", "ropa"]}
+{"q": "me quiero mimar un poquito", "si": {"relax": 3, "lujo": 1, "solo": 2}, "no": {"grupo": 2, "aventura": 2}, "tipos": ["belleza"]}
+{"q": "pintarme los labios gratis y probar cosas", "si": {"barato": 3, "moda": 2, "rapido": 1}, "no": {"lujo": 1}, "tipos": ["belleza", "perfume"]}
+{"q": "un sitio donde no suene música a todo trapo", "si": {"tranquilo": 3, "acogedor": 1}, "no": {"animado": 3, "musica": 3}, "tipos": ["cafe"]}
+{"q": "necesito silencio absoluto", "si": {"tranquilo": 3, "solo": 2, "relax": 2}, "no": {"animado": 3, "musica": 3, "grupo": 2}, "tipos": ["parque", "libros", "secreto"]}
+{"q": "donde currar con el portátil y enchufe", "si": {"cafe": 3, "largo": 3, "solo": 2, "techo": 2}, "no": {"rapido": 3, "animado": 2}, "tipos": ["cafe"]}
+{"q": "estudiar sin que me echen", "si": {"largo": 3, "tranquilo": 3, "barato": 2, "techo": 2}, "no": {"animado": 3, "noche": 1}, "tipos": ["cafe", "centro"]}
+{"q": "matar dos horas antes del tren", "si": {"techo": 2, "rapido": 1, "tranquilo": 1, "aprender": 1}, "no": {"aventura": 2}, "tipos": ["cafe", "museo"]}
+{"q": "tengo veinte minutos y ganas de ver algo chulo", "si": {"rapido": 3, "wow": 2, "bonito": 1}, "no": {"largo": 3}, "tipos": ["secreto", "mirador"]}
+{"q": "de paso, algo rapidín", "si": {"rapido": 3, "barato": 1}, "no": {"largo": 3}, "tipos": ["callejera", "cafe"]}
+{"q": "toda la tarde sin mirar el reloj", "si": {"largo": 3, "relax": 2, "acogedor": 1}, "no": {"rapido": 3}, "tipos": ["cafe", "centro"]}
+{"q": "gratis un domingo, que estoy tieso", "si": {"barato": 3, "arte": 1, "naturaleza": 1}, "no": {"lujo": 3}, "tipos": ["museo", "parque", "mercado"]}
+{"q": "chollos", "si": {"barato": 3, "moda": 1, "regalo": 1}, "no": {"lujo": 3}, "tipos": ["mercado", "vintage"]}
+{"q": "tirando de pasta, que hoy cobro", "si": {"lujo": 3, "wow": 1}, "no": {"barato": 3}, "tipos": ["restaurante", "joyas", "ropa"]}
+{"q": "pijerío del bueno", "si": {"lujo": 3, "elegante": 3, "moda": 1}, "no": {"alternativo": 2, "barato": 2}, "tipos": ["ropa", "restaurante", "copas"]}
+{"q": "garito cutre pero con alma", "si": {"castizo": 2, "barato": 3, "alternativo": 2, "animado": 1}, "no": {"elegante": 3, "lujo": 3}, "tipos": ["copas"]}
+{"q": "tasca de viejos, palillos y serrín", "si": {"castizo": 3, "barrio": 3, "barato": 2}, "no": {"moderno": 3, "elegante": 2}, "tipos": ["espanola", "copas"]}
+{"q": "donde van los del barrio a las siete de la tarde", "si": {"barrio": 3, "animado": 1, "vino": 1}, "no": {"primera": 3}, "tipos": ["copas"]}
+{"q": "huyendo de las colas y de los selfies", "si": {"secreto": 3, "tranquilo": 2, "barrio": 2}, "no": {"primera": 3}, "tipos": ["secreto", "parque"]}
+{"q": "lo típico pero sin la masificación", "si": {"castizo": 3, "historia": 2, "tranquilo": 2}, "no": {"animado": 2, "moderno": 2}, "tipos": ["espanola", "pasteleria"]}
+{"q": "vienen mis suegros de Murcia y quiero quedar de diez", "si": {"primera": 2, "elegante": 2, "castizo": 1}, "no": {"alternativo": 2}, "tipos": ["restaurante", "museo"]}
+{"q": "mi colega guiri solo tiene un día", "si": {"primera": 3, "wow": 2, "castizo": 1}, "no": {"barrio": 2, "largo": 1}, "tipos": ["mirador", "mercado", "museo"]}
+{"q": "para romper el hielo en el trabajo nuevo", "si": {"grupo": 3, "hacer": 2, "animado": 1}, "no": {"romantico": 3}, "tipos": ["experiencia", "copas"]}
+{"q": "despedida de soltera sin penes de plástico", "si": {"grupo": 3, "hacer": 2, "bonito": 2}, "no": {"solo": 3}, "tipos": ["experiencia", "restaurante"]}
+{"q": "reencuentro de la promo del 95", "si": {"grupo": 3, "largo": 2, "vino": 1, "castizo": 1}, "no": {"solo": 3, "aventura": 1}, "tipos": ["restaurante", "copas"]}
+{"q": "cumpleaños de mi padre, le chiflan los trenes", "si": {"historia": 2, "aprender": 2, "raro": 1, "regalo": 1}, "no": {"moda": 2}, "tipos": ["museo", "friki"]}
+{"q": "algo para un adolescente que pasa de todo", "si": {"friki": 2, "aventura": 2, "moderno": 2, "hacer": 2}, "no": {"elegante": 2, "tranquilo": 2}, "tipos": ["experiencia", "friki"]}
+{"q": "carrito de bebé y cambiador, plan posible", "si": {"ninos": 3, "tranquilo": 2}, "no": {"noche": 3, "aventura": 3}, "tipos": ["cafe", "parque", "centro"]}
+{"q": "que se canse el crío de una vez", "si": {"ninos": 3, "naturaleza": 2, "aventura": 2}, "no": {"tranquilo": 1, "elegante": 2}, "tipos": ["parque", "experiencia"]}
+{"q": "noche de chicas con brilli brilli", "si": {"grupo": 3, "noche": 3, "bonito": 2, "coctel": 2}, "no": {"solo": 3, "naturaleza": 2}, "tipos": ["copas"]}
+{"q": "colegas, fútbol no, algo distinto", "si": {"grupo": 3, "raro": 2, "hacer": 2}, "no": {"romantico": 2}, "tipos": ["experiencia"]}
+{"q": "he quedado con uno de la app, por si sale rana", "si": {"tranquilo": 2, "rapido": 2, "barato": 1, "animado": 1}, "no": {"largo": 3, "lujo": 2}, "tipos": ["cafe", "copas"]}
+{"q": "aniversario, veinte años aguantándonos", "si": {"romantico": 3, "elegante": 2, "lujo": 2, "wow": 1}, "no": {"barato": 1, "grupo": 2}, "tipos": ["restaurante", "experiencia"]}
+{"q": "me ha dejado y quiero comer guarradas", "si": {"contundente": 3, "dulce": 2, "solo": 1}, "no": {"verde": 3, "romantico": 3}, "tipos": ["hamburguesa", "pizza", "helado"]}
+{"q": "bajón de domingo", "si": {"acogedor": 3, "dulce": 2, "tranquilo": 1}, "no": {"animado": 2}, "tipos": ["cafe", "pasteleria"]}
+{"q": "hoy me como el mundo", "si": {"animado": 2, "aventura": 2, "wow": 1}, "no": {"relax": 3}, "tipos": ["experiencia", "evento"]}
+{"q": "empanado perdido, café doble", "si": {"cafe": 3, "manana": 2, "rapido": 2}, "no": {"coctel": 2}, "tipos": ["cafe"]}
+{"q": "qué calor, por Dios, algo con aire acondicionado", "si": {"techo": 3, "tranquilo": 1}, "no": {"naturaleza": 2, "contundente": 2}, "tipos": ["museo", "cafe", "helado"]}
+{"q": "chispea y voy sin paraguas", "si": {"techo": 3, "acogedor": 2}, "no": {"naturaleza": 3}, "tipos": ["cafe", "museo", "centro"]}
+{"q": "hace un solazo, a la calle", "si": {"naturaleza": 3, "barato": 1}, "no": {"techo": 3}, "tipos": ["parque", "mirador"]}
+{"q": "niebla, plan de manta y sofá pero fuera", "si": {"acogedor": 3, "techo": 3, "largo": 2}, "no": {"aventura": 3}, "tipos": ["cafe"]}
+{"q": "de madrugada y con gazuza", "si": {"noche": 3, "rapido": 2, "contundente": 2}, "no": {"manana": 3}, "tipos": ["callejera"]}
+{"q": "antes de que abran nada, soy insomne", "si": {"manana": 3, "solo": 2, "tranquilo": 2}, "no": {"noche": 1}, "tipos": ["cafe", "parque", "mirador"]}
+{"q": "fabada", "si": {"contundente": 3, "castizo": 1, "acogedor": 1}, "no": {"verde": 3}, "tipos": ["espanola", "restaurante"]}
+{"q": "migas en invierno", "si": {"contundente": 3, "castizo": 2, "raro": 1}, "no": {"verde": 2, "moderno": 1}, "tipos": ["espanola"]}
+{"q": "oreja a la plancha", "si": {"castizo": 3, "carne": 2, "barrio": 2}, "no": {"verde": 3, "elegante": 2}, "tipos": ["espanola"]}
+{"q": "entresijos y gallinejas", "si": {"castizo": 3, "raro": 3, "barrio": 3}, "no": {"verde": 3, "elegante": 2}, "tipos": ["callejera", "espanola"]}
+{"q": "caracoles a la madrileña, sí, en serio", "si": {"castizo": 3, "raro": 3, "picante": 1}, "no": {"moderno": 2}, "tipos": ["espanola"]}
+{"q": "cochinillo crujiente", "si": {"carne": 3, "contundente": 2, "castizo": 2, "lujo": 1}, "no": {"verde": 3}, "tipos": ["restaurante"]}
+{"q": "huevos rotos con patatas", "si": {"contundente": 3, "barato": 1, "grupo": 1}, "no": {"verde": 1}, "tipos": ["espanola"]}
+{"q": "un solomillo en su punto, pago lo que sea", "si": {"carne": 3, "lujo": 3, "elegante": 2}, "no": {"barato": 3, "rapido": 1}, "tipos": ["restaurante"]}
+{"q": "steak tartar preparado en la mesa", "si": {"carne": 3, "elegante": 3, "wow": 1}, "no": {"verde": 3, "ninos": 2}, "tipos": ["restaurante"]}
+{"q": "costillas a la brasa para chuparse los dedos", "si": {"carne": 3, "contundente": 2, "grupo": 1}, "no": {"elegante": 1, "verde": 2}, "tipos": ["restaurante"]}
+{"q": "atún rojo", "si": {"mar": 3, "lujo": 2}, "no": {"barato": 2}, "tipos": ["restaurante", "asiatico"]}
+{"q": "navajas a la plancha", "si": {"mar": 3, "castizo": 1}, "no": {"carne": 1}, "tipos": ["restaurante", "espanola"]}
+{"q": "anchoas de las caras", "si": {"mar": 2, "lujo": 2, "regalo": 2}, "no": {"barato": 2}, "tipos": ["mercado"]}
+{"q": "setas de temporada", "si": {"verde": 2, "naturaleza": 2, "raro": 1}, "no": {"rapido": 1}, "tipos": ["restaurante", "mercado"]}
+{"q": "trufa", "si": {"lujo": 3, "raro": 2, "wow": 1}, "no": {"barato": 3}, "tipos": ["restaurante", "mercado"]}
+{"q": "alcachofas fritas", "si": {"verde": 2, "castizo": 1}, "no": {"dulce": 1}, "tipos": ["restaurante", "espanola"]}
+{"q": "ensalada que no sea de bolsa, porfa", "si": {"verde": 3, "rapido": 1}, "no": {"contundente": 2}, "tipos": ["restaurante", "brunch"]}
+{"q": "zumo verde y algo ligerito después del gym", "si": {"verde": 3, "rapido": 2, "manana": 1}, "no": {"contundente": 3}, "tipos": ["cafe", "brunch"]}
+{"q": "leche de avena obligatoria", "si": {"verde": 2, "cafe": 3}, "no": {"carne": 1}, "tipos": ["cafe"]}
+{"q": "pastel de nata portugués", "si": {"dulce": 3, "rapido": 2, "raro": 1}, "no": {"picante": 1}, "tipos": ["pasteleria"]}
+{"q": "tiramisú que valga la pena", "si": {"dulce": 3, "wow": 1}, "no": {"picante": 2}, "tipos": ["pasteleria", "restaurante", "pizza"]}
+{"q": "palmeras de chocolate gigantes", "si": {"dulce": 3, "barato": 2, "rapido": 1}, "no": {"lujo": 1, "verde": 1}, "tipos": ["pasteleria"]}
+{"q": "canela, rollos de canela", "si": {"dulce": 3, "cafe": 1, "acogedor": 2}, "no": {"carne": 1}, "tipos": ["pasteleria", "cafe"]}
+{"q": "tortitas con sirope a lo americano", "si": {"dulce": 3, "manana": 2, "ninos": 1}, "no": {"picante": 1}, "tipos": ["brunch"]}
+{"q": "absenta", "si": {"raro": 3, "alternativo": 2, "noche": 2}, "no": {"ninos": 3}, "tipos": ["copas"]}
+{"q": "whisky y sillón de cuero", "si": {"coctel": 2, "elegante": 3, "tranquilo": 2}, "no": {"animado": 2, "ninos": 2}, "tipos": ["copas"]}
+{"q": "ginebras de mil botánicos", "si": {"coctel": 3, "aprender": 1, "moderno": 1}, "no": {"ninos": 2}, "tipos": ["copas"]}
+{"q": "un vino natural raruno", "si": {"vino": 3, "raro": 2, "moderno": 2}, "no": {"lujo": 1}, "tipos": ["copas"]}
+{"q": "tinto de verano en una terraza fresquita", "si": {"vino": 3, "naturaleza": 1, "animado": 1, "barato": 2}, "no": {"techo": 2}, "tipos": ["copas"]}
+{"q": "birra con tapa gratis", "si": {"vino": 3, "barato": 3, "barrio": 2}, "no": {"lujo": 3}, "tipos": ["copas", "espanola"]}
+{"q": "¿dónde queda una bodega con tinajas?", "si": {"vino": 3, "historia": 3, "secreto": 2}, "no": {"moderno": 3}, "tipos": ["copas", "secreto"]}
+{"q": "curro de noche y desayuno cuando otros cenan", "si": {"manana": 1, "noche": 2, "cafe": 2}, "no": {"largo": 1, "animado": 1}, "tipos": ["cafe"]}
+{"q": "botellines", "si": {"vino": 3, "barato": 3, "barrio": 3}, "no": {"lujo": 3, "elegante": 2}, "tipos": ["copas"]}
+{"q": "merluza fresca para cocinar yo", "si": {"mar": 3, "barrio": 2}, "no": {"carne": 1}, "tipos": ["mercado"]}
+{"q": "quesos apestosos", "si": {"raro": 2, "vino": 1, "regalo": 1}, "no": {"dulce": 1}, "tipos": ["mercado"]}
+{"q": "azafrán", "si": {"regalo": 2, "castizo": 1, "lujo": 1}, "no": {"moda": 2}, "tipos": ["mercado"]}
+{"q": "sal de todos los colores para el que cocina en casa", "si": {"regalo": 3, "raro": 2}, "no": {"moda": 1}, "tipos": ["mercado", "regalos"]}
+{"q": "chucherías a granel", "si": {"dulce": 3, "ninos": 2, "barato": 2}, "no": {"verde": 2}, "tipos": ["regalos", "pasteleria"]}
+{"q": "piruletas", "si": {"dulce": 3, "ninos": 3, "barato": 2}, "no": {"vino": 2}, "tipos": ["pasteleria", "regalos"]}
+{"q": "antigüedades de barcos, brújulas y eso", "si": {"historia": 3, "coleccion": 2, "raro": 2}, "no": {"moderno": 3}, "tipos": ["vintage"]}
+{"q": "lámparas viejas para el piso nuevo", "si": {"historia": 2, "bonito": 2, "artesano": 1}, "no": {"moderno": 1}, "tipos": ["vintage", "mercado"]}
+{"q": "muebles restaurados", "si": {"artesano": 3, "alternativo": 2, "historia": 1}, "no": {"lujo": 1}, "tipos": ["vintage"]}
+{"q": "máquina de escribir", "si": {"historia": 3, "coleccion": 2, "raro": 2}, "no": {"moderno": 3}, "tipos": ["vintage"]}
+{"q": "pósters de cine antiguos", "si": {"arte": 3, "coleccion": 3, "regalo": 2, "historia": 1}, "no": {"moderno": 1}, "tipos": ["vintage", "libros"]}
+{"q": "láminas para enmarcar, baratitas", "si": {"arte": 2, "barato": 3, "regalo": 2}, "no": {"lujo": 2}, "tipos": ["regalos", "libros"]}
+{"q": "marcos a medida", "si": {"artesano": 3, "barrio": 2, "arte": 1}, "no": {"rapido": 2}, "tipos": ["secreto"]}
+{"q": "taller de grabado", "si": {"hacer": 3, "arte": 3, "artesano": 3, "aprender": 2}, "no": {"rapido": 2}, "tipos": ["experiencia"]}
+{"q": "un mosaico hecho por mí", "si": {"hacer": 3, "arte": 2, "artesano": 2}, "no": {"aventura": 1}, "tipos": ["experiencia"]}
+{"q": "tallar una cuchara de madera", "si": {"hacer": 3, "artesano": 3, "naturaleza": 1, "raro": 2}, "no": {"animado": 1}, "tipos": ["experiencia"]}
+{"q": "forja, dar martillazos al hierro", "si": {"hacer": 3, "artesano": 3, "aventura": 2, "raro": 2}, "no": {"relax": 2}, "tipos": ["experiencia"]}
+{"q": "restauración de muebles para aprender", "si": {"aprender": 3, "hacer": 3, "artesano": 2}, "no": {"rapido": 2}, "tipos": ["experiencia", "centro"]}
+{"q": "costura, quiero hacerme los bajos yo", "si": {"hacer": 3, "aprender": 3, "artesano": 2, "moda": 1}, "no": {"animado": 1}, "tipos": ["experiencia", "centro"]}
+{"q": "cómo se hace una guitarra", "si": {"artesano": 3, "aprender": 3, "musica": 2}, "no": {"rapido": 2}, "tipos": ["secreto", "experiencia"]}
+{"q": "el sastre de las sotanas y uniformes raros", "si": {"raro": 3, "historia": 3, "artesano": 2}, "no": {"moderno": 3}, "tipos": ["secreto"]}
+{"q": "una tienda de capas de torero y trajes de luces", "si": {"castizo": 3, "raro": 3, "artesano": 3}, "no": {"moderno": 3}, "tipos": ["secreto", "ropa"]}
+{"q": "Las Ventas sin corrida, solo por verlo", "si": {"historia": 3, "arte": 1, "primera": 2}, "no": {"ninos": 1}, "tipos": ["museo"]}
+{"q": "frontones y deportes que ya nadie juega", "si": {"raro": 3, "historia": 2, "aventura": 1}, "no": {"moderno": 2}, "tipos": ["secreto"]}
+{"q": "boxeo, probar una clase y desahogarme", "si": {"aventura": 3, "hacer": 3}, "no": {"relax": 3, "elegante": 2}, "tipos": ["experiencia"]}
+{"q": "piragüismo", "si": {"aventura": 3, "naturaleza": 3, "hacer": 2}, "no": {"techo": 3}, "tipos": ["experiencia", "montana"]}
+{"q": "parapente, que me quiero morir del subidón", "si": {"aventura": 3, "vistas": 3, "wow": 3}, "no": {"relax": 3, "barato": 1}, "tipos": ["experiencia"]}
+{"q": "globo al amanecer", "si": {"vistas": 3, "aventura": 2, "wow": 3, "romantico": 2, "lujo": 2}, "no": {"barato": 3}, "tipos": ["experiencia"]}
+{"q": "simulador de vuelo", "si": {"friki": 2, "raro": 2, "aventura": 2, "techo": 2}, "no": {"naturaleza": 2}, "tipos": ["experiencia"]}
+{"q": "realidad virtual", "si": {"friki": 3, "hacer": 2, "moderno": 3, "grupo": 1}, "no": {"castizo": 3}, "tipos": ["experiencia", "friki"]}
+{"q": "robots", "si": {"friki": 3, "moderno": 2, "aprender": 2, "ninos": 2}, "no": {"castizo": 2}, "tipos": ["museo", "gadgets"]}
+{"q": "matemáticas y puzzles de ingenio", "si": {"aprender": 2, "friki": 2, "hacer": 2, "regalo": 1}, "no": {"animado": 1}, "tipos": ["regalos", "museo"]}
+{"q": "un reloj de sol o cosas de astrónomos antiguos", "si": {"historia": 3, "aprender": 3, "raro": 2}, "no": {"moderno": 3}, "tipos": ["museo", "parque"]}
+{"q": "jardín botánico o algo con etiquetas en latín", "si": {"naturaleza": 3, "aprender": 3, "tranquilo": 2}, "no": {"animado": 2}, "tipos": ["parque"]}
+{"q": "árboles centenarios", "si": {"naturaleza": 3, "historia": 2, "wow": 1}, "no": {"techo": 2}, "tipos": ["parque"]}
+{"q": "mariposas vivas", "si": {"naturaleza": 2, "ninos": 3, "wow": 2, "raro": 2}, "no": {"vino": 2}, "tipos": ["experiencia"]}
+{"q": "granja para dar de comer a las cabras", "si": {"ninos": 3, "naturaleza": 3, "hacer": 2}, "no": {"elegante": 3}, "tipos": ["experiencia"]}
+{"q": "búhos", "si": {"naturaleza": 2, "raro": 2, "ninos": 2}, "no": {"musica": 2}, "tipos": ["experiencia"]}
+{"q": "un sitio con peces koi", "si": {"naturaleza": 2, "asia": 2, "tranquilo": 2, "bonito": 2}, "no": {"animado": 2}, "tipos": ["parque", "secreto"]}
+{"q": "manantiales o fuentes de agua rica", "si": {"naturaleza": 2, "historia": 2, "barato": 2, "raro": 1}, "no": {"lujo": 2}, "tipos": ["parque", "secreto"]}
+{"q": "puentes antiguos sobre el río", "si": {"historia": 2, "bonito": 2, "naturaleza": 2, "barato": 1}, "no": {"techo": 3}, "tipos": ["parque", "experiencia"]}
+{"q": "pasear junto al Manzanares", "si": {"naturaleza": 3, "barrio": 1, "barato": 2, "relax": 1}, "no": {"techo": 3}, "tipos": ["parque"]}
+{"q": "esculturas al aire libre", "si": {"arte": 3, "naturaleza": 2, "barato": 3}, "no": {"techo": 3}, "tipos": ["parque", "secreto"]}
+{"q": "una capilla pintada que nadie visita", "si": {"arte": 3, "secreto": 3, "historia": 2, "tranquilo": 2}, "no": {"animado": 3, "primera": 2}, "tipos": ["secreto"]}
+{"q": "frescos de Goya", "si": {"arte": 3, "historia": 3, "wow": 1}, "no": {"moderno": 3}, "tipos": ["museo", "secreto"]}
+{"q": "vidrieras de colores", "si": {"arte": 3, "bonito": 3, "wow": 2}, "no": {"naturaleza": 1}, "tipos": ["secreto", "museo"]}
+{"q": "azoteas no, mejor cuevas", "si": {"secreto": 2, "historia": 2, "acogedor": 2, "raro": 1}, "no": {"vistas": 3}, "tipos": ["copas", "restaurante"]}
+{"q": "bar con karma de pueblo, abuelo incluido", "si": {"barrio": 3, "castizo": 2, "acogedor": 2}, "no": {"moderno": 3}, "tipos": ["copas"]}
+{"q": "sitio con chimenea", "si": {"acogedor": 3, "techo": 3, "romantico": 1}, "no": {"animado": 1}, "tipos": ["restaurante", "cafe", "copas"]}
+{"q": "sofás hondos y luz bajita", "si": {"acogedor": 3, "relax": 2, "tranquilo": 2}, "no": {"rapido": 2}, "tipos": ["cafe", "copas"]}
+{"q": "mesa corrida para hablar con desconocidos", "si": {"animado": 2, "solo": 3, "raro": 1}, "no": {"romantico": 2, "tranquilo": 2}, "tipos": ["restaurante", "cafe"]}
+{"q": "salgo solo y quiero conocer peña", "si": {"solo": 3, "animado": 3, "hacer": 2}, "no": {"romantico": 3, "tranquilo": 2}, "tipos": ["evento", "experiencia", "copas"]}
+{"q": "intercambio de idiomas con cañas", "si": {"solo": 3, "aprender": 3, "animado": 2, "vino": 1}, "no": {"tranquilo": 2}, "tipos": ["evento", "copas"]}
+{"q": "voluntariado de una tarde", "si": {"hacer": 3, "barato": 2, "aprender": 1, "solo": 1}, "no": {"lujo": 3}, "tipos": ["evento", "centro"]}
+{"q": "un centro cultural con cosas gratis", "si": {"arte": 2, "barato": 3, "aprender": 2, "barrio": 2}, "no": {"lujo": 2}, "tipos": ["centro"]}
+{"q": "donde ensayar teatro o algo así", "si": {"hacer": 3, "arte": 2, "grupo": 1}, "no": {"relax": 2}, "tipos": ["centro"]}
+{"q": "exposiciones de fotos en blanco y negro", "si": {"arte": 3, "tranquilo": 2, "historia": 1}, "no": {"animado": 2}, "tipos": ["fotos", "centro"]}
+{"q": "retrato de familia como dios manda", "si": {"regalo": 2, "elegante": 2, "artesano": 1, "ninos": 1}, "no": {"rapido": 1}, "tipos": ["fotos"]}
+{"q": "impresión de fotos en papel bueno, para mi abuela", "si": {"regalo": 3, "barrio": 2, "artesano": 1}, "no": {"lujo": 1}, "tipos": ["fotos"]}
+{"q": "prismáticos de los buenos", "si": {"naturaleza": 2, "aventura": 1, "regalo": 2}, "no": {"moda": 2}, "tipos": ["regalos", "gadgets"]}
+{"q": "tienda de campaña y saco, me voy de acampada", "si": {"aventura": 3, "naturaleza": 3}, "no": {"elegante": 2}, "tipos": ["montana"]}
+{"q": "navajas de Albacete o algo de cuchillería", "si": {"artesano": 3, "regalo": 2, "castizo": 2}, "no": {"ninos": 2}, "tipos": ["regalos"]}
+{"q": "bastones tallados", "si": {"artesano": 3, "raro": 2, "castizo": 1, "regalo": 1}, "no": {"moderno": 2}, "tipos": ["regalos"]}
+{"q": "peinetas y mantillas", "si": {"castizo": 3, "moda": 2, "artesano": 3, "historia": 2}, "no": {"moderno": 3}, "tipos": ["regalos", "ropa"]}
+{"q": "cinturón de cuero hecho delante de mí", "si": {"artesano": 3, "moda": 2, "wow": 1}, "no": {"lujo": 1}, "tipos": ["bolsas", "ropa"]}
+{"q": "riñonera vintage", "si": {"moda": 2, "alternativo": 2, "barato": 2}, "no": {"elegante": 2}, "tipos": ["vintage", "bolsas"]}
+{"q": "bolsos de lujo de segunda mano, auténticos", "si": {"lujo": 2, "moda": 3, "coleccion": 2}, "no": {"barato": 1}, "tipos": ["vintage", "bolsas"]}
+{"q": "chaquetas de chándal retro", "si": {"moda": 3, "alternativo": 2, "coleccion": 2}, "no": {"elegante": 3}, "tipos": ["vintage", "streetwear"]}
+{"q": "skate shop", "si": {"alternativo": 3, "moda": 2, "aventura": 1}, "no": {"elegante": 3}, "tipos": ["streetwear"]}
+{"q": "camisetas pintadas a mano", "si": {"artesano": 2, "moda": 3, "arte": 2, "alternativo": 1}, "no": {"elegante": 2}, "tipos": ["ropa", "mercado"]}
+{"q": "algo para mi novio, que es un señor de 25 años", "si": {"regalo": 3, "elegante": 1, "historia": 1, "raro": 1}, "no": {"ninos": 2}, "tipos": ["regalos", "relojes", "libros"]}
+{"q": "un juguete para el gato, ya que estoy", "si": {"regalo": 2, "barrio": 2, "rapido": 2}, "no": {"lujo": 2}, "tipos": ["regalos"]}
+{"q": "chuletas y sobremesa larga bajo un árbol", "si": {"carne": 3, "naturaleza": 2, "largo": 3, "grupo": 2}, "no": {"rapido": 3, "techo": 2}, "tipos": ["restaurante"]}
+{"q": "desayunar con los pájaros", "si": {"manana": 3, "naturaleza": 3, "tranquilo": 2}, "no": {"noche": 3}, "tipos": ["cafe", "parque"]}
+{"q": "brindar a medianoche viendo cohetes", "si": {"noche": 3, "vistas": 3, "animado": 2, "wow": 1}, "no": {"tranquilo": 2}, "tipos": ["mirador", "evento"]}
+{"q": "primer paseo del año, con calma", "si": {"naturaleza": 2, "tranquilo": 3, "relax": 1}, "no": {"animado": 2, "aventura": 2}, "tipos": ["parque", "mirador"]}
+{"q": "chocolate con churros el día uno al volver a casa", "si": {"castizo": 3, "manana": 2, "dulce": 3}, "no": {"moderno": 2, "verde": 1}, "tipos": ["cafe"]}
+{"q": "algo que siga abierto el 1 de enero", "si": {"techo": 1, "relax": 1, "acogedor": 1}, "no": {"largo": 1}, "tipos": ["cafe", "museo", "restaurante"]}
+{"q": "museo pequeñito sin nadie", "si": {"arte": 2, "secreto": 3, "tranquilo": 3}, "no": {"animado": 3, "primera": 2}, "tipos": ["museo", "secreto"]}
+{"q": "la casa donde vivió un escritor", "si": {"historia": 3, "arte": 3, "aprender": 2, "tranquilo": 1}, "no": {"animado": 2}, "tipos": ["museo"]}
+{"q": "ruta literaria por las Letras", "si": {"aprender": 3, "historia": 3, "arte": 3}, "no": {"relax": 1}, "tipos": ["experiencia"]}

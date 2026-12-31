@@ -1,0 +1,3 @@
+// El examen sin las frases que se parecen a alguna de entrenamiento (cerca240.json, de contamina.py)
+import fs from 'fs'; import { IA } from './mia.mjs'; import { pideK } from './kapa.mjs'; import { D, RAS, piensa } from './motores.mjs'; import { T240, examen, porRasgos } from './rasgos240.mjs'; const C = new Set(JSON.parse(fs.readFileSync('cerca240.json'))), todo = [...T240]; const T = todo.filter(o => !C.has(o.q)); console.log(T.length, 'frases que no se parecen a ninguna'); T240.splice(0, T240.length, ...T);
+examen('lejos: cerebro', (q, li) => porRasgos(piensa(q, li))); examen('lejos: rasgos nuevos', (q, li) => porRasgos(IA.rasgos(q, li))); examen('lejos: rasgos y sentido', (q, li) => pideK(q, li, .3));

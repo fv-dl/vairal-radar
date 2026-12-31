@@ -18,7 +18,7 @@ Recite što biste htjeli, a vAIral Radar kaže kamo ići. Restorani, kafići, tr
 Što možete
 
 Pronaći mjesto u dva dodira. Odaberite hranu, doručak, piće, odjeću ili muzeje i pogledajte popis ili kartu.
-Tražiti onako kako govorite. Na primjer, doručak blizu parka Retiro sutra u deset.
+Tražiti onako kako govorite. Mala umjetna inteligencija koja radi na mobitelu razumije što želite i kad ne pogodite točne riječi. Ništa ne šalje.
 Saznati koliko se o mjestu priča. Viralometar to računa iz javnih brojki i objašnjava odakle ocjena.
 Glasati vrijedi li mjesto posjeta i vidjeti što misle drugi.
 Pogledati pop-up mjesta ovog tjedna prije nego što se zatvore.

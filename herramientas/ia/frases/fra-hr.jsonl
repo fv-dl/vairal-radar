@@ -1,0 +1,420 @@
+{"q": "Trebam nešto da impresioniram punicu", "si": {"elegante": 3, "bonito": 2, "tranquilo": 2, "castizo": 1}, "no": {"barato": 1, "animado": 2}, "tipos": ["restaurante", "cafe", "mirador", "museo"]}
+{"q": "Plan koji sigurno nitko od ekipe još nije probao", "si": {"raro": 3, "secreto": 2, "hacer": 2, "grupo": 2}, "no": {"primera": 2}, "tipos": ["experiencia", "secreto", "evento"]}
+{"q": "Umoran sam od hodanja, daj mi nekaj di se mogu zavaliti", "si": {"relax": 3, "tranquilo": 2, "largo": 2, "acogedor": 2}, "no": {"aventura": 3}, "tipos": ["cafe", "copas", "centro", "belleza"]}
+{"q": "Neko mjesto sa šarmom gdje se može pričati", "si": {"acogedor": 3, "tranquilo": 3, "bonito": 2}, "no": {"animado": 2, "musica": 2}, "tipos": ["cafe", "copas", "restaurante"]}
+{"q": "Pada kiša a s klincima smo, kaj sad?", "si": {"techo": 3, "ninos": 3, "hacer": 2}, "no": {"naturaleza": 3, "vistas": 2}, "tipos": ["museo", "experiencia", "centro", "friki"]}
+{"q": "Prvi dejt, ne želim da bude neguodna tišina", "si": {"romantico": 2, "hacer": 2, "acogedor": 2, "animado": 1}, "no": {"largo": 1}, "tipos": ["experiencia", "copas", "cafe", "mercado"]}
+{"q": "mamuran sam ko pas, spasi me", "si": {"contundente": 3, "relax": 2, "tranquilo": 2}, "no": {"animado": 2, "verde": 1, "noche": 2}, "tipos": ["brunch", "hamburguesa", "cafe", "callejera"]}
+{"q": "Frend ima rođendan i želimo ga iznenaditi", "si": {"grupo": 3, "wow": 3, "hacer": 2, "animado": 2}, "no": {"tranquilo": 2}, "tipos": ["experiencia", "restaurante", "copas"]}
+{"q": "Dosadno mi je, iznenadi me", "si": {"raro": 3, "wow": 2, "solo": 2}, "no": {"primera": 1}, "tipos": ["secreto", "experiencia", "museo", "evento"]}
+{"q": "Nešto za popodne kad nemaš ni eura u džepu", "si": {"barato": 3, "bonito": 1, "naturaleza": 1}, "no": {"lujo": 3}, "tipos": ["parque", "mirador", "museo", "mercado"]}
+{"q": "Di da vodim baku koja voli stara vremena", "si": {"castizo": 3, "historia": 3, "tranquilo": 2}, "no": {"moderno": 2, "animado": 2}, "tipos": ["espanola", "cafe", "pasteleria", "mercado"]}
+{"q": "Djed hoće vidjeti pravi Madrid, ne ovaj za turiste", "si": {"castizo": 3, "barrio": 3, "historia": 2}, "no": {"moderno": 2, "primera": 2}, "tipos": ["espanola", "mercado"]}
+{"q": "Želim gledati zalazak sunca s curom", "si": {"vistas": 3, "romantico": 3, "bonito": 2}, "no": {"techo": 2}, "tipos": ["mirador", "parque", "copas"]}
+{"q": "idemo nas šestero vani večeras, da bude ludnica", "si": {"grupo": 3, "animado": 3, "noche": 3}, "no": {"tranquilo": 3}, "tipos": ["copas", "restaurante", "evento"]}
+{"q": "Imam dva sata viška i sam sam", "si": {"solo": 3, "tranquilo": 1, "aprender": 1}, "no": {"grupo": 2, "largo": 1}, "tipos": ["museo", "cafe", "libros", "fotos"]}
+{"q": "Nešto slatko ali da nije klasična kolačica", "si": {"dulce": 3, "raro": 3, "moderno": 1}, "no": {"castizo": 1}, "tipos": ["pasteleria", "helado", "matcha"]}
+{"q": "Kavica u miru gdje mogu čitat knjigu", "si": {"cafe": 3, "tranquilo": 3, "solo": 2, "largo": 2}, "no": {"animado": 3, "rapido": 2}, "tipos": ["cafe", "libros"]}
+{"q": "večera bez turista, mrna", "si": {"tranquilo": 3, "barrio": 3, "acogedor": 1}, "no": {"primera": 3, "animado": 2}, "tipos": ["restaurante", "espanola"]}
+{"q": "Poklon za brata koji je lud za Japanom", "si": {"regalo": 3, "asia": 3, "friki": 2}, "no": {}, "tipos": ["friki", "gadgets", "libros"]}
+{"q": "Kaj ima za gledat da mi padne čeljust", "si": {"wow": 3, "vistas": 2, "bonito": 2, "arte": 1}, "no": {}, "tipos": ["museo", "mirador", "experiencia"]}
+{"q": "hoću pobjeći od gužve i buke", "si": {"tranquilo": 3, "naturaleza": 2, "relax": 2}, "no": {"animado": 3, "primera": 2}, "tipos": ["parque", "museo", "centro", "cafe"]}
+{"q": "Gladan sam ko vuk a nemam puno love", "si": {"contundente": 3, "barato": 3, "rapido": 1}, "no": {"lujo": 3, "elegante": 2}, "tipos": ["callejera", "hamburguesa", "mercado", "espanola"]}
+{"q": "Nekaj kaj miriši na stari Madrid", "si": {"castizo": 3, "historia": 3, "artesano": 1}, "no": {"moderno": 3}, "tipos": ["espanola", "pasteleria", "mercado", "perfume"]}
+{"q": "Sa psom sam, di možemo sjest vani", "si": {"naturaleza": 3, "tranquilo": 2, "relax": 1}, "no": {"techo": 3, "elegante": 1}, "tipos": ["parque", "cafe"]}
+{"q": "Godišnjica nam je, hoću da bude posebno", "si": {"romantico": 3, "wow": 2, "elegante": 2, "bonito": 2}, "no": {"barato": 1, "animado": 1}, "tipos": ["restaurante", "mirador", "copas", "experiencia"]}
+{"q": "Trebam se osjećati ko bogataš barem jednu večer", "si": {"lujo": 3, "elegante": 3, "noche": 2}, "no": {"barato": 3, "barrio": 2}, "tipos": ["restaurante", "copas"]}
+{"q": "Želim nešto napraviti vlastitim rukama", "si": {"hacer": 3, "artesano": 3, "aprender": 2}, "no": {}, "tipos": ["experiencia", "centro", "evento"]}
+{"q": "Nešto za zaljubljenike u stripove", "si": {"friki": 3, "coleccion": 2, "arte": 1}, "no": {}, "tipos": ["friki", "libros", "gadgets"]}
+{"q": "Hoću second hand krpice s dušom", "si": {"alternativo": 3, "moda": 3, "barato": 2}, "no": {"lujo": 3}, "tipos": ["vintage", "mercado", "ropa"]}
+{"q": "Trazim tenisice kakve nema nitko u Zagrebu", "si": {"coleccion": 3, "moda": 3, "raro": 2}, "no": {"castizo": 1}, "tipos": ["zapatos", "streetwear"]}
+{"q": "Mjesto koje izgleda ko iz filma", "si": {"bonito": 3, "wow": 2, "historia": 1}, "no": {}, "tipos": ["cafe", "restaurante", "copas", "fotos"]}
+{"q": "cuga i malo mezanja sa starom ekipom", "si": {"vino": 3, "grupo": 3, "castizo": 1, "animado": 1}, "no": {"lujo": 2}, "tipos": ["copas", "espanola", "mercado"]}
+{"q": "Roditelji dolaze prvi put, kaj im pokazat", "si": {"primera": 3, "bonito": 2, "historia": 2, "castizo": 1}, "no": {"alternativo": 2}, "tipos": ["museo", "mirador", "mercado", "parque"]}
+{"q": "Želim se rasplakati od ljepote", "si": {"arte": 3, "bonito": 3, "wow": 2}, "no": {"animado": 2}, "tipos": ["museo", "experiencia", "mirador"]}
+{"q": "Di ljudi iz kvarta stvarno piju jutarnju kavu", "si": {"barrio": 3, "cafe": 3, "manana": 3, "castizo": 1}, "no": {"primera": 2, "lujo": 2}, "tipos": ["cafe"]}
+{"q": "tražim nekaj za ubit sat vremena prije aviona, brzo", "si": {"rapido": 3, "primera": 1}, "no": {"largo": 3}, "tipos": ["mercado", "pasteleria", "cafe"]}
+{"q": "Noćas ne mogu spavat, kud bi se moglo", "si": {"noche": 3, "animado": 1, "solo": 1}, "no": {"manana": 3}, "tipos": ["copas", "evento", "cafe"]}
+{"q": "Nešto ljuto da mi suze idu", "si": {"picante": 3, "asia": 1, "contundente": 1}, "no": {"dulce": 2}, "tipos": ["asiatico", "callejera"]}
+{"q": "Jede mi se ramen, al ne u gužvi", "si": {"asia": 3, "tranquilo": 3, "techo": 1}, "no": {"animado": 3}, "tipos": ["asiatico"]}
+{"q": "Burger ko bog, da curi po rukama", "si": {"carne": 3, "contundente": 3}, "no": {"verde": 3, "elegante": 2}, "tipos": ["hamburguesa"]}
+{"q": "pizza s frendovima, opušteno i da ne oderu", "si": {"grupo": 3, "barato": 2, "relax": 1, "animado": 1}, "no": {"lujo": 3, "elegante": 2}, "tipos": ["pizza"]}
+{"q": "Imam naapd slatkoga u deset navečer", "si": {"dulce": 3, "noche": 3, "rapido": 1}, "no": {"manana": 3}, "tipos": ["helado", "pasteleria"]}
+{"q": "matcha il nekaj zeleno, da je lijepo za slikat", "si": {"cafe": 2, "asia": 2, "bonito": 3, "moderno": 2}, "no": {"castizo": 2}, "tipos": ["matcha", "cafe"]}
+{"q": "Curi sam obećao nešto romantično a nemam ideju", "si": {"romantico": 3, "bonito": 2, "wow": 1}, "no": {"grupo": 2, "animado": 2}, "tipos": ["mirador", "restaurante", "experiencia", "copas"]}
+{"q": "dečko mi voli satove, rođendan mu je", "si": {"regalo": 3, "moda": 3, "artesano": 1, "coleccion": 1}, "no": {}, "tipos": ["relojes"]}
+{"q": "Mama voli mirise, želim joj nešto osebujno", "si": {"regalo": 3, "artesano": 2, "raro": 1}, "no": {}, "tipos": ["perfume"]}
+{"q": "Tražim prsten koji nije iz lanca", "si": {"artesano": 3, "regalo": 2, "raro": 2, "moda": 1}, "no": {}, "tipos": ["joyas"]}
+{"q": "Treba mi torba za posao al da nije dosadna", "si": {"moda": 3, "artesano": 2, "moderno": 1}, "no": {}, "tipos": ["bolsas", "vintage"]}
+{"q": "Želim naučit nešto novo ovaj vikend", "si": {"aprender": 3, "hacer": 3}, "no": {"noche": 1}, "tipos": ["experiencia", "centro", "museo", "evento"]}
+{"q": "Gdje mogu bit sam a da se ne osjećam čudno", "si": {"solo": 3, "tranquilo": 2, "acogedor": 2}, "no": {"grupo": 2, "romantico": 3}, "tipos": ["cafe", "libros", "museo"]}
+{"q": "Kći od sedam godina obožava životinje", "si": {"ninos": 3, "naturaleza": 3, "hacer": 1}, "no": {"noche": 3}, "tipos": ["parque", "experiencia", "cafe"]}
+{"q": "Sinu tinejdžeru je sve bez veze, pomoć", "si": {"friki": 2, "hacer": 3, "raro": 2, "moderno": 2}, "no": {"historia": 1, "tranquilo": 1}, "tipos": ["experiencia", "friki", "streetwear"]}
+{"q": "Vruće je ko u paklu, rashladite me", "si": {"dulce": 2, "rapido": 1, "techo": 2, "relax": 1}, "no": {"contundente": 3, "picante": 2}, "tipos": ["helado", "centro", "museo"]}
+{"q": "hlano mi je, hoću nekud na toplo uz nešto fino", "si": {"techo": 3, "acogedor": 3, "cafe": 2, "dulce": 1}, "no": {"naturaleza": 3, "vistas": 2}, "tipos": ["cafe", "pasteleria"]}
+{"q": "Ima li nekaj skriveno iza nekih neuglednih vrata", "si": {"secreto": 3, "raro": 2, "wow": 1}, "no": {"primera": 3}, "tipos": ["secreto", "copas"]}
+{"q": "Kokteli u polumraku, da se može šaptati", "si": {"coctel": 3, "tranquilo": 2, "romantico": 2, "noche": 2}, "no": {"animado": 3, "manana": 3}, "tipos": ["copas", "secreto"]}
+{"q": "Doručak koji traje do dva popodne", "si": {"manana": 3, "largo": 3, "relax": 2, "contundente": 1}, "no": {"rapido": 3, "noche": 3}, "tipos": ["brunch", "cafe"]}
+{"q": "Muka mi je od trendi mjesta, daj nešto pravo", "si": {"castizo": 3, "barrio": 3, "historia": 1}, "no": {"moderno": 3, "primera": 1}, "tipos": ["espanola", "mercado"]}
+{"q": "Ne želim muzeje, samo da se nešto događa", "si": {"animado": 3, "hacer": 2, "musica": 1}, "no": {"tranquilo": 2, "aprender": 2, "historia": 1}, "tipos": ["evento", "mercado", "experiencia"]}
+{"q": "Ne pije mi se, al bi vani navečer", "si": {"noche": 3, "dulce": 1, "bonito": 2, "musica": 1}, "no": {"vino": 3, "coctel": 3}, "tipos": ["helado", "evento", "mirador", "pasteleria"]}
+{"q": "Bilo šta samo da nije meso", "si": {"verde": 3, "barrio": 1}, "no": {"carne": 3}, "tipos": ["restaurante", "asiatico"]}
+{"q": "Nemam volje za ničim skupim ni kompliciranim", "si": {"barato": 3, "relax": 2, "rapido": 1}, "no": {"lujo": 3, "aventura": 2}, "tipos": ["callejera", "cafe", "parque"]}
+{"q": "hoću plesat do jutra", "si": {"noche": 3, "musica": 3, "animado": 3}, "no": {"tranquilo": 3, "relax": 2}, "tipos": ["evento", "copas"]}
+{"q": "Uživo svirka i pivo", "si": {"musica": 3, "vino": 3, "animado": 2, "noche": 2}, "no": {"tranquilo": 2}, "tipos": ["copas", "evento"]}
+{"q": "Flamenco al pravi, ne za turiste", "si": {"musica": 3, "castizo": 3, "barrio": 2, "secreto": 1}, "no": {"primera": 2, "moderno": 2}, "tipos": ["evento", "copas"]}
+{"q": "Kuultura al bez dosade", "si": {"arte": 3, "hacer": 2, "wow": 2, "aprender": 1}, "no": {"primera": 1}, "tipos": ["museo", "experiencia", "evento"]}
+{"q": "Nešto kaj ću moć prepričavat na poslu u ponedjeljak", "si": {"wow": 3, "raro": 3, "hacer": 1}, "no": {}, "tipos": ["experiencia", "secreto", "restaurante"]}
+{"q": "Gdje slikati profilnu da svi pitaju di je to", "si": {"bonito": 3, "vistas": 2, "wow": 2}, "no": {"secreto": 1}, "tipos": ["mirador", "fotos", "parque"]}
+{"q": "Tražim stare fotoaparate i analogne stvari", "si": {"alternativo": 3, "coleccion": 2, "historia": 1, "artesano": 1}, "no": {"lujo": 1}, "tipos": ["fotos", "vintage", "mercado"]}
+{"q": "ploče, kasete, takve stvari", "si": {"alternativo": 3, "musica": 3, "coleccion": 2}, "no": {"moderno": 1}, "tipos": ["vintage", "mercado", "regalos"]}
+{"q": "Poklon za kolegicu koju jedva znam, do deset eura", "si": {"regalo": 3, "barato": 3, "bonito": 1}, "no": {"lujo": 3}, "tipos": ["regalos", "libros", "pasteleria"]}
+{"q": "Nešto za ponijet doma kao suvenir ali da nije kič", "si": {"regalo": 3, "artesano": 3, "castizo": 2}, "no": {"barato": 1}, "tipos": ["regalos", "mercado", "pasteleria"]}
+{"q": "Da mi neko pogodi frizuru i sredi me prije svadbe", "si": {"moda": 3, "elegante": 2, "relax": 1}, "no": {}, "tipos": ["belleza"]}
+{"q": "leđa me ubijaju, treba mi masaža", "si": {"relax": 3, "tranquilo": 3}, "no": {"animado": 3, "aventura": 3}, "tipos": ["belleza", "centro"]}
+{"q": "Hoću se malo adrenalinski ispuhat", "si": {"aventura": 3, "hacer": 3}, "no": {"relax": 2, "tranquilo": 2}, "tipos": ["experiencia", "centro"]}
+{"q": "Frendice i ja hoćemo djevojačko popodne", "si": {"grupo": 3, "bonito": 2, "hacer": 1, "relax": 2, "moda": 1}, "no": {}, "tipos": ["brunch", "belleza", "experiencia", "copas"]}
+{"q": "momačka večer, al da ne bude prosto", "si": {"grupo": 3, "animado": 3, "noche": 2, "hacer": 2}, "no": {"romantico": 3}, "tipos": ["experiencia", "restaurante", "copas"]}
+{"q": "Poslvoni ručak sa strancima, da ispadnem ozbiljan", "si": {"elegante": 3, "tranquilo": 3}, "no": {"animado": 2, "alternativo": 2, "friki": 2}, "tipos": ["restaurante"]}
+{"q": "Gdje sjediti satima a da te nitko ne tjera", "si": {"largo": 3, "relax": 3, "acogedor": 2, "tranquilo": 2}, "no": {"rapido": 3}, "tipos": ["cafe", "libros"]}
+{"q": "Samo nešto na brzaka s nogu", "si": {"rapido": 3, "barato": 2}, "no": {"largo": 3}, "tipos": ["callejera", "pasteleria", "cafe"]}
+{"q": "Nedjelja ujutro, kud s nama dvoje", "si": {"manana": 3, "romantico": 2, "relax": 1, "bonito": 1}, "no": {"noche": 3}, "tipos": ["mercado", "brunch", "parque"]}
+{"q": "Želim nešto retro, ko iz osamdesetih", "si": {"alternativo": 2, "historia": 2, "raro": 2, "friki": 1}, "no": {"moderno": 2}, "tipos": ["vintage", "friki", "copas"]}
+{"q": "Zanima me di je bio neki stari dućan otprije sto godina", "si": {"historia": 3, "castizo": 3, "artesano": 1}, "no": {"moderno": 3}, "tipos": ["pasteleria", "mercado", "perfume", "regalos"]}
+{"q": "Mjesto di su pisci pili i svađali se", "si": {"historia": 3, "arte": 3, "cafe": 2, "castizo": 2}, "no": {"moderno": 2}, "tipos": ["cafe", "copas", "libros"]}
+{"q": "Obožavam knjige, miris papira", "si": {"arte": 3, "tranquilo": 2, "acogedor": 2, "historia": 1}, "no": {"animado": 2}, "tipos": ["libros", "cafe"]}
+{"q": "Kino ali nešto neobično", "si": {"arte": 3, "raro": 3, "alternativo": 2, "techo": 1}, "no": {}, "tipos": ["evento", "experiencia"]}
+{"q": "Arhitektura, ali bez redova za ulaz", "si": {"arte": 3, "secreto": 2, "bonito": 2, "barrio": 1}, "no": {"primera": 3}, "tipos": ["museo", "secreto", "mirador"]}
+{"q": "Želim zelenilo i ptice, ne beton", "si": {"naturaleza": 3, "tranquilo": 3}, "no": {"animado": 2, "techo": 2}, "tipos": ["parque"]}
+{"q": "Di se može piknik s ekipom", "si": {"naturaleza": 3, "grupo": 3, "barato": 2}, "no": {"techo": 3}, "tipos": ["parque", "mercado"]}
+{"q": "Planina za jdan dan, noge me svrbe", "si": {"aventura": 3, "naturaleza": 3, "largo": 2, "vistas": 2}, "no": {"techo": 2}, "tipos": ["montana"]}
+{"q": "Tata voli planinarit al nema kondiciju", "si": {"naturaleza": 3, "relax": 2, "vistas": 2, "tranquilo": 1}, "no": {"aventura": 3}, "tipos": ["montana", "parque", "mirador"]}
+{"q": "Trebam opremu za gore jer sam zaboravio sve", "si": {"moda": 2, "aventura": 3}, "no": {}, "tipos": ["montana"]}
+{"q": "japanske slatkiše bih probala", "si": {"asia": 3, "dulce": 3, "raro": 1}, "no": {"castizo": 2}, "tipos": ["pasteleria", "asiatico"]}
+{"q": "Korejska hrana i kpop vajb", "si": {"asia": 3, "moderno": 2, "animado": 2, "friki": 2}, "no": {"castizo": 2}, "tipos": ["asiatico", "friki"]}
+{"q": "Sushi da, al da ne ostavim plaću", "si": {"asia": 3, "mar": 2, "barato": 3}, "no": {"lujo": 3}, "tipos": ["asiatico"]}
+{"q": "Morski plodovi ko na obali", "si": {"mar": 3, "vino": 1, "animado": 1}, "no": {"carne": 2, "verde": 1}, "tipos": ["espanola", "restaurante", "mercado"]}
+{"q": "Riba i bijelo vino, na miru", "si": {"mar": 3, "vino": 3, "tranquilo": 3}, "no": {"animado": 3}, "tipos": ["restaurante"]}
+{"q": "veganka mi dolazi u goste, di ćemo jest", "si": {"verde": 3, "moderno": 1, "acogedor": 1}, "no": {"carne": 3}, "tipos": ["restaurante", "brunch"]}
+{"q": "Nešto zdravo jer sam cijeli tjedan jeo smeće", "si": {"verde": 3, "relax": 1}, "no": {"contundente": 3, "carne": 2}, "tipos": ["brunch", "restaurante", "matcha"]}
+{"q": "Dobar komad mesa i gotova priča", "si": {"carne": 3, "contundente": 3, "vino": 1}, "no": {"verde": 3}, "tipos": ["restaurante", "espanola"]}
+{"q": "Tapasi, galama, stolnjaci od papira", "si": {"castizo": 3, "animado": 3, "barato": 2, "vino": 1}, "no": {"elegante": 3, "tranquilo": 3}, "tipos": ["espanola", "mercado"]}
+{"q": "Fina vecera s pogledom za prosidbu", "si": {"romantico": 3, "vistas": 3, "elegante": 3, "wow": 2}, "no": {"barato": 3, "animado": 2, "barrio": 1}, "tipos": ["restaurante", "mirador"]}
+{"q": "Očajno trebam kavu prije posla", "si": {"cafe": 3, "rapido": 3, "manana": 3}, "no": {"largo": 3, "noche": 3}, "tipos": ["cafe"]}
+{"q": "specijalna kava, da znaju kaj rade", "si": {"cafe": 3, "artesano": 3, "moderno": 2}, "no": {"castizo": 1}, "tipos": ["cafe"]}
+{"q": "Vermut u podne ko lokalci", "si": {"vino": 3, "castizo": 3, "barrio": 3, "manana": 2}, "no": {"noche": 2}, "tipos": ["copas", "espanola", "mercado"]}
+{"q": "Craft pivica negdje di nije fensi", "si": {"vino": 3, "artesano": 2, "barrio": 2, "alternativo": 2}, "no": {"elegante": 3, "lujo": 3}, "tipos": ["copas"]}
+{"q": "Prirodna vina, mali lokal", "si": {"vino": 3, "acogedor": 3, "artesano": 2, "barrio": 1}, "no": {"animado": 1, "lujo": 1}, "tipos": ["copas", "restaurante"]}
+{"q": "Gdje mogu vidjet grad odozgo za sitnu paru", "si": {"vistas": 3, "barato": 3}, "no": {"lujo": 2, "techo": 1}, "tipos": ["mirador", "parque"]}
+{"q": "Krov s pogledom i glazbom", "si": {"vistas": 3, "musica": 2, "animado": 2, "noche": 2}, "no": {"tranquilo": 2}, "tipos": ["mirador", "copas"]}
+{"q": "Kaj da radim kad sam tužan", "si": {"relax": 3, "acogedor": 3, "bonito": 2, "tranquilo": 2, "solo": 1}, "no": {"animado": 2}, "tipos": ["cafe", "parque", "museo", "libros"]}
+{"q": "Upravo su me ostavili, treba mi utjeha", "si": {"acogedor": 3, "dulce": 3, "contundente": 2, "solo": 1}, "no": {"romantico": 3}, "tipos": ["pasteleria", "helado", "cafe"]}
+{"q": "Dobio sam povišicu!!! idemo slavit", "si": {"lujo": 3, "animado": 2, "wow": 2, "noche": 2}, "no": {"barato": 2, "tranquilo": 1}, "tipos": ["restaurante", "copas"]}
+{"q": "Stara mi slavi 60., cijela obitelj dolazi", "si": {"grupo": 3, "elegante": 2, "tranquilo": 2, "castizo": 1}, "no": {"noche": 1, "alternativo": 2}, "tipos": ["restaurante", "espanola"]}
+{"q": "S bebom u kolicima, da nije setpenica i buke", "si": {"ninos": 3, "tranquilo": 3, "relax": 2}, "no": {"animado": 3, "aventura": 3, "noche": 2}, "tipos": ["parque", "cafe", "museo"]}
+{"q": "klinci skaču po zidovima, moramo ih umorit", "si": {"ninos": 3, "hacer": 3, "aventura": 2}, "no": {"tranquilo": 3, "elegante": 2}, "tipos": ["parque", "experiencia", "centro"]}
+{"q": "Nešto edukativno za djecu a da ne zaspu", "si": {"ninos": 3, "aprender": 3, "hacer": 2, "wow": 1}, "no": {"noche": 2}, "tipos": ["museo", "experiencia"]}
+{"q": "Tražim lego i igračke za velike", "si": {"friki": 3, "coleccion": 3, "regalo": 1}, "no": {}, "tipos": ["friki", "gadgets"]}
+{"q": "Gdje igrat stare video igrice uz pivo", "si": {"friki": 3, "hacer": 3, "grupo": 2, "vino": 2}, "no": {"tranquilo": 2}, "tipos": ["friki", "experiencia", "copas"]}
+{"q": "Anime figurice, molim lijepo", "si": {"friki": 3, "asia": 3, "coleccion": 3}, "no": {}, "tipos": ["friki"]}
+{"q": "Neki gadget za tipa koji sve već ima", "si": {"regalo": 3, "raro": 3, "friki": 2, "moderno": 2}, "no": {}, "tipos": ["gadgets", "friki", "regalos"]}
+{"q": "Društvene igre po kišnoj večeri", "si": {"techo": 3, "hacer": 3, "grupo": 3, "friki": 2, "acogedor": 1}, "no": {"naturaleza": 3}, "tipos": ["friki", "cafe", "experiencia"]}
+{"q": "Želim vidjet nekaj jezivo", "si": {"raro": 3, "historia": 2, "wow": 2, "noche": 1}, "no": {"dulce": 1}, "tipos": ["experiencia", "museo", "secreto"]}
+{"q": "Legende, duhovi, priče o gradu", "si": {"historia": 3, "raro": 3, "aprender": 2, "noche": 1}, "no": {"moderno": 2}, "tipos": ["experiencia", "secreto"]}
+{"q": "Tajni prolazi il podzemlje, ima li toga", "si": {"secreto": 3, "historia": 3, "raro": 2, "aventura": 1}, "no": {"moderno": 2}, "tipos": ["secreto", "experiencia", "museo"]}
+{"q": "Nekaj besplatno nedjeljom", "si": {"barato": 3, "arte": 1, "bonito": 1}, "no": {"lujo": 3}, "tipos": ["museo", "parque", "mercado"]}
+{"q": "Buljak di se mogu cjenkat", "si": {"barato": 3, "alternativo": 2, "animado": 2, "historia": 1}, "no": {"lujo": 3, "tranquilo": 2}, "tipos": ["mercado", "vintage"]}
+{"q": "Štreberski sam tip, volim znanost", "si": {"aprender": 3, "raro": 2, "friki": 2, "solo": 1}, "no": {"animado": 1}, "tipos": ["museo", "experiencia"]}
+{"q": "Daj neki mali muzej za koji nitko ne zna", "si": {"secreto": 3, "arte": 3, "tranquilo": 2, "raro": 1}, "no": {"primera": 3, "animado": 2}, "tipos": ["museo", "secreto"]}
+{"q": "Moderna umjetnost koja me nervira i zabavlja", "si": {"arte": 3, "moderno": 3, "raro": 2, "alternativo": 1}, "no": {"castizo": 2}, "tipos": ["museo", "evento"]}
+{"q": "Grafiti i ulična umjetnost, šetnja", "si": {"alternativo": 3, "arte": 3, "barrio": 2}, "no": {"elegante": 2, "lujo": 2}, "tipos": ["experiencia", "parque", "secreto"]}
+{"q": "Di visi ekipa koja ne sluša radio hitove", "si": {"alternativo": 3, "musica": 3, "noche": 2, "barrio": 1}, "no": {"primera": 2, "elegante": 2}, "tipos": ["copas", "evento"]}
+{"q": "Želim vidjet kako se nekaj ručno radi, neka radionica", "si": {"artesano": 3, "aprender": 2, "hacer": 2}, "no": {}, "tipos": ["centro", "experiencia", "regalos"]}
+{"q": "Keramika, radionica za dvoje", "si": {"hacer": 3, "artesano": 3, "romantico": 2, "aprender": 2}, "no": {}, "tipos": ["experiencia", "centro"]}
+{"q": "Tečaj kuhanja da naučim tortillu", "si": {"hacer": 3, "aprender": 3, "castizo": 2, "grupo": 1}, "no": {}, "tipos": ["experiencia", "centro"]}
+{"q": "Degustacija al da nije snobovska", "si": {"vino": 3, "aprender": 2, "acogedor": 2, "hacer": 1}, "no": {"lujo": 2, "elegante": 2}, "tipos": ["copas", "experiencia", "mercado"]}
+{"q": "ne pijem alkohol, a hoću izlazak s ekipom", "si": {"grupo": 3, "hacer": 2, "animado": 2, "noche": 1}, "no": {"vino": 3, "coctel": 3}, "tipos": ["experiencia", "restaurante", "friki"]}
+{"q": "Bez redova molim, ne da mi se čekat", "si": {"tranquilo": 2, "barrio": 2, "secreto": 2}, "no": {"primera": 3}, "tipos": ["cafe", "restaurante", "museo"]}
+{"q": "Sve osim lanaca, hoću male ducane", "si": {"artesano": 3, "barrio": 3, "raro": 1}, "no": {"primera": 1}, "tipos": ["regalos", "ropa", "libros"]}
+{"q": "Ne volim buku, a frendica bi na cugu", "si": {"tranquilo": 3, "vino": 2, "acogedor": 2}, "no": {"animado": 3, "musica": 2}, "tipos": ["copas", "cafe"]}
+{"q": "Nikako turistički centar, molim te", "si": {"barrio": 3, "secreto": 2}, "no": {"primera": 3}, "tipos": ["restaurante", "cafe", "mercado", "parque"]}
+{"q": "Nema planinarenja, noge su mi mrtve, al bi vidio nekaj lijepo", "si": {"bonito": 3, "relax": 3, "arte": 1}, "no": {"aventura": 3}, "tipos": ["mirador", "museo", "cafe"]}
+{"q": "Ne želim trošit na večeru, al nek bude romantično", "si": {"romantico": 3, "barato": 3, "vistas": 2}, "no": {"lujo": 3, "elegante": 1}, "tipos": ["parque", "mirador", "callejera"]}
+{"q": "Samo da ne bude fensi, hoću se najest", "si": {"contundente": 3, "barato": 2, "castizo": 2}, "no": {"elegante": 3, "lujo": 3}, "tipos": ["espanola", "hamburguesa"]}
+{"q": "Nešto što nije u vodičima", "si": {"secreto": 3, "barrio": 2, "raro": 2}, "no": {"primera": 3}, "tipos": ["secreto", "restaurante", "museo"]}
+{"q": "Idem sam na večeru, da ne buljim u prazan stolac", "si": {"solo": 3, "acogedor": 2, "animado": 1}, "no": {"romantico": 3, "grupo": 2}, "tipos": ["restaurante", "mercado", "asiatico"]}
+{"q": "Gdje upoznat nove ljude, tek sam došao", "si": {"animado": 3, "hacer": 2, "grupo": 1, "solo": 2, "barrio": 1}, "no": {"tranquilo": 2, "romantico": 2}, "tipos": ["evento", "copas", "centro"]}
+{"q": "erasmus sam i švorc, a društven", "si": {"barato": 3, "animado": 3, "grupo": 2, "noche": 2}, "no": {"lujo": 3, "elegante": 2}, "tipos": ["copas", "callejera", "evento"]}
+{"q": "Hoću se obuć ko madriđani", "si": {"moda": 3, "moderno": 2, "barrio": 1}, "no": {}, "tipos": ["ropa", "vintage", "zapatos"]}
+{"q": "Trebam odijelo za svadbu i cipele", "si": {"moda": 3, "elegante": 3, "artesano": 1}, "no": {"alternativo": 2, "barato": 1}, "tipos": ["ropa", "zapatos"]}
+{"q": "Haljina koju neće imat nitko drgui", "si": {"moda": 3, "raro": 3, "artesano": 2}, "no": {}, "tipos": ["ropa", "vintage"]}
+{"q": "Kožne cipele iz neke stare radionice", "si": {"artesano": 3, "moda": 3, "historia": 2, "castizo": 2}, "no": {"moderno": 2}, "tipos": ["zapatos"]}
+{"q": "streetwear dropovi, ekipa u redu i to", "si": {"coleccion": 3, "moda": 3, "moderno": 3, "alternativo": 1}, "no": {"castizo": 2, "historia": 1}, "tipos": ["streetwear", "zapatos"]}
+{"q": "Vintage naočale il nakit", "si": {"alternativo": 3, "moda": 2, "raro": 2}, "no": {"lujo": 1}, "tipos": ["vintage", "joyas"]}
+{"q": "Naušnice za sestru, nešto nježno i ručno", "si": {"regalo": 3, "artesano": 3, "bonito": 2, "moda": 1}, "no": {}, "tipos": ["joyas", "regalos"]}
+{"q": "sat za djeda koji voli mehaniku", "si": {"regalo": 3, "artesano": 2, "historia": 2, "moda": 1}, "no": {"moderno": 2}, "tipos": ["relojes"]}
+{"q": "Parfem koji miriše na Španjolsku", "si": {"regalo": 2, "artesano": 2, "castizo": 2, "aprender": 1}, "no": {}, "tipos": ["perfume"]}
+{"q": "Dar za šefa, ozbiljan ali ne dosadan", "si": {"regalo": 3, "elegante": 3, "artesano": 1}, "no": {"barato": 2, "friki": 2}, "tipos": ["regalos", "relojes", "libros"]}
+{"q": "Cvijeće nije opcija, kaj drugo kupit ženi", "si": {"regalo": 3, "romantico": 2, "artesano": 2, "bonito": 1}, "no": {}, "tipos": ["joyas", "perfume", "pasteleria", "regalos"]}
+{"q": "Slatkiš u kutiji za ponijet teti", "si": {"regalo": 3, "dulce": 3, "castizo": 2, "artesano": 1}, "no": {}, "tipos": ["pasteleria"]}
+{"q": "Churrosi i gusta čokolada, to je sve kaj tražim", "si": {"dulce": 3, "castizo": 3, "manana": 1, "contundente": 1}, "no": {"verde": 2, "moderno": 2}, "tipos": ["pasteleria", "cafe"]}
+{"q": "Sladoled ali okusi za koje nisam čuo", "si": {"dulce": 3, "raro": 3, "artesano": 2}, "no": {}, "tipos": ["helado"]}
+{"q": "Trta od sira o kojoj svi pričaju", "si": {"dulce": 3, "wow": 2, "primera": 1}, "no": {}, "tipos": ["pasteleria"]}
+{"q": "Pekara s mirisom od koje se rastopiš", "si": {"dulce": 3, "artesano": 3, "manana": 2, "acogedor": 1}, "no": {}, "tipos": ["pasteleria"]}
+{"q": "Brunch za instagram, nas tri cure", "si": {"bonito": 3, "grupo": 2, "manana": 2, "moderno": 2}, "no": {"castizo": 2}, "tipos": ["brunch"]}
+{"q": "ulična hrana s raznih strana svijeta", "si": {"raro": 1, "barato": 2, "animado": 2, "picante": 1, "rapido": 1}, "no": {"elegante": 3}, "tipos": ["callejera", "mercado"]}
+{"q": "Tržnica di se grickа s nogu i pije", "si": {"animado": 3, "vino": 2, "castizo": 1, "grupo": 1}, "no": {"tranquilo": 3}, "tipos": ["mercado"]}
+{"q": "Trudna sam, hoću nešto ugodno i sjedeće", "si": {"relax": 3, "tranquilo": 3, "acogedor": 2}, "no": {"aventura": 3, "vino": 2, "coctel": 2, "noche": 2}, "tipos": ["cafe", "brunch", "pasteleria", "parque"]}
+{"q": "Imamo goste iz Osijeka, jedan dan, najbitnije", "si": {"primera": 3, "wow": 2, "castizo": 1, "bonito": 1}, "no": {"alternativo": 1}, "tipos": ["museo", "parque", "mercado", "mirador"]}
+{"q": "Prvi put sam u Madridu, kaj ne smijem preskočit", "si": {"primera": 3, "historia": 2, "arte": 2, "bonito": 1}, "no": {"barrio": 1}, "tipos": ["museo", "parque", "mirador", "mercado"]}
+{"q": "Treći put smo tu, sve smo vidjeli", "si": {"raro": 3, "secreto": 3, "barrio": 2}, "no": {"primera": 3}, "tipos": ["secreto", "experiencia", "parque"]}
+{"q": "Imam filing da mi treba tišina ko u samostanu", "si": {"tranquilo": 3, "relax": 2, "historia": 1, "solo": 2}, "no": {"animado": 3, "musica": 2}, "tipos": ["museo", "parque", "centro", "secreto"]}
+{"q": "spa dan jer sam zaslužila", "si": {"relax": 3, "lujo": 2, "largo": 2}, "no": {"aventura": 3, "animado": 2}, "tipos": ["belleza", "centro"]}
+{"q": "Joga il nekaj da se resetiram", "si": {"relax": 3, "hacer": 2, "tranquilo": 2, "manana": 1}, "no": {"noche": 2, "animado": 2}, "tipos": ["centro", "belleza", "experiencia"]}
+{"q": "Penjannje il trampolini, nekaj aktivno po kiši", "si": {"aventura": 3, "techo": 3, "hacer": 3}, "no": {"naturaleza": 2, "relax": 2}, "tipos": ["centro", "experiencia"]}
+{"q": "Veslanje il bicikl, da nas sunce ogrije", "si": {"aventura": 2, "naturaleza": 3, "hacer": 2}, "no": {"techo": 3}, "tipos": ["parque", "experiencia"]}
+{"q": "Nešto da dečka odvojim od mobitela", "si": {"hacer": 3, "romantico": 2, "wow": 2, "aventura": 1}, "no": {}, "tipos": ["experiencia", "parque"]}
+{"q": "S tatom se ne vidim godinama, treba mi mjesto za dug razgovor", "si": {"tranquilo": 3, "largo": 3, "acogedor": 2, "castizo": 1}, "no": {"animado": 3, "rapido": 2, "musica": 2}, "tipos": ["restaurante", "cafe"]}
+{"q": "Kud s frendom koji mrzi sve", "si": {"raro": 3, "wow": 2, "hacer": 1, "alternativo": 1}, "no": {}, "tipos": ["secreto", "experiencia", "copas"]}
+{"q": "Vani je prekrasno, šteta bit unutra", "si": {"naturaleza": 3, "vistas": 2, "relax": 1}, "no": {"techo": 3}, "tipos": ["parque", "mirador"]}
+{"q": "Sunčano i toplo, terasa i nešto hladno", "si": {"relax": 2, "animado": 1, "vino": 2, "vistas": 1}, "no": {"techo": 2}, "tipos": ["copas", "cafe", "helado"]}
+{"q": "Puše i ledeno je, nekaj s krovom nad glavom za par sati", "si": {"techo": 3, "largo": 3, "arte": 1}, "no": {"naturaleza": 3, "vistas": 2}, "tipos": ["museo", "centro", "cafe"]}
+{"q": "Nevrijeme, sam sam, ne ide mi se daleko od topline", "si": {"techo": 3, "acogedor": 3, "solo": 2, "tranquilo": 1}, "no": {"naturaleza": 2}, "tipos": ["cafe", "libros", "museo"]}
+{"q": "Želim se osjećat ko dijete", "si": {"hacer": 3, "dulce": 2, "wow": 2, "friki": 1}, "no": {"elegante": 2}, "tipos": ["experiencia", "helado", "friki", "parque"]}
+{"q": "Osjećam se ko stranac, hoću nekaj domaće", "si": {"acogedor": 3, "barrio": 2, "contundente": 2, "castizo": 1}, "no": {"lujo": 2}, "tipos": ["espanola", "cafe"]}
+{"q": "Gdje konobar zna svakog po imenu", "si": {"barrio": 3, "castizo": 3, "acogedor": 3}, "no": {"primera": 2, "moderno": 2}, "tipos": ["espanola", "cafe", "copas"]}
+{"q": "Krčma sa sto goidna i pločicama po zidovima", "si": {"castizo": 3, "historia": 3, "bonito": 2, "vino": 1}, "no": {"moderno": 3}, "tipos": ["espanola", "copas"]}
+{"q": "Neka biblioteka ili tiho mjesto za radit na laptopu", "si": {"tranquilo": 3, "largo": 3, "cafe": 2, "solo": 2}, "no": {"animado": 3}, "tipos": ["cafe", "centro", "libros"]}
+{"q": "Radit ću s laptopom cijelo jutro, dobra kava bitna", "si": {"cafe": 3, "largo": 3, "tranquilo": 2, "manana": 2}, "no": {"rapido": 3, "animado": 2}, "tipos": ["cafe"]}
+{"q": "Kratka pauza, pet minuta, nešto fino", "si": {"rapido": 3, "dulce": 2, "cafe": 1}, "no": {"largo": 3}, "tipos": ["pasteleria", "cafe", "helado"]}
+{"q": "Ispred nas je cijeli dan i nemamo nikakav plan", "si": {"largo": 3, "bonito": 2, "naturaleza": 1, "primera": 1}, "no": {"rapido": 3}, "tipos": ["parque", "mercado", "museo", "mirador"]}
+{"q": "Nakon ponoći gladni", "si": {"noche": 3, "contundente": 3, "barato": 2, "rapido": 2}, "no": {"manana": 3}, "tipos": ["callejera", "hamburguesa", "pizza"]}
+{"q": "Kebab il nekaj masno prije spavanja", "si": {"contundente": 3, "noche": 3, "barato": 3}, "no": {"elegante": 2, "verde": 2}, "tipos": ["callejera"]}
+{"q": "Gurmansko iskustvo života, ne pitam za cijenu", "si": {"lujo": 3, "wow": 3, "elegante": 2}, "no": {"barato": 3, "rapido": 2}, "tipos": ["restaurante"]}
+{"q": "Večera u mraku ili s nekim trikom, takve fore", "si": {"raro": 3, "wow": 3, "hacer": 2}, "no": {"castizo": 1}, "tipos": ["restaurante", "experiencia"]}
+{"q": "Jedenje uz predstavu", "si": {"musica": 3, "raro": 2, "wow": 2, "animado": 2}, "no": {"tranquilo": 3}, "tipos": ["restaurante", "evento", "experiencia"]}
+{"q": "Stand up ili nešto za nasmijat se", "si": {"animado": 2, "grupo": 2, "noche": 2, "techo": 2}, "no": {"tranquilo": 2}, "tipos": ["evento"]}
+{"q": "Kazalište na mali način", "si": {"arte": 3, "acogedor": 2, "alternativo": 2, "techo": 2, "secreto": 1}, "no": {}, "tipos": ["evento"]}
+{"q": "Jazz i dim u očima, ono saro", "si": {"musica": 3, "noche": 3, "acogedor": 2, "historia": 1}, "no": {"manana": 3}, "tipos": ["copas", "evento"]}
+{"q": "karaoke!!! nas osam", "si": {"hacer": 3, "musica": 3, "grupo": 3, "animado": 3}, "no": {"tranquilo": 3}, "tipos": ["experiencia", "copas"]}
+{"q": "Escape room, da se malo posvađamo", "si": {"hacer": 3, "grupo": 3, "techo": 2, "raro": 1}, "no": {}, "tipos": ["experiencia"]}
+{"q": "Izložba o fotografiji", "si": {"arte": 3, "aprender": 2, "tranquilo": 1}, "no": {}, "tipos": ["museo", "fotos"]}
+{"q": "Volim gledat zvijezde, ima li kaj", "si": {"vistas": 3, "aprender": 2, "noche": 3, "raro": 2}, "no": {"manana": 3}, "tipos": ["experiencia", "mirador", "montana"]}
+{"q": "Vodopad il jezero blizu grada", "si": {"naturaleza": 3, "aventura": 2, "vistas": 2, "largo": 1}, "no": {"techo": 2}, "tipos": ["montana"]}
+{"q": "Selo s kamenim kućama za izlet", "si": {"historia": 3, "naturaleza": 2, "castizo": 2, "largo": 3, "bonito": 2}, "no": {"moderno": 2}, "tipos": ["montana"]}
+{"q": "Di se može na svjež zrak a da ne idem autom", "si": {"naturaleza": 3, "relax": 1, "barato": 1}, "no": {"aventura": 2, "techo": 2}, "tipos": ["parque"]}
+{"q": "Romantična šetnja di nas neće gazit ljudi", "si": {"romantico": 3, "tranquilo": 3, "bonito": 2}, "no": {"animado": 3, "primera": 2}, "tipos": ["parque", "mirador", "secreto"]}
+{"q": "Skriveni vrt za poljubac", "si": {"secreto": 3, "romantico": 3, "naturaleza": 2, "bonito": 2}, "no": {"animado": 2}, "tipos": ["parque", "secreto"]}
+{"q": "Ured nas šalje na team building, budi kreativan", "si": {"grupo": 3, "hacer": 3, "animado": 1, "wow": 1}, "no": {"romantico": 3}, "tipos": ["experiencia", "centro"]}
+{"q": "S bivšom na kavu, neutralan teren", "si": {"tranquilo": 2, "cafe": 3, "rapido": 2}, "no": {"romantico": 3, "largo": 2, "secreto": 1}, "tipos": ["cafe"]}
+{"q": "Sastanak s tipom s Tindera, da mogu brzo zbbrisat", "si": {"rapido": 3, "animado": 2, "cafe": 1}, "no": {"largo": 3, "secreto": 2}, "tipos": ["cafe", "copas"]}
+{"q": "Tražim posebnu bilježnicu i pero za pisanje", "si": {"regalo": 3, "artesano": 3, "arte": 2}, "no": {}, "tipos": ["libros", "regalos"]}
+{"q": "Glazbeni instrumenti, stari zanat", "si": {"artesano": 3, "musica": 3, "historia": 2}, "no": {}, "tipos": ["regalos", "vintage"]}
+{"q": "Šeširdžija ili neki zanat koji izumire", "si": {"artesano": 3, "historia": 3, "castizo": 3, "raro": 2}, "no": {"moderno": 3}, "tipos": ["ropa", "regalos"]}
+{"q": "lepeza za mamu, prava španjolska", "si": {"regalo": 3, "artesano": 3, "castizo": 3}, "no": {"moderno": 1}, "tipos": ["regalos"]}
+{"q": "Neki začin ili delicija za doma", "si": {"regalo": 3, "castizo": 2, "artesano": 1}, "no": {}, "tipos": ["mercado", "regalos"]}
+{"q": "Nemam ideju za Božić, cijeloj obitelji po nekaj sitno", "si": {"regalo": 3, "barato": 2, "raro": 1}, "no": {"lujo": 2}, "tipos": ["mercado", "regalos", "libros"]}
+{"q": "Sve mi je dosadilo, treba mi promjena imidža", "si": {"moda": 3, "wow": 1, "moderno": 2, "relax": 1}, "no": {}, "tipos": ["belleza", "ropa"]}
+{"q": "tetovaža il piercing, kud", "si": {"alternativo": 3, "arte": 2, "moderno": 1}, "no": {"elegante": 2}, "tipos": ["belleza"]}
+{"q": "Manikura i ogovaranje s frendicom", "si": {"relax": 3, "grupo": 1, "moda": 2}, "no": {"aventura": 2}, "tipos": ["belleza"]}
+{"q": "Frizer starog kova za mog starog", "si": {"castizo": 3, "historia": 2, "artesano": 2, "barrio": 2}, "no": {"moderno": 3}, "tipos": ["belleza"]}
+{"q": "Nešto za fotića, zlatni sat", "si": {"vistas": 3, "bonito": 3, "wow": 1}, "no": {"techo": 2}, "tipos": ["mirador", "parque"]}
+{"q": "Šarene ulice za sliaknje", "si": {"bonito": 3, "barrio": 2, "arte": 1}, "no": {"techo": 3}, "tipos": ["parque", "fotos", "secreto"]}
+{"q": "Fotoautomat ko u starim danima", "si": {"hacer": 2, "alternativo": 3, "rapido": 2, "raro": 2}, "no": {}, "tipos": ["fotos"]}
+{"q": "Gdje se baš vidi da je Madrid Madrid", "si": {"castizo": 3, "primera": 3, "animado": 1}, "no": {"asia": 2}, "tipos": ["mercado", "mirador", "espanola"]}
+{"q": "Nekaj kaj postoji samo tu, nigdje drugdje na svijetu", "si": {"raro": 3, "wow": 3, "historia": 2, "castizo": 1}, "no": {}, "tipos": ["secreto", "experiencia", "museo", "pasteleria"]}
+{"q": "Opatice koje prodaju kolače kroz prozor, čuo sam za to", "si": {"secreto": 3, "dulce": 3, "historia": 3, "raro": 3}, "no": {"moderno": 3}, "tipos": ["pasteleria", "secreto"]}
+{"q": "Novo otvoreno, da budem prvi", "si": {"moderno": 3, "wow": 2, "coleccion": 1}, "no": {"castizo": 3, "historia": 2}, "tipos": ["restaurante", "cafe", "evento"]}
+{"q": "Nekaj s potpisom nekog dizajnera, suradnja, ograničeno", "si": {"coleccion": 3, "moderno": 2, "moda": 2}, "no": {}, "tipos": ["streetwear", "ropa", "zapatos"]}
+{"q": "Mrzim kaj sve izgleda isto, hoću karakter", "si": {"raro": 3, "alternativo": 2, "artesano": 2, "barrio": 1}, "no": {"primera": 1}, "tipos": ["cafe", "vintage", "copas"]}
+{"q": "ma daj nekaj opušteno", "si": {"relax": 3, "tranquilo": 2, "acogedor": 1}, "no": {"aventura": 2}, "tipos": ["cafe", "parque", "copas"]}
+{"q": "di na klopu", "si": {"contundente": 2, "barato": 1, "castizo": 1}, "no": {}, "tipos": ["restaurante", "espanola"]}
+{"q": "kaj ima večeras", "si": {"noche": 3, "animado": 2}, "no": {"manana": 3}, "tipos": ["evento", "copas"]}
+{"q": "nisam siguran kaj hoću, al da bude dobro", "si": {"wow": 2, "primera": 1, "bonito": 1, "acogedor": 1}, "no": {}, "tipos": ["restaurante", "mercado", "mirador"]}
+{"q": "Žlim da mi srce malo brže kuca", "si": {"aventura": 3, "wow": 2, "hacer": 2}, "no": {"relax": 2}, "tipos": ["experiencia", "centro"]}
+{"q": "Za mene i psa dugi hod po zelenom", "si": {"naturaleza": 3, "largo": 3, "aventura": 1, "solo": 1}, "no": {"techo": 3}, "tipos": ["parque", "montana"]}
+{"q": "Umorne noge, puna torba, di predahnut blizu dućana", "si": {"relax": 3, "rapido": 1, "cafe": 2}, "no": {"aventura": 3}, "tipos": ["cafe", "helado"]}
+{"q": "Cura mi obožava ružičasto i slatke stvari", "si": {"dulce": 3, "bonito": 3, "romantico": 1, "moderno": 1}, "no": {}, "tipos": ["pasteleria", "cafe", "helado"]}
+{"q": "Muž je alergičan na fensi", "si": {"barrio": 2, "castizo": 2, "barato": 2, "contundente": 1}, "no": {"elegante": 3, "lujo": 3}, "tipos": ["espanola", "hamburguesa", "copas"]}
+{"q": "trebm mirno mjsto za popricat s mamom", "si": {"tranquilo": 3, "acogedor": 2, "bonito": 1}, "no": {"animado": 3, "musica": 2}, "tipos": ["cafe", "pasteleria"]}
+{"q": "Idemo na dejt al ne želim da izgleda ko da se trudim", "si": {"romantico": 2, "barrio": 2, "acogedor": 2, "alternativo": 1}, "no": {"lujo": 3, "elegante": 2}, "tipos": ["copas", "cafe", "pizza"]}
+{"q": "Nešto za frenda koji je upravo dobio otkaz", "si": {"grupo": 2, "barato": 3, "contundente": 2, "animado": 1}, "no": {"lujo": 3, "romantico": 2}, "tipos": ["copas", "hamburguesa"]}
+{"q": "Šta god, samo da nije opet bar", "si": {"hacer": 2, "arte": 2, "raro": 2}, "no": {"vino": 3, "coctel": 3}, "tipos": ["experiencia", "museo", "evento", "parque"]}
+{"q": "Noćs me srce vuče nekud s glazbom", "si": {"musica": 3, "noche": 3, "animado": 2}, "no": {"tranquilo": 2}, "tipos": ["evento", "copas"]}
+{"q": "Volio bih nešto ko iz bajke", "si": {"bonito": 3, "wow": 2, "raro": 2, "romantico": 1}, "no": {"moderno": 1}, "tipos": ["parque", "museo", "secreto", "cafe"]}
+{"q": "Daj mi neki rooftop da se pravim važan", "si": {"vistas": 3, "techo": 1, "elegante": 2, "coctel": 2, "wow": 1}, "no": {"barato": 2}, "tipos": ["copas", "mirador"]}
+{"q": "Želim pojest nešto što će me ugrijat do kosstiju", "si": {"contundente": 3, "techo": 2, "castizo": 2, "acogedor": 2}, "no": {"verde": 1, "rapido": 1}, "tipos": ["espanola", "asiatico"]}
+{"q": "juha, hoću juhu, prehlađen sam", "si": {"contundente": 3, "acogedor": 2, "relax": 1}, "no": {"animado": 2, "noche": 1}, "tipos": ["asiatico", "espanola", "restaurante"]}
+{"q": "Probao bih nešto što se jede rukama i da nije burger", "si": {"hacer": 1, "picante": 1, "raro": 2}, "no": {"carne": 1, "elegante": 2}, "tipos": ["asiatico", "callejera", "restaurante"]}
+{"q": "Pizza al napuljska, ona s debelim rubom, i da nije bučno", "si": {"contundente": 2, "artesano": 3, "tranquilo": 3}, "no": {"animado": 3}, "tipos": ["pizza"]}
+{"q": "Dobra tortilja, to je religija", "si": {"castizo": 3, "contundente": 3, "barrio": 2}, "no": {"moderno": 1}, "tipos": ["espanola"]}
+{"q": "Pršut i sir, i da gledam kako režu", "si": {"castizo": 3, "carne": 2, "vino": 2, "artesano": 1}, "no": {"verde": 3}, "tipos": ["espanola", "mercado"]}
+{"q": "Hoću se častit komadom torte sam samcat", "si": {"dulce": 3, "solo": 3, "acogedor": 2}, "no": {"grupo": 2}, "tipos": ["pasteleria", "cafe"]}
+{"q": "Desert poslije večere, da još produžimo", "si": {"dulce": 3, "noche": 2, "romantico": 2}, "no": {"rapido": 2, "manana": 3}, "tipos": ["helado", "pasteleria", "cafe"]}
+{"q": "Bubble tea ili nekaj takvo šareno", "si": {"asia": 3, "dulce": 2, "moderno": 2, "rapido": 1}, "no": {"castizo": 3}, "tipos": ["matcha", "cafe"]}
+{"q": "Zeleni napitak i zdjela, osjećam se sportski", "si": {"verde": 3, "moderno": 2, "manana": 1}, "no": {"contundente": 2, "vino": 2, "noche": 2}, "tipos": ["brunch", "matcha"]}
+{"q": "Bez glutena i bez kompliciranja", "si": {"verde": 2, "relax": 1, "barrio": 1}, "no": {"rapido": 1}, "tipos": ["restaurante", "pasteleria"]}
+{"q": "Klopa za vegetarijanca i mesoždera za istim stolom", "si": {"verde": 3, "carne": 2, "grupo": 2}, "no": {}, "tipos": ["restaurante", "brunch"]}
+{"q": "Di ćemo nas dvanaest a da nas ne ibzace", "si": {"grupo": 3, "animado": 3, "barato": 2}, "no": {"tranquilo": 3, "romantico": 3, "secreto": 1}, "tipos": ["restaurante", "espanola", "pizza"]}
+{"q": "Mali stol za dvoje uz svijeće", "si": {"romantico": 3, "acogedor": 3, "tranquilo": 2}, "no": {"animado": 2, "grupo": 3}, "tipos": ["restaurante", "copas"]}
+{"q": "Hoću nekaj gdje se može doć u trenirci", "si": {"barato": 2, "barrio": 3, "relax": 2}, "no": {"elegante": 3, "lujo": 3}, "tipos": ["cafe", "hamburguesa", "parque"]}
+{"q": "Danas se želim sredit i da me vide", "si": {"elegante": 3, "animado": 2, "moderno": 2, "lujo": 2}, "no": {"barrio": 2, "barato": 1}, "tipos": ["restaurante", "copas"]}
+{"q": "Influencerica sam na jedan dan, di idem", "si": {"bonito": 3, "moderno": 3, "wow": 2}, "no": {"castizo": 1}, "tipos": ["brunch", "fotos", "matcha", "cafe"]}
+{"q": "Sve je fotkano milijun puta, daj mi nešto svježe", "si": {"raro": 3, "secreto": 2, "moderno": 1}, "no": {"primera": 3}, "tipos": ["secreto", "cafe", "mirador"]}
+{"q": "Nemoj mi preporučit ništa s turistima i sangrijom", "si": {"barrio": 3, "secreto": 2, "castizo": 1}, "no": {"primera": 3, "animado": 1}, "tipos": ["espanola", "copas"]}
+{"q": "Ne želim hodat, ne želim penjat, samo sjedit i gledat", "si": {"relax": 3, "vistas": 2, "bonito": 2}, "no": {"aventura": 3, "hacer": 2}, "tipos": ["copas", "mirador", "cafe"]}
+{"q": "Ništa kulturno, molim, mozak mi je pregorio", "si": {"relax": 3, "animado": 1, "dulce": 1}, "no": {"arte": 3, "aprender": 3, "historia": 2}, "tipos": ["cafe", "parque", "centro", "helado"]}
+{"q": "Ne podnosim dim i galamu", "si": {"tranquilo": 3, "bonito": 1}, "no": {"animado": 3, "noche": 2, "musica": 1}, "tipos": ["cafe", "parque", "museo"]}
+{"q": "Bez alkohola i bez kofeina, ima li života", "si": {"dulce": 2, "hacer": 2, "naturaleza": 1}, "no": {"vino": 3, "coctel": 3, "cafe": 2}, "tipos": ["helado", "parque", "experiencia"]}
+{"q": "Ništa za djecu, hoćemo večer za odrasle", "si": {"noche": 3, "elegante": 2, "coctel": 2, "romantico": 2}, "no": {"ninos": 3, "friki": 1}, "tipos": ["copas", "restaurante", "evento"]}
+{"q": "Nije mi do šopinga, al bi rzgledavao izloge starih radnji", "si": {"historia": 3, "artesano": 2, "castizo": 3}, "no": {"moderno": 2, "moda": 1}, "tipos": ["perfume", "pasteleria", "regalos", "secreto"]}
+{"q": "Samo ne trgovački centar", "si": {"barrio": 2, "artesano": 2, "alternativo": 1}, "no": {"primera": 1}, "tipos": ["vintage", "ropa", "mercado", "regalos"]}
+{"q": "Ne lanac, ne kopija, nešto s pričom", "si": {"historia": 3, "artesano": 2, "raro": 2}, "no": {"moderno": 1}, "tipos": ["cafe", "restaurante", "regalos"]}
+{"q": "Umjetnost, al da se smije dirat", "si": {"arte": 3, "hacer": 3, "wow": 2}, "no": {"historia": 1, "tranquilo": 1}, "tipos": ["experiencia", "museo"]}
+{"q": "Volim dvorce i palače, nekaj plemićko", "si": {"historia": 3, "elegante": 3, "arte": 2, "bonito": 2}, "no": {"alternativo": 2, "moderno": 2}, "tipos": ["museo"]}
+{"q": "Želim vidjet slavne slike", "si": {"arte": 3, "primera": 3, "aprender": 2, "techo": 1}, "no": {}, "tipos": ["museo"]}
+{"q": "Muzej bez gužve s vrtom", "si": {"tranquilo": 3, "arte": 2, "bonito": 2, "secreto": 2}, "no": {"primera": 2, "animado": 2}, "tipos": ["museo", "secreto"]}
+{"q": "Gdje se može crtat ili slikat uz vino", "si": {"hacer": 3, "arte": 2, "vino": 2, "artesano": 1}, "no": {}, "tipos": ["experiencia"]}
+{"q": "Sat plesa, sevillanas npr", "si": {"hacer": 3, "musica": 3, "castizo": 2, "aprender": 2}, "no": {"relax": 2}, "tipos": ["experiencia", "centro"]}
+{"q": "Nogomet ili nekaj oko toga, sin lud za tim", "si": {"ninos": 2, "friki": 1, "animado": 2, "coleccion": 1}, "no": {"tranquilo": 2}, "tipos": ["experiencia", "museo", "streetwear"]}
+{"q": "Auti, brzina, simulatori", "si": {"aventura": 3, "friki": 3, "hacer": 3}, "no": {"tranquilo": 2}, "tipos": ["experiencia", "friki"]}
+{"q": "Virtualna stvarnost probat", "si": {"hacer": 3, "friki": 3, "moderno": 2, "techo": 1}, "no": {"historia": 2}, "tipos": ["experiencia", "friki"]}
+{"q": "Manga na spanjolskom da vježbam jezik", "si": {"friki": 3, "asia": 2, "aprender": 2}, "no": {}, "tipos": ["friki", "libros"]}
+{"q": "Magic turnir, kartanje s nepoznatima", "si": {"friki": 3, "hacer": 3, "grupo": 1}, "no": {"romantico": 3}, "tipos": ["friki"]}
+{"q": "Figurice za bojat, warhammer ekipa", "si": {"friki": 3, "hacer": 2, "artesano": 1, "coleccion": 2}, "no": {}, "tipos": ["friki"]}
+{"q": "Želim kupit nekaj što će mi za 20 god bit vrijedno", "si": {"coleccion": 3, "artesano": 2, "historia": 1}, "no": {"barato": 2}, "tipos": ["relojes", "vintage", "streetwear", "joyas"]}
+{"q": "Ograničena serija tenisica, imaju li ikakve žrijebove", "si": {"coleccion": 3, "moda": 3, "moderno": 2}, "no": {"castizo": 1}, "tipos": ["streetwear", "zapatos"]}
+{"q": "Jakna od kože iz devedesetih", "si": {"alternativo": 3, "moda": 3, "barato": 1}, "no": {"lujo": 2}, "tipos": ["vintage"]}
+{"q": "Lova mi gori u džepu, hoću šoping vrhunski", "si": {"lujo": 3, "moda": 3, "elegante": 2}, "no": {"barato": 3, "alternativo": 1}, "tipos": ["ropa", "joyas", "relojes", "perfume"]}
+{"q": "Jeftino se obuć od glave do pete", "si": {"moda": 3, "barato": 3}, "no": {"lujo": 3, "elegante": 1}, "tipos": ["vintage", "ropa", "mercado"]}
+{"q": "Trebam naočale, al da izgledam umjetnički", "si": {"moda": 2, "moderno": 2, "arte": 1, "artesano": 2}, "no": {}, "tipos": ["ropa", "vintage", "joyas"]}
+{"q": "kupaći kostim il nekaj za ljeto, ručni rad", "si": {"moda": 3, "artesano": 3}, "no": {}, "tipos": ["ropa"]}
+{"q": "Vjenčano prstenje, hoćemo ga sami napravit", "si": {"artesano": 3, "hacer": 3, "romantico": 3}, "no": {}, "tipos": ["joyas", "experiencia"]}
+{"q": "Zaručnički prsten, hvala Bogu nitko ne gleda cijenu", "si": {"lujo": 3, "romantico": 2, "elegante": 2, "artesano": 1}, "no": {"barato": 3}, "tipos": ["joyas"]}
+{"q": "Plišanac il igračka od drva za nećkaa", "si": {"regalo": 3, "ninos": 3, "artesano": 2}, "no": {}, "tipos": ["regalos"]}
+{"q": "Poklon za učiteljicu, neka sitnica sa stilom", "si": {"regalo": 3, "barato": 2, "artesano": 2, "bonito": 1}, "no": {"lujo": 2}, "tipos": ["regalos", "libros", "pasteleria"]}
+{"q": "Sapuni i svijeće, da doma miriši na Madrid", "si": {"regalo": 2, "artesano": 3, "bonito": 1}, "no": {}, "tipos": ["perfume", "regalos"]}
+{"q": "Najbolja prijateljica seli, trebam uspomenu", "si": {"regalo": 3, "artesano": 2, "bonito": 2, "raro": 1}, "no": {}, "tipos": ["regalos", "joyas", "libros"]}
+{"q": "Spontano nešto, ne pitaj", "si": {"raro": 2, "wow": 2, "animado": 1}, "no": {"largo": 1}, "tipos": ["secreto", "experiencia", "mercado"]}
+{"q": "Gdje vrijeme stane", "si": {"tranquilo": 3, "historia": 3, "bonito": 2, "largo": 1}, "no": {"moderno": 2, "animado": 3}, "tipos": ["cafe", "secreto", "museo", "parque"]}
+{"q": "Treba mi inspiracija, pišem roman i zapeo sam", "si": {"arte": 2, "historia": 2, "tranquilo": 2, "raro": 2, "solo": 2}, "no": {"animado": 1}, "tipos": ["cafe", "libros", "museo", "secreto"]}
+{"q": "Hoću osjetit grad noću bez pijanih horda", "si": {"noche": 3, "bonito": 2, "tranquilo": 3, "vistas": 1}, "no": {"animado": 3, "grupo": 1}, "tipos": ["mirador", "copas", "secreto"]}
+{"q": "Rano sam se digao, grad spava, kud", "si": {"manana": 3, "naturaleza": 2, "tranquilo": 2}, "no": {"noche": 3}, "tipos": ["parque", "cafe", "pasteleria", "mirador"]}
+{"q": "Zora, pekara, tišina", "si": {"manana": 3, "dulce": 2, "tranquilo": 3, "artesano": 1}, "no": {"animado": 2, "noche": 3}, "tipos": ["pasteleria", "cafe"]}
+{"q": "Iz noćnog izlaska ravno na doručak", "si": {"manana": 3, "contundente": 3, "rapido": 1}, "no": {"elegante": 2}, "tipos": ["cafe", "pasteleria"]}
+{"q": "Utorak navečer a ja bi nekaj ko da je subota", "si": {"animado": 3, "noche": 3, "musica": 1}, "no": {"tranquilo": 3}, "tipos": ["copas", "evento", "mercado"]}
+{"q": "Ponedjeljak depra, popavi mi dan", "si": {"bonito": 2, "dulce": 2, "relax": 2, "wow": 1}, "no": {}, "tipos": ["pasteleria", "cafe", "parque"]}
+{"q": "Imam 3 sata i 20 eura, iskoristi ih", "si": {"barato": 3, "primera": 1, "arte": 1, "largo": 1}, "no": {"lujo": 3}, "tipos": ["museo", "mercado", "parque"]}
+{"q": "Studentski budžet, al volim dobro jest", "si": {"barato": 3, "contundente": 2, "barrio": 2}, "no": {"lujo": 3, "elegante": 2}, "tipos": ["callejera", "espanola", "asiatico"]}
+{"q": "Cimeri i ja bi nekaj jeftino a zabavno petkom", "si": {"barato": 3, "grupo": 3, "animado": 2, "hacer": 1}, "no": {"lujo": 3, "romantico": 2}, "tipos": ["copas", "friki", "evento"]}
+{"q": "Djeda i unuk zajedno, nekaj za oboje", "si": {"ninos": 3, "historia": 2, "hacer": 2, "tranquilo": 1}, "no": {"noche": 3}, "tipos": ["museo", "parque", "experiencia"]}
+{"q": "Sa svekrvom sam sama do pet, spašavaj", "si": {"tranquilo": 2, "bonito": 2, "elegante": 1, "arte": 1}, "no": {"aventura": 2, "noche": 2}, "tipos": ["museo", "cafe", "pasteleria"]}
+{"q": "Sestrična od 16 god, kaj bi njoj bilo fora", "si": {"moderno": 3, "bonito": 2, "moda": 2, "friki": 1}, "no": {"castizo": 1, "vino": 2}, "tipos": ["ropa", "matcha", "friki", "helado"]}
+{"q": "Zaljubljen sam do ušiju, di da je vodim", "si": {"romantico": 3, "bonito": 3, "wow": 1}, "no": {"grupo": 3, "friki": 1}, "tipos": ["mirador", "parque", "restaurante", "copas"]}
+{"q": "dvajset godina braka, a iskra nam treba", "si": {"romantico": 3, "hacer": 2, "raro": 2, "noche": 1}, "no": {"solo": 3}, "tipos": ["experiencia", "restaurante", "evento"]}
+{"q": "Želim zaprosit, al ne na klišej mjestu", "si": {"romantico": 3, "secreto": 3, "bonito": 2, "wow": 2}, "no": {"primera": 3, "animado": 2}, "tipos": ["secreto", "mirador", "parque"]}
+{"q": "Iznajmit čamac il nekaj tako šašavo romantično", "si": {"romantico": 3, "naturaleza": 2, "hacer": 2}, "no": {"techo": 2}, "tipos": ["parque", "experiencia"]}
+{"q": "Ljubavnik kiše sam, al ne želim se smočit", "si": {"techo": 3, "bonito": 2, "acogedor": 2, "vistas": 1}, "no": {}, "tipos": ["cafe", "museo", "centro", "libros"]}
+{"q": "Prozor, kava i gledanje ljuudi", "si": {"cafe": 3, "relax": 2, "solo": 2, "bonito": 1}, "no": {"rapido": 2}, "tipos": ["cafe"]}
+{"q": "Hocu sjest i samo gledat kak grad prolazi", "si": {"relax": 3, "barrio": 1, "largo": 2, "solo": 1}, "no": {"aventura": 3}, "tipos": ["cafe", "copas"]}
+{"q": "Nekaj s mačkama ili psima unutra", "si": {"ninos": 2, "raro": 2, "acogedor": 2, "relax": 1}, "no": {}, "tipos": ["cafe", "experiencia"]}
+{"q": "Kavana s konobarima u prslucima", "si": {"castizo": 3, "historia": 3, "elegante": 2, "cafe": 2}, "no": {"moderno": 3}, "tipos": ["cafe"]}
+{"q": "Mjesto gdje je nekad bilo nešto drugo, ko kino ili ljekarna", "si": {"historia": 3, "raro": 3, "bonito": 1}, "no": {}, "tipos": ["cafe", "libros", "restaurante", "secreto"]}
+{"q": "Knjižara di se može popit čašica", "si": {"arte": 3, "vino": 2, "acogedor": 3}, "no": {"animado": 2}, "tipos": ["libros", "cafe", "copas"]}
+{"q": "Crkva koja skriva nekaj ludo", "si": {"secreto": 3, "historia": 3, "arte": 2, "raro": 2}, "no": {"moderno": 2}, "tipos": ["secreto"]}
+{"q": "Čuo sam da postoji bar iza frižidera il tak nekaj", "si": {"secreto": 3, "raro": 3, "coctel": 2, "noche": 2}, "no": {"castizo": 1}, "tipos": ["secreto", "copas"]}
+{"q": "Speakeasy, lozinka i sve to", "si": {"secreto": 3, "coctel": 3, "noche": 3, "raro": 1}, "no": {"manana": 3}, "tipos": ["copas", "secreto"]}
+{"q": "Najbolji gin tonic al bez dernjave", "si": {"coctel": 3, "tranquilo": 3, "elegante": 1}, "no": {"animado": 3}, "tipos": ["copas"]}
+{"q": "Pivo za dvije eure i tapa gratis", "si": {"vino": 3, "barato": 3, "castizo": 2, "barrio": 2}, "no": {"lujo": 3, "coctel": 2}, "tipos": ["copas", "espanola"]}
+{"q": "Sidra, ona kaj se toči z visine", "si": {"vino": 3, "castizo": 1, "raro": 2, "animado": 2}, "no": {}, "tipos": ["espanola", "copas"]}
+{"q": "Dugi ručak s vinom, niukd nam se ne žuri", "si": {"largo": 3, "vino": 3, "relax": 2, "castizo": 1}, "no": {"rapido": 3}, "tipos": ["restaurante", "espanola"]}
+{"q": "Paella nedjeljom al da nije zamka", "si": {"mar": 3, "castizo": 2, "barrio": 3, "grupo": 1}, "no": {"primera": 2}, "tipos": ["espanola", "restaurante"]}
+{"q": "hobotnica!! galicijska", "si": {"mar": 3, "castizo": 2, "contundente": 1}, "no": {"verde": 2, "carne": 1}, "tipos": ["espanola", "mercado"]}
+{"q": "Kamenice i pjenušac, onak gospodski", "si": {"mar": 3, "lujo": 3, "vino": 2, "elegante": 2}, "no": {"barato": 3}, "tipos": ["mercado", "restaurante"]}
+{"q": "Pikantno tako da zapamtim", "si": {"picante": 3, "asia": 1, "raro": 1}, "no": {"dulce": 1}, "tipos": ["asiatico", "callejera"]}
+{"q": "Meksikanci, peruanci, nekaj s paprom", "si": {"picante": 3, "animado": 1, "contundente": 1}, "no": {"castizo": 1}, "tipos": ["callejera", "restaurante"]}
+{"q": "dim sum s ekipom", "si": {"asia": 3, "grupo": 3, "hacer": 1}, "no": {}, "tipos": ["asiatico"]}
+{"q": "Japanski doručak ili čajna ceremonija", "si": {"asia": 3, "tranquilo": 3, "aprender": 2, "raro": 2}, "no": {"animado": 3}, "tipos": ["matcha", "asiatico", "experiencia"]}
+{"q": "Azijski dućan da pokupim čudne grickalice", "si": {"asia": 3, "raro": 2, "barato": 1, "regalo": 1}, "no": {}, "tipos": ["mercado", "asiatico", "regalos"]}
+{"q": "Nekaj ko u Koreji, ljepota i kozmetika", "si": {"asia": 3, "moderno": 2, "relax": 2}, "no": {}, "tipos": ["belleza"]}
+{"q": "Sauna il hamam, hladno je", "si": {"relax": 3, "techo": 3, "romantico": 1, "tranquilo": 2}, "no": {"animado": 3}, "tipos": ["centro", "belleza"]}
+{"q": "Spavao bih negdje u miru pod stablom", "si": {"naturaleza": 3, "tranquilo": 3, "relax": 3, "barato": 1}, "no": {"animado": 3, "techo": 3}, "tipos": ["parque"]}
+{"q": "Vrt s rinjakom i paunovima", "si": {"naturaleza": 3, "bonito": 2, "raro": 2, "ninos": 1}, "no": {"techo": 3}, "tipos": ["parque"]}
+{"q": "Cvijeće u cvatu, gdje je to sad", "si": {"naturaleza": 3, "bonito": 3, "manana": 1}, "no": {"techo": 3}, "tipos": ["parque"]}
+{"q": "Biljke za balkon i neki lijep dućan s njima", "si": {"naturaleza": 2, "regalo": 1, "bonito": 2, "barrio": 2}, "no": {}, "tipos": ["regalos", "mercado"]}
+{"q": "Volim tržnice, mirise i viku", "si": {"animado": 3, "castizo": 2, "barrio": 1}, "no": {"tranquilo": 3}, "tipos": ["mercado"]}
+{"q": "Noćna tržnica il sajam ovaj vikend", "si": {"animado": 3, "noche": 2, "artesano": 2, "grupo": 1}, "no": {"tranquilo": 2}, "tipos": ["evento", "mercado"]}
+{"q": "Nekaj sezonsko, božićno i sa svjetlima", "si": {"bonito": 3, "wow": 1, "ninos": 2, "animado": 1}, "no": {}, "tipos": ["mercado", "evento", "parque"]}
+{"q": "Kaj se slavi ovih dana, da se ubacim", "si": {"animado": 3, "castizo": 2, "barrio": 1}, "no": {"tranquilo": 3}, "tipos": ["evento"]}
+{"q": "Želim vidjet Madrid kakav vide ptice", "si": {"vistas": 3, "wow": 2}, "no": {"secreto": 1}, "tipos": ["mirador"]}
+{"q": "Žičara, balon, bilo kaj u zraku", "si": {"vistas": 3, "aventura": 2, "ninos": 1, "wow": 2}, "no": {"techo": 2}, "tipos": ["experiencia", "mirador"]}
+{"q": "Ima li nekaj di se može vozit gokart po noći", "si": {"aventura": 3, "noche": 2, "grupo": 2, "hacer": 3}, "no": {"relax": 2}, "tipos": ["experiencia"]}
+{"q": "Bacanje sjekira, moram izbacit bijes", "si": {"aventura": 3, "hacer": 3, "raro": 2}, "no": {"tranquilo": 3, "relax": 2}, "tipos": ["experiencia"]}
+{"q": "kuglanje i pive", "si": {"hacer": 3, "grupo": 3, "vino": 2, "techo": 2}, "no": {"tranquilo": 3}, "tipos": ["experiencia", "copas"]}
+{"q": "Mini golf za ciijelu familiju", "si": {"ninos": 3, "hacer": 3, "grupo": 1}, "no": {}, "tipos": ["experiencia", "parque"]}
+{"q": "Planetarij il akvarij, klinci inzistiraju", "si": {"ninos": 3, "aprender": 2, "techo": 3, "wow": 1}, "no": {"vino": 2}, "tipos": ["museo", "experiencia"]}
+{"q": "Dinosauri!!! obavezno", "si": {"ninos": 3, "aprender": 2, "wow": 2}, "no": {"noche": 2}, "tipos": ["museo"]}
+{"q": "Vlakovi, stari tramvaji, ta nostalgija", "si": {"historia": 3, "friki": 2, "raro": 2, "ninos": 1}, "no": {"moderno": 2}, "tipos": ["museo"]}
+{"q": "Stara ljekarna il dućan sa šibicama, takve čudarije", "si": {"raro": 3, "historia": 3, "castizo": 3, "artesano": 1}, "no": {"moderno": 3}, "tipos": ["secreto", "regalos"]}
+{"q": "Najstariji restoran, ako može ne previše skup", "si": {"historia": 3, "castizo": 3, "barato": 1}, "no": {"moderno": 3, "lujo": 2}, "tipos": ["restaurante", "espanola"]}
+{"q": "Di su snimali onu seriju", "si": {"bonito": 1, "historia": 1, "friki": 2, "wow": 1}, "no": {}, "tipos": ["secreto", "fotos", "experiencia"]}
+{"q": "Nekaj sa španjolskim jezikom i razmjenom", "si": {"aprender": 3, "animado": 2, "grupo": 1, "solo": 2}, "no": {"tranquilo": 2}, "tipos": ["evento", "experiencia"]}
+{"q": "Volontirat il se uključit negdje u kvartu", "si": {"barrio": 3, "hacer": 3, "solo": 2, "barato": 2}, "no": {"lujo": 3}, "tipos": ["evento", "centro"]}
+{"q": "Gej friendly izlazak, da se osjećamo slobodno", "si": {"animado": 3, "alternativo": 2, "noche": 3}, "no": {"castizo": 1}, "tipos": ["copas", "evento"]}
+{"q": "Penzioneri smo, hoćemo plesat popodne", "si": {"musica": 3, "animado": 2, "castizo": 2, "relax": 1}, "no": {"noche": 3, "alternativo": 2}, "tipos": ["evento", "copas"]}
+{"q": "U invalidskim sam kolicima, nekaj ravno i lijepo", "si": {"relax": 3, "bonito": 2, "tranquilo": 1}, "no": {"aventura": 3, "secreto": 1}, "tipos": ["parque", "museo", "cafe"]}
+{"q": "Imam samo jedno popodne prije povratka u Zargeb", "si": {"primera": 3, "bonito": 2, "wow": 1}, "no": {"largo": 2}, "tipos": ["mirador", "parque", "mercado"]}
+{"q": "Doček vlaka za sat vremena kraj Atoche", "si": {"rapido": 3, "bonito": 1}, "no": {"largo": 3}, "tipos": ["cafe", "pasteleria", "parque"]}
+{"q": "kofer imam, vruće mi je, di da čekam", "si": {"relax": 3, "techo": 2, "rapido": 1}, "no": {"aventura": 3, "elegante": 2}, "tipos": ["cafe", "helado"]}
+{"q": "ej di se danas ide a da nije ko i uvijek", "si": {"raro": 3, "alternativo": 2, "moderno": 1}, "no": {}, "tipos": ["secreto", "evento", "experiencia"]}
+{"q": "sto preporucas za kisni ponedjeljak", "si": {"techo": 3, "acogedor": 2, "arte": 1}, "no": {"naturaleza": 3, "vistas": 2}, "tipos": ["museo", "cafe", "libros"]}
+{"q": "Hoćemo se smijat ko budale", "si": {"hacer": 3, "animado": 3, "grupo": 2}, "no": {"tranquilo": 3, "elegante": 2}, "tipos": ["experiencia", "evento"]}
+{"q": "Imam potrebu za nečim lijepim, ne pitaj zašto", "si": {"bonito": 3, "arte": 2, "wow": 1, "tranquilo": 1}, "no": {}, "tipos": ["museo", "parque", "cafe", "mirador"]}
+{"q": "Sretan sam i hoću to nekud odnijet", "si": {"animado": 3, "bonito": 2, "noche": 1}, "no": {}, "tipos": ["copas", "mercado", "parque"]}
+{"q": "Nervozan sam pred intervju, smiri me", "si": {"tranquilo": 3, "relax": 3, "naturaleza": 1}, "no": {"animado": 3, "aventura": 2}, "tipos": ["parque", "cafe"]}
+{"q": "Tjedan je bio grozan, zaslužujem nagradu", "si": {"relax": 2, "lujo": 2, "dulce": 2, "contundente": 1}, "no": {"aventura": 2}, "tipos": ["belleza", "pasteleria", "restaurante"]}
+{"q": "frendica ima rodendan a voli sve vintage", "si": {"alternativo": 3, "regalo": 2, "grupo": 1, "historia": 1}, "no": {"moderno": 1}, "tipos": ["vintage", "copas", "cafe"]}
+{"q": "Kolega odlazi, treba mu ispraćaj", "si": {"grupo": 3, "animado": 2, "vino": 2}, "no": {"romantico": 3, "solo": 3}, "tipos": ["copas", "restaurante"]}
+{"q": "Brat se ženi, organiziram mu dan u Madidu", "si": {"grupo": 3, "hacer": 3, "wow": 2, "animado": 2}, "no": {"tranquilo": 2}, "tipos": ["experiencia", "restaurante", "copas"]}
+{"q": "Unuci me vuku van, al noge više ne slušaju", "si": {"ninos": 3, "relax": 3, "tranquilo": 2}, "no": {"aventura": 3, "noche": 2}, "tipos": ["parque", "cafe", "helado"]}
+{"q": "Baka i ja na čokoladi, kao nekad", "si": {"dulce": 3, "castizo": 3, "historia": 2, "tranquilo": 2}, "no": {"moderno": 3}, "tipos": ["pasteleria", "cafe"]}
+{"q": "Sam na Silvestrovo, al ne u sobi", "si": {"animado": 3, "noche": 3, "solo": 2}, "no": {"romantico": 3}, "tipos": ["evento", "copas"]}
+{"q": "Valentinovo a solo, ne želim gledat parove", "si": {"solo": 3, "animado": 1, "hacer": 2}, "no": {"romantico": 3}, "tipos": ["experiencia", "friki", "museo"]}
+{"q": "Želim izgubit pojam o vremenu", "si": {"largo": 3, "arte": 2, "wow": 1, "relax": 1}, "no": {"rapido": 3}, "tipos": ["museo", "libros", "parque"]}
+{"q": "Vodi me nekud di bi išao pravi madriđanin u subotu", "si": {"barrio": 3, "castizo": 2, "animado": 2, "vino": 1}, "no": {"primera": 2}, "tipos": ["mercado", "copas", "espanola"]}
+{"q": "Nešto s okusom djetinjstva, ko kod bake", "si": {"contundente": 3, "acogedor": 2, "castizo": 2, "dulce": 1}, "no": {"moderno": 2}, "tipos": ["espanola", "pasteleria"]}
+{"q": "Hoću svježi sok i malo sunca, bez žurbe", "si": {"verde": 2, "relax": 2, "manana": 1, "tranquilo": 2}, "no": {"noche": 2, "contundente": 2}, "tipos": ["cafe", "brunch", "parque"]}
+{"q": "Hrana koja izgleda ko umjetnost", "si": {"bonito": 3, "lujo": 2, "wow": 2, "arte": 1}, "no": {"barato": 2, "castizo": 1}, "tipos": ["restaurante", "pasteleria"]}
+{"q": "Jesti stojeći i vikat preko šanka", "si": {"animado": 3, "castizo": 3, "rapido": 1}, "no": {"tranquilo": 3, "elegante": 3}, "tipos": ["espanola", "mercado"]}
+{"q": "Imate li nešto za ljude koji ne vole ljude", "si": {"solo": 3, "tranquilo": 3, "secreto": 2}, "no": {"animado": 3, "grupo": 3}, "tipos": ["parque", "cafe", "libros", "secreto"]}
+{"q": "Nešto u stilu Harryja Potttera", "si": {"raro": 3, "friki": 2, "historia": 1, "wow": 1}, "no": {"moderno": 2}, "tipos": ["libros", "friki", "cafe", "secreto"]}
+{"q": "Di kupit svijeće i tarot, takva spiritualna šema", "si": {"raro": 3, "alternativo": 2, "regalo": 1}, "no": {}, "tipos": ["regalos", "secreto"]}
+{"q": "Kristali, tamjan, neke čudne sitnice", "si": {"raro": 2, "alternativo": 3, "regalo": 2}, "no": {"lujo": 2}, "tipos": ["regalos", "vintage"]}
+{"q": "Stare karte i gravure za zid", "si": {"historia": 3, "arte": 2, "regalo": 2, "artesano": 1}, "no": {"moderno": 2}, "tipos": ["libros", "regalos", "vintage"]}
+{"q": "Posteri za stan, nešto s guštom", "si": {"arte": 3, "regalo": 2, "alternativo": 1, "moderno": 1}, "no": {}, "tipos": ["regalos", "libros"]}
+{"q": "Namještaj i lampe iz sedamdesetih", "si": {"alternativo": 3, "historia": 2, "raro": 1}, "no": {"moderno": 1}, "tipos": ["vintage"]}
+{"q": "Domaći dizajneri, podržat male", "si": {"moda": 3, "artesano": 3, "barrio": 2}, "no": {"primera": 1}, "tipos": ["ropa", "bolsas", "joyas"]}
+{"q": "Platnene torbe s forom, za curke na poslu", "si": {"regalo": 3, "barato": 2, "moderno": 2}, "no": {"lujo": 3}, "tipos": ["bolsas", "regalos"]}
+{"q": "espadrile, one prave", "si": {"artesano": 3, "castizo": 3, "moda": 2}, "no": {"moderno": 2}, "tipos": ["zapatos"]}
+{"q": "Kravata il leptir mašna, ručni rad", "si": {"artesano": 3, "elegante": 3, "moda": 2}, "no": {}, "tipos": ["ropa", "regalos"]}
+{"q": "Za malu curu haljinica i nekaj slatko", "si": {"ninos": 3, "moda": 2, "dulce": 2}, "no": {"noche": 2}, "tipos": ["ropa", "pasteleria"]}
+{"q": "Stripovi iz devedesetih, lovim brojeve koji mi fale", "si": {"friki": 3, "coleccion": 3, "alternativo": 1}, "no": {}, "tipos": ["friki", "vintage", "libros"]}
+{"q": "karte, pokemoni, sniek poludio", "si": {"friki": 3, "coleccion": 3, "ninos": 2}, "no": {}, "tipos": ["friki"]}
+{"q": "Bez gužve i bez čekanja, al neka bude fora", "si": {"tranquilo": 2, "raro": 2, "secreto": 2}, "no": {"animado": 2, "primera": 3}, "tipos": ["secreto", "experiencia", "cafe"]}
+{"q": "Ništa skupo, ništa daleko od centra, al lijepo", "si": {"barato": 3, "bonito": 3, "primera": 1}, "no": {"lujo": 3, "largo": 1}, "tipos": ["mirador", "parque", "mercado"]}
+{"q": "Samo da nije franšiza i da konobar ne gnjavi", "si": {"barrio": 2, "tranquilo": 3, "acogedor": 2}, "no": {"primera": 1, "animado": 1}, "tipos": ["cafe", "copas"]}
+{"q": "Neću plaćat ulaz nigdje", "si": {"barato": 3, "arte": 1, "naturaleza": 1}, "no": {"lujo": 3}, "tipos": ["parque", "mirador", "mercado", "secreto"]}
+{"q": "Ne bi na otvoreno, sunce me ubija", "si": {"techo": 3, "relax": 1}, "no": {"naturaleza": 3, "vistas": 1}, "tipos": ["museo", "centro", "cafe", "libros"]}
+{"q": "Dosta mi je piva i šunke, nešto drukčije", "si": {"raro": 3, "asia": 1, "verde": 1}, "no": {"castizo": 3, "vino": 2}, "tipos": ["asiatico", "experiencia", "matcha"]}
+{"q": "Mrzim kad je fancy, hoću lokal s dušom", "si": {"barrio": 3, "acogedor": 3, "castizo": 2}, "no": {"lujo": 3, "elegante": 3}, "tipos": ["copas", "espanola", "cafe"]}
+{"q": "Izbjegavam klubove, al bi volio noćni život", "si": {"noche": 3, "acogedor": 2, "coctel": 1, "musica": 1}, "no": {"animado": 2}, "tipos": ["copas", "evento"]}
+{"q": "Koktel od kojeg se dimi, spektakl", "si": {"coctel": 3, "wow": 3, "raro": 2}, "no": {"castizo": 2, "barato": 1}, "tipos": ["copas"]}
+{"q": "Hoću vidit di se šije il kuje, majstore na djelu", "si": {"artesano": 3, "historia": 2, "aprender": 2, "barrio": 1}, "no": {"moderno": 2}, "tipos": ["regalos", "zapatos", "secreto"]}
+{"q": "Nekaj di učim o vinu a da se i zabavim", "si": {"vino": 3, "aprender": 3, "hacer": 2, "animado": 1}, "no": {"solo": 1}, "tipos": ["experiencia", "copas"]}
+{"q": "Jutarnje trčanje, di je ljepo", "si": {"naturaleza": 3, "aventura": 2, "manana": 3, "vistas": 1}, "no": {"noche": 3}, "tipos": ["parque"]}
+{"q": "Kasna večer, zadnja čaša, tiho", "si": {"noche": 3, "tranquilo": 3, "vino": 2, "acogedor": 2}, "no": {"animado": 3}, "tipos": ["copas"]}
+{"q": "Nekaj svijetleće i šareno, imerzivno", "si": {"wow": 3, "arte": 2, "moderno": 2, "bonito": 2}, "no": {"historia": 1}, "tipos": ["experiencia", "museo"]}
+{"q": "Vodite me nekud di ću reć opa", "si": {"wow": 3, "raro": 2, "bonito": 1}, "no": {}, "tipos": ["secreto", "mirador", "experiencia", "restaurante"]}
+{"q": "Pisac sam, trebam kavu i čudne likove oko sebe", "si": {"cafe": 2, "alternativo": 3, "barrio": 2, "largo": 2}, "no": {"elegante": 2}, "tipos": ["cafe", "copas"]}
+{"q": "Želim nestat na par sati", "si": {"tranquilo": 3, "secreto": 3, "relax": 2, "largo": 2}, "no": {"animado": 3}, "tipos": ["secreto", "parque", "centro", "museo"]}
+{"q": "Ljeto je, noć, ne da mi se unutra", "si": {"noche": 3, "naturaleza": 1, "animado": 2, "vistas": 2}, "no": {"techo": 3}, "tipos": ["copas", "evento", "parque", "mirador"]}

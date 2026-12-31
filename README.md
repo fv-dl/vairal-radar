@@ -17,7 +17,8 @@ Los sitios virales y los que no hay en otra ciudad, por lo cerca que están: qu�
 - **Únicos**: solo lo que no hay en otra ciudad, con la razón escrita.
 - **Cuándo ir**: el mejor día y la mejor hora de cada sitio, y de dónde sale el consejo.
 - **Reservas**: el enlace a la página de reservas o entradas del sitio. La reserva la hacéis vosotros en su web.
-- **Hablar**: Pip, un petirrojo, y Nuska, una ardilla, contestan preguntas, comparan y recomiendan. Los mueve un motor pequeño que funciona dentro del móvil y aprende de lo que abrís y guardáis. Nada de lo que escribís sale de ahí.
+- **Hablar**: Pip, un petirrojo, y Nuska, una ardilla, contestan preguntas, comparan y recomiendan. Nada de lo que escribís sale del móvil.
+- **IA local**: una red neuronal pequeña (1,6 MB), entrenada para esta guía, que entiende por el significado en español, croata e inglés. Sirve al buscador, a la charla y a la ruta, encuentra los sitios que se parecen a otro y aprende de lo que abrís y guardáis. Cómo está hecha y qué tal acierta: `herramientas/ia/LEEME.md`.
 - **Ruta y juegos**: una ruta a vuestra medida con los horarios de cada sitio, y juegos para descubrir sitios andando.
 
 Los horarios se comprueban al añadir cada sitio, pero cambian: en días especiales, llamad antes.
@@ -70,7 +71,7 @@ Todas deben acabar en «Todo bien».
 |---|---|
 | `index.html`, `app/` | la app. Los colores y las letras están en `app/tokens.css` y los textos, en `app/textos.js` y `app/textos-pip.js` |
 | `app/ciudad.js` | las dos ciudades y los tres idiomas |
-| `datos/` | los sitios, las preguntas del juego y los rasgos que usa el motor, por ciudad |
+| `datos/` | los sitios, las preguntas del juego, los rasgos y lo que la IA local sabe de cada sitio, por ciudad |
 | `plano/` | las calles de las dos ciudades, ya dibujables. No se pide mapa a ningún servidor de fuera |
 | `lib/` | [Leaflet](https://leafletjs.com), que mueve el mapa |
 | `sw.js` | guarda una copia para usar la app sin cobertura |

@@ -49,7 +49,8 @@ final class ServidorWeb: NSObject, WKURLSchemeHandler {
         guard let ruta = Self.ruta(de: url) else { return Self.con(404, url, "text/plain", Data()) }
         let archivo = raiz.appendingPathComponent(ruta), trozos = ruta.split(separator: "/")
         let leido: Data?
-        if trozos.count == 2, trozos[0] == "datos", archivo.pathExtension == "json" {
+        // Lo de la IA va siempre con la versión de la app: sus dos archivos tienen que ser de la misma semana
+        if trozos.count == 2, trozos[0] == "datos", archivo.pathExtension == "json", !trozos[1].hasPrefix("ia-") {
             leido = await datos.lee(String(trozos[1]), deLaApp: archivo)
         } else {
             leido = await Task.detached(priority: .userInitiated) { try? Data(contentsOf: archivo) }.value

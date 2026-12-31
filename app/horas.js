@@ -22,10 +22,11 @@ const hh = m => { m %= 1440; return `${String(Math.floor(m / 60)).padStart(2, '0
 let FEST = {}; export const ponFestivos = f => { FEST = f || {}; };
 const grande = f => CIU.cierran.test(f) && !!FEST[f];
 // Horario de un día concreto, contando los días especiales
-export const deDia = (p, f) => p.hx?.[f] ?? p.h?.[diaDe(f)];
+export const deDia = (p, f) => p.de > f ? 'cerrado' : p.hx?.[f] ?? p.h?.[diaDe(f)];
 // Estado de un sitio ahora: {e:'abierto'|'pronto'|'cerrado'|'siempre'|'nose', hasta, abre, en}
 export function estado(p, A) {
   if (p.un && A.f > p.un) return { e: 'cerrado' };
+  if (p.de > A.f) { const t = tramos(deDia(p, p.de)); return { e: 'cerrado', hoy: true, de: p.de, ...(t?.length ? { en: entre(A.f, p.de), f: p.de, d: diaDe(p.de), abre: hh(t[0][0]) } : {}) }; } // aún no ha empezado
   const H0 = p.h; if (!H0 || !H0.some(Boolean)) return { e: 'nose' }; if (H0.every(x => x === '00:00-24:00') && !p.hx) return { e: 'siempre' };
   const visp = /-12-(24|31)$/.test(A.f) && p.hx?.[A.f] === undefined, [tC, tA] = p.k === 'spot' ? [840, 900] : [1020, 1080], fest = !!FEST[A.f] && p.hx?.[A.f] === undefined; // Nochebuena y Nochevieja: por la tarde nada es seguro, y los museos cierran antes
   if (fest && grande(A.f) && p.k === 'shop') return { e: 'nose', fest }; const vt = visp && p.k === 'shop'; // las tiendas cierran antes en Nochebuena y Nochevieja

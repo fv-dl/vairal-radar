@@ -1,0 +1,17 @@
+Los archivos de esta carpeta (lector.bin y lector.json) son una red neuronal entrenada para vAIral Radar.
+
+Para entrenarla se usaron las palabras de ConceptNet Numberbatch 19.08, de Robyn Speer, Joshua Chin y Catherine Havasi (Luminoso
+Technologies): https://github.com/commonsense/conceptnet-numberbatch, y para el croata también los vectores de hr_core_news_lg, de spaCy
+(Explosion): https://github.com/explosion/spacy-models. Las dos obras tienen licencia Creative Commons Atribución-CompartirIgual 4.0
+Internacional (CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/deed.es
+Cambios: no se reparten esos vectores. Con ellos se emparejaron palabras de tres idiomas, y la red aprendió de esas parejas.
+Estos archivos se comparten con la misma licencia, CC BY-SA 4.0.
+
+La red aprendió a imitar a all-MiniLM-L6-v2, de sentence-transformers (https://www.sbert.net), con licencia Apache 2.0:
+https://www.apache.org/licenses/LICENSE-2.0. Ese modelo no se reparte aquí.
+
+La lista de palabras frecuentes es de wordfreq, de Robyn Speer: https://github.com/rspeer/wordfreq (datos CC BY-SA 4.0).
+
+ConceptNet Numberbatch reúne datos de ConceptNet 5 (que incluye Wiktionary, Open Mind Common Sense y otros), de word2vec (Google News),
+de GloVe (Stanford) y de OpenSubtitles 2016. Cita: Speer, Chin y Havasi, «ConceptNet 5.5: An Open Multilingual Graph of General
+Knowledge», AAAI 2017.

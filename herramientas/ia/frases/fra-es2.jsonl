@@ -1,0 +1,551 @@
+{"q": "ando de bajón y no quiero ver a nadie", "si": {"solo": 3, "tranquilo": 3, "acogedor": 2}, "no": {"animado": 3, "grupo": 3}, "tipos": ["cafe", "libros", "parque"]}
+{"q": "¡HE APROBADO! esta noche se lía", "si": {"animado": 3, "noche": 3, "grupo": 2}, "no": {"tranquilo": 2, "relax": 2}, "tipos": ["copas", "evento", "restaurante"]}
+{"q": "estoy que me subo por las paredes del agobio", "si": {"relax": 3, "tranquilo": 3, "naturaleza": 2}, "no": {"animado": 3}, "tipos": ["parque", "belleza"]}
+{"q": "mi abuela ya no puede andar mucho y quiero sacarla un rato", "si": {"tranquilo": 3, "castizo": 2, "acogedor": 2}, "no": {"aventura": 3, "animado": 2}, "tipos": ["pasteleria", "cafe"]}
+{"q": "vienen los primos del pueblo y quieren flipar", "si": {"wow": 3, "grupo": 3, "primera": 2}, "no": {"tranquilo": 2}, "tipos": ["mirador", "experiencia", "mercado"]}
+{"q": "ceno con mi jefa y no sé ni de qué hablar", "si": {"elegante": 3, "tranquilo": 2, "bonito": 1}, "no": {"animado": 2, "alternativo": 2, "barato": 1}, "tipos": ["restaurante"]}
+{"q": "voy con el carrito del bebé, algo sin escaleras ni jaleo", "si": {"ninos": 3, "tranquilo": 3, "largo": 1}, "no": {"noche": 3, "animado": 2}, "tipos": ["cafe", "parque", "brunch"]}
+{"q": "me he cruzado con mi ex y necesito una copa", "si": {"coctel": 3, "noche": 2, "acogedor": 1}, "no": {"romantico": 2, "ninos": 2}, "tipos": ["copas"]}
+{"q": "somos doce, no nos echéis", "si": {"grupo": 3, "largo": 2, "animado": 2}, "no": {"solo": 3, "romantico": 2, "secreto": 1}, "tipos": ["restaurante", "copas"]}
+{"q": "hacemos diez años casados", "si": {"romantico": 3, "elegante": 2, "lujo": 2, "wow": 1}, "no": {"barato": 2, "ninos": 2}, "tipos": ["restaurante", "mirador"]}
+{"q": "se nos va Javi a Alemania y hay que despedirle como Dios manda", "si": {"grupo": 3, "animado": 3, "noche": 2}, "no": {"tranquilo": 2}, "tipos": ["restaurante", "copas", "evento"]}
+{"q": "he metido la pata con mi novia, ayúdame a arreglarlo", "si": {"romantico": 3, "regalo": 2, "dulce": 2}, "no": {"animado": 2, "friki": 1}, "tipos": ["pasteleria", "regalos", "restaurante"]}
+{"q": "quedo por primera vez con uno de Tinder, sin agobios", "si": {"tranquilo": 2, "acogedor": 2, "animado": 1}, "no": {"lujo": 2, "largo": 1}, "tipos": ["cafe", "copas"]}
+{"q": "llevo la resaca del siglo", "si": {"contundente": 3, "tranquilo": 2, "manana": 2}, "no": {"coctel": 3, "musica": 2, "noche": 2}, "tipos": ["brunch", "callejera", "hamburguesa"]}
+{"q": "me caigo de sueño pero no quiero irme a casa aún", "si": {"cafe": 3, "rapido": 1, "acogedor": 2}, "no": {"relax": 1, "aventura": 3}, "tipos": ["cafe", "matcha"]}
+{"q": "tengo los pies hechos polvo", "si": {"relax": 3, "largo": 2, "tranquilo": 2}, "no": {"aventura": 3}, "tipos": ["belleza", "cafe"]}
+{"q": "me estoy congelando vivo", "si": {"techo": 3, "acogedor": 3, "contundente": 2}, "no": {"naturaleza": 3, "vistas": 2}, "tipos": ["cafe", "asiatico", "espanola"]}
+{"q": "con este calorazo me derrito", "si": {"techo": 2, "dulce": 2, "rapido": 1}, "no": {"contundente": 3, "aventura": 3}, "tipos": ["helado", "matcha", "centro"]}
+{"q": "chispea y vamos sin paraguas", "si": {"techo": 3, "acogedor": 1}, "no": {"naturaleza": 3, "vistas": 2}, "tipos": ["museo", "cafe", "mercado"]}
+{"q": "hace un solazo que da gusto", "si": {"naturaleza": 3, "vistas": 2}, "no": {"techo": 3}, "tipos": ["parque", "mirador"]}
+{"q": "tengo dos horas muertas antes del tren", "si": {"rapido": 2, "bonito": 1, "primera": 1}, "no": {"largo": 3}, "tipos": ["museo", "cafe", "parque"]}
+{"q": "no sé en qué matar la tarde", "si": {"largo": 2, "hacer": 2, "raro": 1}, "no": {"rapido": 2}, "tipos": ["centro", "experiencia", "museo"]}
+{"q": "llevo 5 euros en el bolsillo", "si": {"barato": 3, "barrio": 1}, "no": {"lujo": 3, "elegante": 2}, "tipos": ["callejera", "parque", "helado"]}
+{"q": "quiero dejarle con la boca abierta", "si": {"wow": 3, "bonito": 2, "vistas": 2}, "no": {"barrio": 1}, "tipos": ["mirador", "restaurante", "experiencia"]}
+{"q": "no quiero que me vea nadie conocido", "si": {"secreto": 3, "tranquilo": 2, "solo": 1}, "no": {"animado": 2, "primera": 2}, "tipos": ["secreto", "copas", "cafe"]}
+{"q": "necesito largar, tengo cotilleo gordo", "si": {"tranquilo": 3, "largo": 2, "acogedor": 2}, "no": {"musica": 3, "rapido": 2}, "tipos": ["cafe", "copas"]}
+{"q": "quiero pensar en mis cosas sin que me molesten", "si": {"solo": 3, "tranquilo": 3}, "no": {"animado": 3, "grupo": 3}, "tipos": ["parque", "cafe"]}
+{"q": "quiero salir sabiendo algo que no sabía", "si": {"aprender": 3, "arte": 2, "historia": 2}, "no": {}, "tipos": ["museo", "experiencia"]}
+{"q": "necesito reírme a carcajadas", "si": {"animado": 3, "grupo": 2, "hacer": 2}, "no": {"tranquilo": 2}, "tipos": ["evento", "experiencia"]}
+{"q": "sorpréndeme, anda", "si": {"raro": 3, "wow": 3}, "no": {"primera": 2}, "tipos": ["secreto", "experiencia"]}
+{"q": "estoy eufórica, quiero bailar encima de la barra", "si": {"noche": 3, "animado": 3, "musica": 3}, "no": {"tranquilo": 3, "relax": 2}, "tipos": ["copas", "evento"]}
+{"q": "me han dejado y quiero ahogar las penas en chocolate", "si": {"dulce": 3, "acogedor": 2}, "no": {"romantico": 2, "verde": 1}, "tipos": ["pasteleria"]}
+{"q": "día de mierda, mímame", "si": {"relax": 3, "dulce": 2, "acogedor": 3}, "no": {"aventura": 3, "animado": 2}, "tipos": ["belleza", "pasteleria", "cafe"]}
+{"q": "estoy contentísimo y con ganas de gastar", "si": {"lujo": 2, "moda": 2, "wow": 1}, "no": {"barato": 2}, "tipos": ["ropa", "relojes", "joyas"]}
+{"q": "tengo morriña de mi tierra, algo que me abrace", "si": {"acogedor": 3, "contundente": 2, "barrio": 1}, "no": {"wow": 1, "lujo": 1}, "tipos": ["espanola", "cafe"]}
+{"q": "mi suegro dice que en Madrid ya no queda nada auténtico", "si": {"castizo": 3, "historia": 3, "barrio": 2}, "no": {"moderno": 3}, "tipos": ["espanola", "copas"]}
+{"q": "quiero que mi madre se sienta una reina", "si": {"elegante": 3, "lujo": 2, "relax": 2}, "no": {"barato": 2, "noche": 1}, "tipos": ["restaurante", "belleza", "pasteleria"]}
+{"q": "a mi padre le flipan las cosas antiguas", "si": {"historia": 3, "castizo": 2, "artesano": 1}, "no": {"moderno": 3}, "tipos": ["museo", "mercado", "relojes"]}
+{"q": "mi hermano vive pegado a la Play", "si": {"friki": 3, "asia": 1}, "no": {"elegante": 2}, "tipos": ["friki", "gadgets"]}
+{"q": "llevo a mi sobrina de seis años y no sé qué hacer con ella", "si": {"ninos": 3, "hacer": 2, "dulce": 1}, "no": {"noche": 3, "coctel": 3}, "tipos": ["experiencia", "parque", "helado"]}
+{"q": "el chaval tiene quince y todo le parece un rollo", "si": {"friki": 2, "moderno": 2, "hacer": 2, "wow": 2}, "no": {"castizo": 2}, "tipos": ["friki", "streetwear", "experiencia"]}
+{"q": "quedada de ex compañeros del cole, veinte años sin vernos", "si": {"grupo": 3, "largo": 2, "tranquilo": 1}, "no": {"musica": 2, "solo": 2}, "tipos": ["restaurante", "copas"]}
+{"q": "despedida de soltera pero sin pollas de plástico", "si": {"grupo": 3, "hacer": 3, "animado": 2}, "no": {"tranquilo": 2}, "tipos": ["experiencia", "copas"]}
+{"q": "quiero pedirle que se case conmigo", "si": {"romantico": 3, "wow": 3, "vistas": 2, "secreto": 1}, "no": {"barrio": 1, "rapido": 2}, "tipos": ["mirador", "restaurante"]}
+{"q": "le toca elegir a mi amiga vegana y yo tengo hambre", "si": {"verde": 3, "contundente": 2, "grupo": 1}, "no": {"carne": 2}, "tipos": ["restaurante"]}
+{"q": "colega, tengo un gusa que no veas", "si": {"contundente": 2, "rapido": 2, "barato": 1}, "no": {"elegante": 2}, "tipos": ["callejera", "hamburguesa", "pizza"]}
+{"q": "desayunar como señores", "si": {"manana": 3, "lujo": 2, "elegante": 2}, "no": {"noche": 3}, "tipos": ["brunch", "pasteleria"]}
+{"q": "se me cierran los ojos, chute de cafeína ya", "si": {"cafe": 3, "rapido": 3}, "no": {"coctel": 2, "largo": 2}, "tipos": ["cafe"]}
+{"q": "tengo la garganta seca, unas cañitas", "si": {"vino": 3, "barrio": 2, "barato": 1}, "no": {"cafe": 1, "dulce": 2}, "tipos": ["copas"]}
+{"q": "quiero brindar con algo del terruño", "si": {"vino": 3, "castizo": 2}, "no": {"coctel": 1}, "tipos": ["copas", "espanola"]}
+{"q": "antojito dulce de media tarde", "si": {"dulce": 3, "rapido": 1}, "no": {"picante": 2, "carne": 2}, "tipos": ["pasteleria", "helado"]}
+{"q": "quiero algo ligerito que mañana me peso", "si": {"verde": 3, "rapido": 1}, "no": {"contundente": 3, "dulce": 2}, "tipos": ["restaurante", "brunch"]}
+{"q": "me apetece sushi", "si": {"asia": 3, "mar": 2}, "no": {"carne": 2}, "tipos": ["asiatico"]}
+{"q": "quiero sopa que me resucite", "si": {"asia": 2, "contundente": 3, "acogedor": 2}, "no": {"dulce": 2}, "tipos": ["asiatico"]}
+{"q": "unas gambitas y a vivir", "si": {"mar": 3, "castizo": 1, "vino": 1}, "no": {"verde": 2}, "tipos": ["espanola", "mercado"]}
+{"q": "chuletón y que se pare el mundo", "si": {"carne": 3, "contundente": 3, "largo": 1}, "no": {"verde": 3}, "tipos": ["restaurante"]}
+{"q": "quiero llorar de lo que pica", "si": {"picante": 3, "aventura": 1}, "no": {}, "tipos": ["asiatico", "callejera"]}
+{"q": "pillar algo de camino, que voy tardísimo", "si": {"rapido": 3, "barrio": 1}, "no": {"largo": 3}, "tipos": ["callejera", "cafe"]}
+{"q": "quiero estirar las piernas sin matarme", "si": {"naturaleza": 3, "tranquilo": 2}, "no": {"techo": 2}, "tipos": ["parque"]}
+{"q": "me apetece adrenalina pura", "si": {"aventura": 3, "wow": 2}, "no": {"relax": 3, "tranquilo": 2}, "tipos": ["experiencia", "montana"]}
+{"q": "llevo semanas encerrado estudiando, sácame de aquí", "si": {"naturaleza": 2, "animado": 2, "hacer": 1}, "no": {"aprender": 2}, "tipos": ["parque", "mirador", "evento"]}
+{"q": "no aguanto el ruido hoy", "si": {"tranquilo": 3, "relax": 2}, "no": {"animado": 3, "musica": 3}, "tipos": ["parque", "libros", "cafe"]}
+{"q": "quiero gente, bullicio, vida", "si": {"animado": 3, "barrio": 1}, "no": {"tranquilo": 3, "secreto": 2}, "tipos": ["mercado", "copas"]}
+{"q": "necesito sentirme guapa", "si": {"moda": 3, "relax": 1}, "no": {"friki": 1}, "tipos": ["belleza", "ropa", "perfume"]}
+{"q": "cambio de look radical", "si": {"moda": 3, "moderno": 2, "alternativo": 2}, "no": {"castizo": 1}, "tipos": ["belleza", "ropa", "vintage"]}
+{"q": "me he quedado sin qué ponerme para una boda", "si": {"moda": 3, "elegante": 3}, "no": {"alternativo": 1, "friki": 2}, "tipos": ["ropa", "zapatos", "joyas"]}
+{"q": "se me han roto las deportivas", "si": {"moda": 3, "rapido": 1}, "no": {"lujo": 1}, "tipos": ["zapatos", "streetwear"]}
+{"q": "quiero un capricho que me dure toda la vida", "si": {"lujo": 3, "artesano": 2, "moda": 1}, "no": {"barato": 2}, "tipos": ["relojes", "joyas"]}
+{"q": "al abuelo se le ha parado el reloj y quiero darle otro", "si": {"regalo": 3, "historia": 1, "elegante": 2}, "no": {"friki": 2}, "tipos": ["relojes"]}
+{"q": "un anillo para pedirle salir en serio", "si": {"regalo": 3, "romantico": 2, "artesano": 2}, "no": {"friki": 1}, "tipos": ["joyas"]}
+{"q": "amigo invisible, máximo diez pavos", "si": {"regalo": 3, "barato": 3, "raro": 1}, "no": {"lujo": 3}, "tipos": ["regalos", "mercado", "libros"]}
+{"q": "es su cumple esta tarde y se me ha olvidado por completo", "si": {"regalo": 3, "rapido": 3}, "no": {"largo": 2}, "tipos": ["regalos", "libros", "perfume"]}
+{"q": "busco algo para mi cuñado el sibarita", "si": {"regalo": 3, "lujo": 2, "vino": 2}, "no": {"barato": 2}, "tipos": ["regalos", "mercado"]}
+{"q": "quiero perderme entre estanterías", "si": {"arte": 2, "tranquilo": 2, "largo": 2, "solo": 2}, "no": {"animado": 2}, "tipos": ["libros"]}
+{"q": "quiero cacharrear con juguetitos tecnológicos", "si": {"friki": 2, "moderno": 3}, "no": {"castizo": 2}, "tipos": ["gadgets"]}
+{"q": "ando coleccionando figuritas y necesito mi dosis", "si": {"friki": 3, "coleccion": 3}, "no": {"elegante": 1}, "tipos": ["friki"]}
+{"q": "quiero fotos que den envidia", "si": {"bonito": 3, "vistas": 2, "wow": 2}, "no": {}, "tipos": ["fotos", "mirador"]}
+{"q": "algo para subir a stories que no tenga todo el mundo", "si": {"bonito": 3, "raro": 3}, "no": {"primera": 2}, "tipos": ["fotos", "secreto", "experiencia"]}
+{"q": "quiero cosas que no sabía ni que existían", "si": {"raro": 3, "secreto": 2, "aprender": 1}, "no": {"primera": 2}, "tipos": ["secreto", "museo"]}
+{"q": "un sitio de esos que tienes que saber para entrar", "si": {"secreto": 3, "raro": 2, "noche": 1}, "no": {"primera": 3}, "tipos": ["secreto", "copas"]}
+{"q": "quiero algo bonito y callado para leer mi novela", "si": {"solo": 3, "tranquilo": 3, "bonito": 2, "largo": 2}, "no": {"animado": 3, "musica": 2}, "tipos": ["cafe", "parque"]}
+{"q": "tengo que currar con el portátil y en casa me aburro", "si": {"cafe": 3, "largo": 3, "tranquilo": 2, "solo": 2}, "no": {"noche": 2, "animado": 2}, "tipos": ["cafe"]}
+{"q": "quiero arreglar el mundo con los colegas hasta las tantas", "si": {"grupo": 3, "largo": 3, "noche": 2, "vino": 1}, "no": {"rapido": 3, "manana": 2}, "tipos": ["copas"]}
+{"q": "ganas de escuchar algo en directo", "si": {"musica": 3, "noche": 2}, "no": {"tranquilo": 1}, "tipos": ["evento", "copas"]}
+{"q": "esta noche no quiero dormir", "si": {"noche": 3, "animado": 2}, "no": {"relax": 2, "manana": 3}, "tipos": ["copas", "evento"]}
+{"q": "he madrugado sin querer y está todo cerrado, qué hago", "si": {"manana": 3, "naturaleza": 1}, "no": {"noche": 3}, "tipos": ["cafe", "parque", "mercado"]}
+{"q": "domingo perezoso total", "si": {"largo": 2, "relax": 2, "manana": 2}, "no": {"aventura": 3, "rapido": 1}, "tipos": ["brunch", "cafe", "parque"]}
+{"q": "viernes por fin, cañas ya", "si": {"vino": 3, "animado": 3, "grupo": 2}, "no": {"tranquilo": 2, "manana": 2}, "tipos": ["copas"]}
+{"q": "mi madre viene de Cuenca y quiere ver lo más bonito", "si": {"primera": 3, "bonito": 3, "historia": 1}, "no": {"alternativo": 2}, "tipos": ["museo", "mirador", "parque"]}
+{"q": "tengo visita guiri y quiero quedar como un experto", "si": {"primera": 2, "castizo": 3, "historia": 2}, "no": {"moderno": 1}, "tipos": ["espanola", "mercado", "museo"]}
+{"q": "unos amigos de Japón quieren ver el Madrid de verdad", "si": {"castizo": 3, "barrio": 2, "historia": 2}, "no": {"asia": 3}, "tipos": ["espanola", "mercado", "copas"]}
+{"q": "llevo aquí toda la vida y ya lo he visto todo", "si": {"raro": 3, "secreto": 3}, "no": {"primera": 3}, "tipos": ["secreto", "experiencia"]}
+{"q": "nos acabamos de mudar y queremos conocer el barrio", "si": {"barrio": 3, "acogedor": 1}, "no": {"primera": 2, "lujo": 1}, "tipos": ["cafe", "mercado", "copas"]}
+{"q": "soy nuevo en la ciudad y no conozco ni al tato", "si": {"solo": 2, "hacer": 3, "animado": 2, "grupo": 1}, "no": {"romantico": 3}, "tipos": ["experiencia", "evento"]}
+{"q": "quiero hacer amigos", "si": {"hacer": 3, "animado": 2, "solo": 2}, "no": {"romantico": 2, "secreto": 1}, "tipos": ["evento", "experiencia", "centro"]}
+{"q": "como sola y no quiero que me miren raro", "si": {"solo": 3, "acogedor": 2, "rapido": 1}, "no": {"grupo": 3, "romantico": 3}, "tipos": ["restaurante", "asiatico", "cafe"]}
+{"q": "tarde de chicas", "si": {"grupo": 3, "bonito": 2, "dulce": 1}, "no": {"carne": 1}, "tipos": ["brunch", "belleza", "ropa"]}
+{"q": "noche de tíos, algo con fundamento", "si": {"grupo": 3, "contundente": 2, "vino": 2}, "no": {"romantico": 3, "verde": 1}, "tipos": ["hamburguesa", "copas"]}
+{"q": "plan de padre e hija de dieciocho", "si": {"bonito": 1, "hacer": 2, "moderno": 1}, "no": {"noche": 2, "coctel": 2}, "tipos": ["museo", "experiencia", "ropa"]}
+{"q": "mi niño está obsesionado con los dinosaurios", "si": {"ninos": 3, "aprender": 3}, "no": {"noche": 3}, "tipos": ["museo"]}
+{"q": "los críos están insoportables y necesito que se cansen", "si": {"ninos": 3, "naturaleza": 2, "aventura": 2}, "no": {"tranquilo": 2, "elegante": 2}, "tipos": ["parque", "experiencia"]}
+{"q": "mi perrita también quiere salir a tomar algo", "si": {"naturaleza": 2, "barrio": 2, "tranquilo": 1}, "no": {"elegante": 2, "techo": 1}, "tipos": ["copas", "cafe", "parque"]}
+{"q": "a mi gato no lo puedo llevar, pero quiero mimitos", "si": {"raro": 2, "acogedor": 3}, "no": {"aventura": 2}, "tipos": ["cafe"]}
+{"q": "mi pareja y yo llevamos meses sin una noche para nosotros", "si": {"romantico": 3, "noche": 2, "largo": 2}, "no": {"ninos": 3, "grupo": 2}, "tipos": ["restaurante", "copas"]}
+{"q": "queremos celebrar el primer sueldo", "si": {"animado": 2, "lujo": 1, "wow": 1}, "no": {"barato": 1}, "tipos": ["restaurante", "copas"]}
+{"q": "por fin he firmado la hipoteca, pobre pero feliz", "si": {"barato": 2, "animado": 2, "barrio": 1}, "no": {"lujo": 3}, "tipos": ["copas", "callejera"]}
+{"q": "me jubilo el viernes y quiero invitar a los de la oficina", "si": {"grupo": 3, "elegante": 2, "largo": 1}, "no": {"alternativo": 2, "barato": 1}, "tipos": ["restaurante"]}
+{"q": "ha nacido mi sobrino, quiero llevarles algo", "si": {"regalo": 3, "bonito": 2, "dulce": 1}, "no": {"friki": 1, "vino": 1}, "tipos": ["pasteleria", "regalos"]}
+{"q": "quiero disculparme con un detalle sin parecer pelota", "si": {"regalo": 3, "dulce": 2, "artesano": 2}, "no": {"lujo": 2}, "tipos": ["pasteleria", "regalos"]}
+{"q": "el profe de mi hija se merece algo", "si": {"regalo": 2, "artesano": 2, "barato": 1}, "no": {"lujo": 2}, "tipos": ["regalos", "libros", "pasteleria"]}
+{"q": "estoy nerviosísima, mañana tengo entrevista", "si": {"relax": 3, "tranquilo": 2}, "no": {"animado": 2, "coctel": 2}, "tipos": ["parque", "belleza"]}
+{"q": "mañana entrevisto y no tengo camisa decente", "si": {"moda": 3, "elegante": 2, "rapido": 1}, "no": {"alternativo": 2}, "tipos": ["ropa"]}
+{"q": "me siento vieja, quiero hacer algo de jovencitas", "si": {"moderno": 3, "animado": 2, "hacer": 1}, "no": {"castizo": 3}, "tipos": ["matcha", "streetwear", "evento"]}
+{"q": "me siento desfasado, ponme al día", "si": {"moderno": 3, "aprender": 1}, "no": {"castizo": 2, "historia": 2}, "tipos": ["centro", "matcha", "evento"]}
+{"q": "nostalgia de los noventa", "si": {"friki": 2, "alternativo": 2, "historia": 1}, "no": {"moderno": 2}, "tipos": ["vintage", "friki"]}
+{"q": "quiero rebuscar trapos con historia", "si": {"moda": 3, "barato": 2, "alternativo": 2, "historia": 1}, "no": {"lujo": 2}, "tipos": ["vintage", "mercado"]}
+{"q": "paso de cadenas, quiero cosas hechas por alguien", "si": {"artesano": 3, "barrio": 2}, "no": {"moderno": 1}, "tipos": ["regalos", "joyas", "ropa"]}
+{"q": "me apetece mancharme de barro o de pintura", "si": {"hacer": 3, "artesano": 3, "arte": 2}, "no": {}, "tipos": ["experiencia"]}
+{"q": "quiero crear algo y llevármelo puesto", "si": {"hacer": 3, "artesano": 3, "moda": 2}, "no": {}, "tipos": ["experiencia", "joyas"]}
+{"q": "necesito inspiración, estoy bloqueadísimo", "si": {"arte": 3, "bonito": 2, "tranquilo": 1}, "no": {"animado": 1}, "tipos": ["museo", "centro", "libros"]}
+{"q": "tengo el alma pidiendo cuadros", "si": {"arte": 3, "tranquilo": 2}, "no": {"animado": 2}, "tipos": ["museo"]}
+{"q": "algo cultureta pero sin colas", "si": {"arte": 3, "secreto": 2}, "no": {"primera": 3}, "tipos": ["museo", "centro"]}
+{"q": "quiero empollarme la historia de esta ciudad", "si": {"historia": 3, "aprender": 3}, "no": {"moderno": 2}, "tipos": ["museo", "experiencia"]}
+{"q": "cuéntame dónde pasó algo gordo", "si": {"historia": 3, "aprender": 2, "raro": 2}, "no": {}, "tipos": ["secreto", "experiencia", "museo"]}
+{"q": "quiero pasar un poquito de miedo", "si": {"raro": 3, "aventura": 2, "noche": 2}, "no": {"ninos": 1, "relax": 2}, "tipos": ["experiencia"]}
+{"q": "ganas de competir y picarme con alguien", "si": {"hacer": 3, "grupo": 2, "animado": 2}, "no": {"relax": 2}, "tipos": ["experiencia"]}
+{"q": "algo para romper el hielo en el equipo", "si": {"grupo": 3, "hacer": 3, "animado": 1}, "no": {"romantico": 3}, "tipos": ["experiencia"]}
+{"q": "que no sea beber, que mi amigo no bebe", "si": {"hacer": 2, "animado": 1}, "no": {"coctel": 3, "vino": 3}, "tipos": ["experiencia", "cafe", "museo"]}
+{"q": "estoy embarazada y me apetece algo rico y sentada", "si": {"tranquilo": 3, "dulce": 2, "acogedor": 2}, "no": {"vino": 3, "coctel": 3, "aventura": 3}, "tipos": ["pasteleria", "cafe", "helado"]}
+{"q": "no puedo con mi espalda", "si": {"relax": 3, "tranquilo": 2}, "no": {"aventura": 3}, "tipos": ["belleza"]}
+{"q": "quiero que me toquen la cabeza y no pensar", "si": {"relax": 3, "solo": 2}, "no": {"animado": 2}, "tipos": ["belleza"]}
+{"q": "tengo las uñas hechas un cristo", "si": {"moda": 2, "relax": 2, "rapido": 1}, "no": {"aventura": 3}, "tipos": ["belleza"]}
+{"q": "necesito un corte de pelo antes de la cena", "si": {"moda": 2, "rapido": 2}, "no": {"largo": 2}, "tipos": ["belleza"]}
+{"q": "estoy tiritando, dame cuchara", "si": {"contundente": 3, "acogedor": 3, "castizo": 1}, "no": {"dulce": 1, "aventura": 2}, "tipos": ["espanola", "asiatico"]}
+{"q": "sudando la gota gorda, algo fresquito ya", "si": {"rapido": 2, "dulce": 2, "techo": 1}, "no": {"contundente": 3, "picante": 2}, "tipos": ["helado", "matcha", "cafe"]}
+{"q": "con esta ola de calor no quiero pisar el asfalto a mediodía", "si": {"techo": 3, "largo": 2}, "no": {"naturaleza": 2, "vistas": 2}, "tipos": ["museo", "centro"]}
+{"q": "primer día de primavera", "si": {"naturaleza": 3, "bonito": 2}, "no": {"techo": 3}, "tipos": ["parque", "mirador"]}
+{"q": "tarde de viento y hojas, me siento poética", "si": {"bonito": 2, "tranquilo": 2, "arte": 2, "solo": 1}, "no": {"animado": 2}, "tipos": ["libros", "cafe", "parque"]}
+{"q": "está nevando en Madrid, no me lo creo", "si": {"bonito": 3, "vistas": 2, "acogedor": 2}, "no": {}, "tipos": ["mirador", "parque", "cafe"]}
+{"q": "noche de verano, se está de lujo fuera", "si": {"noche": 3, "vistas": 2, "naturaleza": 1}, "no": {"techo": 3}, "tipos": ["copas", "mirador"]}
+{"q": "ver la ciudad desde las alturas", "si": {"vistas": 3, "wow": 1}, "no": {"secreto": 1}, "tipos": ["mirador"]}
+{"q": "quiero ver ponerse el sol sin pagar un euro", "si": {"vistas": 3, "barato": 3, "naturaleza": 1}, "no": {"lujo": 3, "techo": 3}, "tipos": ["parque", "mirador"]}
+{"q": "besarnos con vistas", "si": {"romantico": 3, "vistas": 3, "secreto": 1}, "no": {"ninos": 2, "animado": 1}, "tipos": ["mirador"]}
+{"q": "quiero algo de película", "si": {"bonito": 3, "wow": 2, "romantico": 1}, "no": {}, "tipos": ["mirador", "secreto", "fotos"]}
+{"q": "tengo el día tonto y quiero comprar chorradas", "si": {"raro": 2, "barato": 2, "regalo": 1}, "no": {"lujo": 2}, "tipos": ["regalos", "friki", "mercado"]}
+{"q": "me he levantado con ganas de fundirme la paga extra", "si": {"lujo": 3, "moda": 2}, "no": {"barato": 3}, "tipos": ["ropa", "joyas", "relojes"]}
+{"q": "estoy a dos velas hasta fin de mes", "si": {"barato": 3, "barrio": 1}, "no": {"lujo": 3}, "tipos": ["parque", "museo", "callejera"]}
+{"q": "gratis y entretenido, por favor", "si": {"barato": 3, "largo": 1}, "no": {"lujo": 3}, "tipos": ["museo", "parque", "centro"]}
+{"q": "con poco dinero quiero parecer espléndido", "si": {"barato": 3, "elegante": 2, "bonito": 2}, "no": {"lujo": 2}, "tipos": ["cafe", "pasteleria", "mirador"]}
+{"q": "pago yo y somos muchos, no me arruinéis", "si": {"grupo": 3, "barato": 3}, "no": {"lujo": 3}, "tipos": ["callejera", "pizza", "copas"]}
+{"q": "quiero comer de pie, probar de todo un poco", "si": {"animado": 2, "castizo": 1, "rapido": 1}, "no": {"elegante": 2}, "tipos": ["mercado", "callejera"]}
+{"q": "picoteo y cotilleo", "si": {"vino": 2, "tranquilo": 1, "largo": 2}, "no": {"rapido": 2}, "tipos": ["copas"]}
+{"q": "quiero algo que solo vendan ahora y luego desaparece", "si": {"coleccion": 3, "moderno": 2}, "no": {"castizo": 2}, "tipos": ["streetwear", "evento"]}
+{"q": "colecciono perfumes raritos", "si": {"coleccion": 3, "raro": 2, "artesano": 1}, "no": {}, "tipos": ["perfume"]}
+{"q": "quiero oler distinto a mis compañeras", "si": {"artesano": 2, "raro": 2, "lujo": 1}, "no": {}, "tipos": ["perfume"]}
+{"q": "llevo un bolso que da pena", "si": {"moda": 3, "artesano": 1}, "no": {"friki": 1}, "tipos": ["bolsas"]}
+{"q": "necesito mochila para el día a día que no sea fea", "si": {"moda": 2, "moderno": 1}, "no": {"lujo": 1}, "tipos": ["bolsas"]}
+{"q": "ni idea de qué quiero, algo chulo", "si": {"bonito": 2, "wow": 2, "raro": 1}, "no": {}, "tipos": ["experiencia", "mirador"]}
+{"q": "lo que sea menos quedarme en el sofá", "si": {"hacer": 2, "animado": 2}, "no": {"relax": 2}, "tipos": ["evento", "experiencia"]}
+{"q": "quiero sentirme turista en mi propia ciudad", "si": {"primera": 3, "historia": 2}, "no": {"barrio": 2}, "tipos": ["museo", "mirador", "mercado"]}
+{"q": "ponme donde vaya la gente de aquí", "si": {"barrio": 3, "castizo": 2}, "no": {"primera": 3, "lujo": 1}, "tipos": ["copas", "espanola"]}
+{"q": "antes era mi sitio favorito cerró y estoy huérfano de bar", "si": {"barrio": 3, "acogedor": 3, "castizo": 1}, "no": {"moderno": 1}, "tipos": ["copas"]}
+{"q": "quiero que el camarero me llame por mi nombre", "si": {"barrio": 3, "acogedor": 3}, "no": {"lujo": 2}, "tipos": ["copas", "cafe"]}
+{"q": "algo chiquitín y mono", "si": {"acogedor": 3, "bonito": 3}, "no": {"animado": 2}, "tipos": ["cafe", "pasteleria"]}
+{"q": "donde se pueda susurrar", "si": {"tranquilo": 3, "romantico": 1}, "no": {"animado": 3, "musica": 3}, "tipos": ["cafe", "libros"]}
+{"q": "donde pueda gritar sin que pase nada", "si": {"animado": 3, "grupo": 2}, "no": {"tranquilo": 3, "elegante": 2}, "tipos": ["copas", "experiencia"]}
+{"q": "quiero sentirme en una peli de anime", "si": {"friki": 3, "asia": 3, "raro": 1}, "no": {"castizo": 3}, "tipos": ["friki", "asiatico"]}
+{"q": "tengo mono de Corea", "si": {"asia": 3, "moderno": 1}, "no": {"castizo": 2}, "tipos": ["asiatico"]}
+{"q": "algo verde pero de comer no, de árboles", "si": {"naturaleza": 3, "tranquilo": 1}, "no": {"verde": 1, "techo": 2}, "tipos": ["parque"]}
+{"q": "domingo de monte y bocata", "si": {"naturaleza": 3, "aventura": 2, "largo": 2}, "no": {"techo": 3}, "tipos": ["montana"]}
+{"q": "quiero huir de la ciudad sin coche", "si": {"naturaleza": 3, "aventura": 1, "largo": 2}, "no": {"techo": 2, "animado": 1}, "tipos": ["montana"]}
+{"q": "uff, menuda semanita, merezco un premio", "si": {"lujo": 2, "dulce": 2, "relax": 2}, "no": {"aventura": 2}, "tipos": ["pasteleria", "belleza", "restaurante"]}
+{"q": "estoy rayado y necesito airearme", "si": {"naturaleza": 3, "tranquilo": 2, "solo": 1}, "no": {"animado": 2}, "tipos": ["parque"]}
+{"q": "me como las paredes en casa", "si": {"animado": 2, "hacer": 1, "naturaleza": 1}, "no": {"relax": 2}, "tipos": ["mercado", "evento", "parque"]}
+{"q": "tengo ansiedad y las multitudes me matan", "si": {"tranquilo": 3, "solo": 2, "naturaleza": 1}, "no": {"animado": 3, "primera": 2}, "tipos": ["parque", "libros"]}
+{"q": "estoy de subidón, que no decaiga", "si": {"animado": 3, "musica": 2, "noche": 1}, "no": {"tranquilo": 3}, "tipos": ["copas", "evento"]}
+{"q": "hoy me siento invencible", "si": {"aventura": 3, "wow": 1}, "no": {"relax": 3}, "tipos": ["experiencia", "montana"]}
+{"q": "ando melancólica, algo con solera", "si": {"historia": 3, "acogedor": 2, "tranquilo": 2}, "no": {"moderno": 2, "animado": 2}, "tipos": ["cafe", "copas"]}
+{"q": "me apetece llorar a gusto con una peli", "si": {"arte": 3, "solo": 2, "techo": 2}, "no": {"animado": 2}, "tipos": ["centro", "evento"]}
+{"q": "estoy de morros, no me hables y dame azúcar", "si": {"dulce": 3, "solo": 2, "rapido": 1}, "no": {"hacer": 2}, "tipos": ["pasteleria", "helado"]}
+{"q": "tengo un cabreo que necesito romper algo", "si": {"aventura": 3, "hacer": 3}, "no": {"relax": 2, "elegante": 2}, "tipos": ["experiencia"]}
+{"q": "qué pereza todo, algo facilito", "si": {"relax": 2, "barrio": 2, "acogedor": 2}, "no": {"aventura": 3, "hacer": 2}, "tipos": ["cafe", "copas"]}
+{"q": "quiero ilusionarme como un crío", "si": {"wow": 3, "raro": 2, "ninos": 1}, "no": {}, "tipos": ["experiencia", "evento"]}
+{"q": "necesito calma después de la comida familiar", "si": {"tranquilo": 3, "solo": 2, "relax": 2}, "no": {"grupo": 2, "animado": 3}, "tipos": ["parque", "cafe"]}
+{"q": "llevo gafas empañadas y los pies mojados, rescátame", "si": {"techo": 3, "acogedor": 3}, "no": {"naturaleza": 3}, "tipos": ["cafe"]}
+{"q": "después del gimnasio tengo un boquete en el estómago", "si": {"contundente": 3, "verde": 1, "carne": 1}, "no": {"dulce": 1}, "tipos": ["restaurante", "brunch"]}
+{"q": "salimos del curro a las once y queremos cenar", "si": {"noche": 3, "contundente": 1, "animado": 1}, "no": {"manana": 3}, "tipos": ["callejera", "hamburguesa", "pizza"]}
+{"q": "son las tres de la mañana y tengo hambre", "si": {"noche": 3, "rapido": 3, "barato": 1}, "no": {"manana": 2, "largo": 1}, "tipos": ["callejera"]}
+{"q": "quedamos prontito, antes del cole", "si": {"manana": 3, "rapido": 2, "barato": 1}, "no": {"noche": 3}, "tipos": ["cafe", "pasteleria"]}
+{"q": "el vermú de antes de comer", "si": {"vino": 3, "castizo": 3, "manana": 2}, "no": {"coctel": 1, "noche": 2}, "tipos": ["copas"]}
+{"q": "sobremesa eterna", "si": {"largo": 3, "tranquilo": 2, "grupo": 1}, "no": {"rapido": 3}, "tipos": ["restaurante", "cafe"]}
+{"q": "la última y a casa", "si": {"noche": 3, "rapido": 2, "barrio": 1}, "no": {"manana": 2, "largo": 2}, "tipos": ["copas"]}
+{"q": "hueco de media hora entre reuniones", "si": {"rapido": 3, "tranquilo": 1}, "no": {"largo": 3}, "tipos": ["cafe"]}
+{"q": "mi vuelo se ha retrasado y tengo toda la tarde", "si": {"primera": 3, "largo": 2}, "no": {"barrio": 1}, "tipos": ["museo", "mirador", "mercado"]}
+{"q": "solo estoy un día en Madrid, lo gordo", "si": {"primera": 3, "wow": 2, "historia": 1}, "no": {"secreto": 2, "barrio": 2}, "tipos": ["museo", "mirador", "mercado", "parque"]}
+{"q": "tres días con mi novio en la capital y queremos algo especial", "si": {"romantico": 3, "primera": 2, "bonito": 2}, "no": {"ninos": 1}, "tipos": ["mirador", "restaurante", "parque"]}
+{"q": "viene mi ahijado friki de Sevilla", "si": {"friki": 3, "coleccion": 1}, "no": {"elegante": 2}, "tipos": ["friki", "gadgets"]}
+{"q": "mi tía quiere abanicos y cosas de Madrid de antes", "si": {"castizo": 3, "regalo": 3, "artesano": 3}, "no": {"moderno": 3}, "tipos": ["regalos"]}
+{"q": "quiero un recuerdo de Madrid que no sea un imán", "si": {"regalo": 3, "artesano": 3, "castizo": 2}, "no": {"barato": 1}, "tipos": ["regalos", "mercado"]}
+{"q": "souvenirs no, algo de aquí que se coma", "si": {"regalo": 3, "castizo": 3, "dulce": 2}, "no": {"asia": 2}, "tipos": ["pasteleria", "mercado"]}
+{"q": "mi prima se casa y quiere probarse joyitas", "si": {"moda": 2, "regalo": 1, "artesano": 2}, "no": {"friki": 2}, "tipos": ["joyas"]}
+{"q": "estrenar algo que me haga sentir caro", "si": {"moda": 3, "lujo": 3}, "no": {"barato": 2}, "tipos": ["ropa", "relojes", "perfume"]}
+{"q": "voy de fiesta y quiero ir rompedora", "si": {"moda": 3, "moderno": 2, "alternativo": 2}, "no": {"elegante": 1}, "tipos": ["vintage", "ropa", "streetwear"]}
+{"q": "me piro a la sierra y no tengo ni botas", "si": {"moda": 1, "aventura": 2, "naturaleza": 2}, "no": {"lujo": 1}, "tipos": ["zapatos", "montana"]}
+{"q": "quiero algo para la casa, que está muy sosa", "si": {"bonito": 3, "artesano": 2, "regalo": 1}, "no": {"friki": 1}, "tipos": ["regalos", "mercado", "vintage"]}
+{"q": "domingo de chamarileros", "si": {"barato": 2, "historia": 2, "animado": 2, "manana": 2}, "no": {"lujo": 2}, "tipos": ["mercado", "vintage"]}
+{"q": "quiero regatear", "si": {"barato": 2, "animado": 2, "castizo": 1}, "no": {"lujo": 3, "elegante": 2}, "tipos": ["mercado"]}
+{"q": "quiero tocar cacharros antes de comprarlos", "si": {"moderno": 2, "friki": 2, "hacer": 1}, "no": {}, "tipos": ["gadgets"]}
+{"q": "algo para el que siempre está jugando a juegos de mesa", "si": {"regalo": 3, "friki": 3, "grupo": 1}, "no": {"moda": 2}, "tipos": ["friki"]}
+{"q": "una partidita con desconocidos", "si": {"friki": 3, "hacer": 2, "grupo": 2, "solo": 1}, "no": {"romantico": 2}, "tipos": ["friki", "evento"]}
+{"q": "tengo una cita con un friki de manual", "si": {"friki": 3, "romantico": 2, "asia": 1}, "no": {"elegante": 2}, "tipos": ["friki", "asiatico", "experiencia"]}
+{"q": "ella es muy de arte y yo muy de comer", "si": {"arte": 3, "contundente": 1, "romantico": 2}, "no": {}, "tipos": ["museo", "restaurante", "centro"]}
+{"q": "mi novio odia los museos y yo las discotecas", "si": {"romantico": 2, "tranquilo": 1, "hacer": 2}, "no": {"musica": 2, "arte": 2}, "tipos": ["experiencia", "parque", "copas"]}
+{"q": "planazo para tres que no se ponen de acuerdo", "si": {"grupo": 3, "animado": 1}, "no": {"solo": 2}, "tipos": ["mercado", "centro"]}
+{"q": "cita doble, que no haya silencios", "si": {"grupo": 2, "animado": 2, "hacer": 2}, "no": {"tranquilo": 1}, "tipos": ["experiencia", "copas"]}
+{"q": "quiero conquistarle por el estómago", "si": {"romantico": 3, "contundente": 1, "wow": 2}, "no": {"rapido": 2}, "tipos": ["restaurante"]}
+{"q": "volvemos a intentarlo, algo sin presión", "si": {"tranquilo": 3, "romantico": 1, "acogedor": 2}, "no": {"lujo": 2, "animado": 1}, "tipos": ["cafe", "parque"]}
+{"q": "reconciliación con mi mejor amigo después de la bronca", "si": {"tranquilo": 2, "acogedor": 2, "vino": 1, "largo": 2}, "no": {"musica": 3, "animado": 2}, "tipos": ["copas", "restaurante"]}
+{"q": "tengo que cortar con alguien, sitio discreto", "si": {"tranquilo": 3, "rapido": 2, "secreto": 1}, "no": {"romantico": 3, "animado": 2}, "tipos": ["cafe"]}
+{"q": "quiero contarle a mi madre que dejo la carrera", "si": {"tranquilo": 3, "acogedor": 2, "dulce": 1}, "no": {"animado": 3}, "tipos": ["cafe", "pasteleria"]}
+{"q": "vamos a decirles a los abuelos que van a ser bisabuelos", "si": {"tranquilo": 2, "bonito": 2, "elegante": 1, "acogedor": 2}, "no": {"animado": 2, "noche": 2}, "tipos": ["restaurante", "pasteleria"]}
+{"q": "merienda de yayas", "si": {"dulce": 3, "castizo": 2, "tranquilo": 2}, "no": {"noche": 2, "moderno": 2}, "tipos": ["pasteleria", "cafe"]}
+{"q": "quiero mimar a mi padre que está pachucho", "si": {"tranquilo": 2, "acogedor": 2, "regalo": 1}, "no": {"animado": 2, "aventura": 3}, "tipos": ["pasteleria", "libros"]}
+{"q": "salgo del hospital de ver a alguien y necesito un respiro", "si": {"tranquilo": 3, "solo": 2, "naturaleza": 1}, "no": {"animado": 3}, "tipos": ["parque", "cafe"]}
+{"q": "necesito un rato de silencio y bancos con sombra", "si": {"naturaleza": 3, "tranquilo": 3}, "no": {"techo": 2}, "tipos": ["parque"]}
+{"q": "tirarme en el césped a no hacer ni el huevo", "si": {"naturaleza": 3, "relax": 3, "barato": 2}, "no": {"techo": 3, "hacer": 2}, "tipos": ["parque"]}
+{"q": "quiero ver agua, me relaja", "si": {"naturaleza": 3, "relax": 2, "tranquilo": 2}, "no": {"techo": 1}, "tipos": ["parque", "belleza"]}
+{"q": "ver bichos con los peques", "si": {"ninos": 3, "naturaleza": 3}, "no": {"noche": 2}, "tipos": ["parque", "experiencia"]}
+{"q": "cumple infantil sin parque de bolas", "si": {"ninos": 3, "hacer": 3, "grupo": 2}, "no": {"coctel": 3}, "tipos": ["experiencia"]}
+{"q": "mi hijo quiere cocinar de mayor", "si": {"ninos": 3, "hacer": 3, "aprender": 2}, "no": {}, "tipos": ["experiencia"]}
+{"q": "apuntarme a algo para aprender a hacer ramen", "si": {"hacer": 3, "asia": 3, "aprender": 3}, "no": {}, "tipos": ["experiencia"]}
+{"q": "regalar una tarde inolvidable en vez de un trasto", "si": {"regalo": 3, "hacer": 3, "wow": 2}, "no": {}, "tipos": ["experiencia"]}
+{"q": "estamos hartos de cenar y ya, queremos jugar", "si": {"hacer": 3, "animado": 2, "grupo": 2}, "no": {"largo": 1, "tranquilo": 2}, "tipos": ["experiencia"]}
+{"q": "salir de la zona de confort", "si": {"raro": 3, "hacer": 3, "aventura": 2}, "no": {"relax": 2}, "tipos": ["experiencia", "evento"]}
+{"q": "qué hay este finde que no sea lo de siempre", "si": {"raro": 3, "moderno": 2}, "no": {"primera": 2}, "tipos": ["evento"]}
+{"q": "quiero ir a algo con cola y hype", "si": {"moderno": 3, "animado": 2, "coleccion": 1}, "no": {"secreto": 3, "tranquilo": 2}, "tipos": ["evento", "streetwear", "matcha"]}
+{"q": "lo que está petando en TikTok", "si": {"moderno": 3, "bonito": 2, "animado": 1}, "no": {"castizo": 2}, "tipos": ["matcha", "pasteleria", "evento"]}
+{"q": "paso del postureo", "si": {"barrio": 3, "castizo": 2, "barato": 1}, "no": {"moderno": 2, "lujo": 2, "elegante": 1}, "tipos": ["copas", "espanola"]}
+{"q": "postureo máximo, sin vergüenza", "si": {"bonito": 3, "moderno": 3, "lujo": 1}, "no": {"barrio": 2, "castizo": 1}, "tipos": ["brunch", "fotos", "matcha"]}
+{"q": "quiero sentirme en Tokio", "si": {"asia": 3, "moderno": 2, "raro": 1}, "no": {"castizo": 3}, "tipos": ["asiatico", "friki", "matcha"]}
+{"q": "morriña de Italia", "si": {"contundente": 2, "acogedor": 2, "romantico": 1}, "no": {"asia": 2}, "tipos": ["pizza", "helado"]}
+{"q": "me apetece algo mexicano que pique", "si": {"picante": 3, "animado": 1}, "no": {}, "tipos": ["restaurante", "callejera"]}
+{"q": "quiero mojar pan", "si": {"contundente": 3, "castizo": 2, "acogedor": 1}, "no": {"dulce": 2}, "tipos": ["espanola"]}
+{"q": "comida de abuela", "si": {"contundente": 3, "acogedor": 3, "castizo": 3}, "no": {"moderno": 2, "asia": 1}, "tipos": ["espanola"]}
+{"q": "chuche, bollo, lo que sea con azúcar", "si": {"dulce": 3, "rapido": 2}, "no": {"carne": 2}, "tipos": ["pasteleria"]}
+{"q": "quiero probar un bicho raro o algo así de exótico", "si": {"raro": 3, "aprender": 1}, "no": {"castizo": 2}, "tipos": ["asiatico", "mercado", "experiencia"]}
+{"q": "no me apetece nada caliente", "si": {"rapido": 1, "verde": 1, "mar": 1}, "no": {"contundente": 2}, "tipos": ["helado", "cafe"]}
+{"q": "tía, estoy depre, sácame a ver cosas bonitas", "si": {"bonito": 3, "arte": 2, "tranquilo": 2}, "no": {"animado": 2}, "tipos": ["museo", "parque"]}
+{"q": "bro, finde sin un chavo, ideas", "si": {"barato": 3, "grupo": 2}, "no": {"lujo": 3}, "tipos": ["parque", "centro", "callejera"]}
+{"q": "buenas, querría un lugar distinguido para agasajar a unos socios", "si": {"elegante": 3, "lujo": 3, "tranquilo": 2}, "no": {"barato": 3, "ninos": 2, "alternativo": 2}, "tipos": ["restaurante"]}
+{"q": "disculpe, busco un sitio apacible para dos personas mayores", "si": {"tranquilo": 3, "elegante": 1, "castizo": 2}, "no": {"animado": 3, "musica": 2}, "tipos": ["cafe", "pasteleria"]}
+{"q": "pls algo guapo pa hoy noche", "si": {"noche": 3, "bonito": 2, "animado": 2}, "no": {"manana": 3}, "tipos": ["copas", "mirador", "evento"]}
+{"q": "qué rollazo de tarde", "si": {"animado": 2, "hacer": 2}, "no": {"relax": 2}, "tipos": ["experiencia", "evento"]}
+{"q": "kiero sorprender a mi xico x su cumple", "si": {"wow": 3, "romantico": 3, "regalo": 1}, "no": {"ninos": 2}, "tipos": ["experiencia", "restaurante", "mirador"]}
+{"q": "finde de curas: sofá no, pero casi", "si": {"relax": 3, "acogedor": 2, "largo": 2}, "no": {"aventura": 3}, "tipos": ["belleza", "cafe"]}
+{"q": "necesito mimos, manta y algo caliente", "si": {"acogedor": 3, "techo": 3, "cafe": 1}, "no": {"animado": 2, "aventura": 3}, "tipos": ["cafe"]}
+{"q": "me pesa la cabeza de tanta pantalla", "si": {"naturaleza": 3, "relax": 2}, "no": {"friki": 2, "moderno": 1}, "tipos": ["parque"]}
+{"q": "quiero desintoxicarme de la noche de ayer", "si": {"verde": 3, "tranquilo": 2, "manana": 2}, "no": {"coctel": 3, "vino": 3, "noche": 2}, "tipos": ["brunch", "parque"]}
+{"q": "tengo agujetas hasta en las pestañas", "si": {"relax": 3, "tranquilo": 1}, "no": {"aventura": 3}, "tipos": ["belleza"]}
+{"q": "estoy de ramadán y saldré al caer el sol", "si": {"noche": 3, "contundente": 3}, "no": {"manana": 3, "vino": 2, "coctel": 2}, "tipos": ["restaurante", "asiatico"]}
+{"q": "he dejado de beber y quiero plan nocturno", "si": {"noche": 3, "hacer": 2, "musica": 1}, "no": {"coctel": 3, "vino": 3}, "tipos": ["evento", "experiencia", "helado"]}
+{"q": "celiaco y con hambre, no me la juegues", "si": {"verde": 2, "contundente": 1}, "no": {}, "tipos": ["restaurante"]}
+{"q": "soy vegetariana y mi familia muy chuletera", "si": {"verde": 2, "grupo": 3, "contundente": 1}, "no": {}, "tipos": ["restaurante"]}
+{"q": "quiero perder la noción del tiempo", "si": {"largo": 3, "arte": 1, "tranquilo": 1}, "no": {"rapido": 3}, "tipos": ["libros", "museo", "parque"]}
+{"q": "dame algo para el rato que tarda mi ropa en la lavandería", "si": {"rapido": 3, "barrio": 2}, "no": {"largo": 3}, "tipos": ["cafe"]}
+{"q": "esperando a que mi hija salga de ballet", "si": {"rapido": 2, "tranquilo": 2}, "no": {"largo": 2}, "tipos": ["cafe", "libros"]}
+{"q": "tengo entradas a las nueve, algo antes y cerca", "si": {"rapido": 3, "contundente": 1}, "no": {"largo": 3}, "tipos": ["callejera", "copas"]}
+{"q": "acabo de salir del examen y no sé ni quién soy", "si": {"relax": 2, "contundente": 2, "tranquilo": 1}, "no": {"aprender": 3}, "tipos": ["hamburguesa", "helado", "cafe"]}
+{"q": "he suspendido otra vez, consuélame", "si": {"dulce": 3, "acogedor": 3, "barato": 1}, "no": {"lujo": 2}, "tipos": ["pasteleria", "helado"]}
+{"q": "me han despedido", "si": {"barato": 3, "acogedor": 2, "barrio": 2}, "no": {"lujo": 3}, "tipos": ["copas", "cafe", "parque"]}
+{"q": "cumplo treinta y estoy en crisis", "si": {"animado": 2, "grupo": 2, "wow": 2, "noche": 1}, "no": {"castizo": 1}, "tipos": ["copas", "restaurante", "experiencia"]}
+{"q": "cumplo cuarenta y quiero tirar cohetes", "si": {"lujo": 2, "animado": 2, "wow": 3, "grupo": 2}, "no": {"barato": 2}, "tipos": ["restaurante", "copas", "evento"]}
+{"q": "mi padre cumple setenta y somos quince", "si": {"grupo": 3, "castizo": 2, "contundente": 2, "tranquilo": 1}, "no": {"musica": 2, "alternativo": 2}, "tipos": ["restaurante", "espanola"]}
+{"q": "comunión de la niña, comida después", "si": {"ninos": 3, "grupo": 3, "elegante": 2}, "no": {"noche": 3, "coctel": 2}, "tipos": ["restaurante"]}
+{"q": "el día de San Valentín y yo solterísima", "si": {"solo": 3, "dulce": 2, "relax": 1}, "no": {"romantico": 3}, "tipos": ["pasteleria", "belleza", "cafe"]}
+{"q": "galentine con las niñas", "si": {"grupo": 3, "bonito": 3, "dulce": 2}, "no": {"carne": 2}, "tipos": ["brunch", "pasteleria", "copas"]}
+{"q": "nochevieja ha pasado y empiezo el año con propósitos", "si": {"verde": 2, "naturaleza": 2, "aprender": 1, "manana": 1}, "no": {"coctel": 2}, "tipos": ["parque", "brunch", "montana"]}
+{"q": "quiero empezar un hobby", "si": {"hacer": 3, "aprender": 3, "artesano": 1}, "no": {}, "tipos": ["experiencia", "centro"]}
+{"q": "me apetece estar con gente sin tener que hablar", "si": {"solo": 2, "animado": 1, "arte": 2, "musica": 2}, "no": {"hacer": 2}, "tipos": ["evento", "centro", "cafe"]}
+{"q": "quiero conversación interesante con desconocidos", "si": {"solo": 2, "aprender": 2, "animado": 1}, "no": {"romantico": 2}, "tipos": ["evento", "centro"]}
+{"q": "algo tranquilito para el introvertido del grupo", "si": {"tranquilo": 3, "grupo": 2, "acogedor": 2}, "no": {"animado": 3, "musica": 3}, "tipos": ["cafe", "friki"]}
+{"q": "mi colega el hipster viene de visita", "si": {"alternativo": 3, "moderno": 2}, "no": {"primera": 2, "lujo": 1}, "tipos": ["vintage", "cafe", "copas"]}
+{"q": "mi amiga la pija quiere salir", "si": {"elegante": 3, "lujo": 3, "bonito": 2}, "no": {"barato": 2, "alternativo": 2}, "tipos": ["brunch", "copas", "joyas"]}
+{"q": "plan punki", "si": {"alternativo": 3, "musica": 2, "barato": 2}, "no": {"elegante": 3, "lujo": 3}, "tipos": ["copas", "vintage", "evento"]}
+{"q": "algo underground de verdad", "si": {"alternativo": 3, "secreto": 2, "noche": 2}, "no": {"primera": 3, "lujo": 2}, "tipos": ["copas", "evento", "secreto"]}
+{"q": "quiero apoyar a gente pequeña, no a franquicias", "si": {"barrio": 3, "artesano": 3}, "no": {}, "tipos": ["regalos", "mercado", "cafe"]}
+{"q": "que huela a madera vieja", "si": {"historia": 3, "castizo": 3, "acogedor": 1}, "no": {"moderno": 3}, "tipos": ["copas", "libros"]}
+{"q": "con azulejos y barra de zinc, ya me entiendes", "si": {"castizo": 3, "historia": 2, "vino": 2}, "no": {"moderno": 3}, "tipos": ["copas", "espanola"]}
+{"q": "quiero techos altos y lámparas de araña", "si": {"elegante": 3, "bonito": 3, "historia": 2}, "no": {"alternativo": 2, "barrio": 1}, "tipos": ["cafe", "museo", "restaurante"]}
+{"q": "con plantitas y luz natural", "si": {"bonito": 3, "manana": 1, "verde": 1}, "no": {"noche": 2}, "tipos": ["brunch", "cafe"]}
+{"q": "a media luz", "si": {"romantico": 2, "noche": 3, "acogedor": 2}, "no": {"manana": 3}, "tipos": ["copas"]}
+{"q": "terracita al sol", "si": {"naturaleza": 2, "vino": 1, "largo": 1}, "no": {"techo": 3}, "tipos": ["copas", "brunch"]}
+{"q": "junto a la chimenea, si es que eso existe aquí", "si": {"acogedor": 3, "techo": 3, "raro": 1}, "no": {"naturaleza": 2}, "tipos": ["cafe", "restaurante"]}
+{"q": "cuevas, sótanos, cosas así", "si": {"raro": 3, "historia": 2, "secreto": 2}, "no": {"vistas": 3}, "tipos": ["secreto", "copas", "espanola"]}
+{"q": "donde parece que no hay nada y hay de todo", "si": {"secreto": 3, "raro": 2}, "no": {"primera": 2}, "tipos": ["secreto"]}
+{"q": "que se entre por una puerta disimulada", "si": {"secreto": 3, "raro": 3, "noche": 1}, "no": {"primera": 3}, "tipos": ["secreto", "copas"]}
+{"q": "un patio escondido donde no se oiga el tráfico", "si": {"secreto": 3, "tranquilo": 3, "bonito": 2}, "no": {"animado": 2}, "tipos": ["cafe", "secreto", "parque"]}
+{"q": "madre mía qué calor hace en el piso, necesito aire acondicionado", "si": {"techo": 3, "largo": 3, "barato": 2}, "no": {"naturaleza": 3}, "tipos": ["centro", "cafe", "museo"]}
+{"q": "hace bochorno y amenaza tormenta", "si": {"techo": 3, "arte": 1}, "no": {"naturaleza": 2, "vistas": 2}, "tipos": ["museo", "centro"]}
+{"q": "niebla y ganas de misterio", "si": {"raro": 3, "historia": 2, "noche": 1}, "no": {}, "tipos": ["secreto", "experiencia"]}
+{"q": "primer rayo de sol después de una semana de lluvia", "si": {"naturaleza": 3, "manana": 1, "animado": 1}, "no": {"techo": 3}, "tipos": ["parque"]}
+{"q": "quiero luces de navidad y algo calentito", "si": {"bonito": 3, "dulce": 2, "castizo": 1}, "no": {}, "tipos": ["mercado", "pasteleria", "evento"]}
+{"q": "se acerca carnaval y no tengo disfraz", "si": {"moda": 2, "barato": 2, "raro": 1}, "no": {"elegante": 2}, "tipos": ["vintage", "mercado"]}
+{"q": "para Halloween algo que dé yuyu", "si": {"raro": 3, "noche": 2, "aventura": 2}, "no": {"relax": 2}, "tipos": ["experiencia", "evento"]}
+{"q": "es San Isidro, quiero ir de chulapo", "si": {"castizo": 3, "animado": 2, "historia": 2}, "no": {"asia": 2}, "tipos": ["parque", "pasteleria", "evento"]}
+{"q": "quiero ver el Madrid de mi abuelo", "si": {"castizo": 3, "historia": 3}, "no": {"moderno": 3}, "tipos": ["espanola", "museo", "copas"]}
+{"q": "donde mis padres se conocieron había bailes, algo así", "si": {"historia": 2, "musica": 3, "castizo": 2}, "no": {"alternativo": 1}, "tipos": ["evento", "copas"]}
+{"q": "quiero ligar, para qué engañarnos", "si": {"animado": 3, "noche": 3, "coctel": 1}, "no": {"ninos": 3, "tranquilo": 2}, "tipos": ["copas", "evento"]}
+{"q": "no quiero ver parejitas por un rato", "si": {"solo": 2, "grupo": 2, "animado": 1}, "no": {"romantico": 3}, "tipos": ["friki", "copas"]}
+{"q": "que no haya niños chillando, por caridad", "si": {"tranquilo": 3, "elegante": 1}, "no": {"ninos": 3}, "tipos": ["cafe", "copas"]}
+{"q": "apto para señora con andador", "si": {"tranquilo": 3, "techo": 1}, "no": {"aventura": 3, "secreto": 1}, "tipos": ["cafe", "museo", "pasteleria"]}
+{"q": "con mi colega en silla de ruedas, que sea cómodo", "si": {"tranquilo": 1, "largo": 1}, "no": {"aventura": 3, "secreto": 2}, "tipos": ["museo", "centro", "parque"]}
+{"q": "mono de café del bueno", "si": {"cafe": 3, "artesano": 1}, "no": {"coctel": 2}, "tipos": ["cafe"]}
+{"q": "algo verde que se bebe y está de moda", "si": {"cafe": 2, "asia": 2, "moderno": 3}, "no": {"vino": 2}, "tipos": ["matcha"]}
+{"q": "quiero una infusión y paz", "si": {"cafe": 3, "tranquilo": 3}, "no": {"animado": 3, "coctel": 2}, "tipos": ["cafe"]}
+{"q": "merendola contundente", "si": {"dulce": 3, "contundente": 2}, "no": {"picante": 2}, "tipos": ["pasteleria", "brunch"]}
+{"q": "me apetece algo cremoso y frío aunque sea enero", "si": {"dulce": 3, "rapido": 2}, "no": {"carne": 2}, "tipos": ["helado"]}
+{"q": "una bomba de queso, sin remordimientos", "si": {"contundente": 3, "barrio": 1}, "no": {"verde": 3}, "tipos": ["pizza", "hamburguesa"]}
+{"q": "algo que manche los dedos", "si": {"contundente": 2, "barato": 1, "animado": 1}, "no": {"elegante": 3}, "tipos": ["callejera", "hamburguesa"]}
+{"q": "comer con las manos en plan guarro", "si": {"contundente": 3, "carne": 2, "grupo": 1}, "no": {"elegante": 3, "romantico": 2}, "tipos": ["hamburguesa", "callejera"]}
+{"q": "pescaíto, que echo de menos la playa", "si": {"mar": 3, "contundente": 1}, "no": {"carne": 2}, "tipos": ["espanola"]}
+{"q": "ostras, hoy quiero darme el gustazo", "si": {"mar": 3, "lujo": 3}, "no": {"barato": 3}, "tipos": ["mercado", "restaurante"]}
+{"q": "palillos y algo humeante", "si": {"asia": 3, "acogedor": 2}, "no": {"castizo": 2}, "tipos": ["asiatico"]}
+{"q": "algo de cuchara de toda la vida un martes cualquiera", "si": {"castizo": 3, "contundente": 3, "barrio": 2}, "no": {"moderno": 2}, "tipos": ["espanola"]}
+{"q": "brindar con burbujas", "si": {"coctel": 2, "vino": 2, "elegante": 2}, "no": {"barato": 2}, "tipos": ["copas"]}
+{"q": "quiero algo con hielo y sombrillita", "si": {"coctel": 3, "animado": 1}, "no": {"cafe": 2}, "tipos": ["copas"]}
+{"q": "una birra fría y unas bravas", "si": {"vino": 3, "castizo": 2, "barato": 2}, "no": {"lujo": 2}, "tipos": ["copas", "espanola"]}
+{"q": "probar cosas raras para beber", "si": {"raro": 3, "coctel": 3, "aprender": 1}, "no": {"castizo": 1}, "tipos": ["copas"]}
+{"q": "catar y aprender sin ponerme pedante", "si": {"vino": 3, "aprender": 3, "hacer": 2}, "no": {}, "tipos": ["experiencia", "copas"]}
+{"q": "quiero zampar mientras ando", "si": {"rapido": 3, "barato": 2}, "no": {"largo": 3}, "tipos": ["callejera"]}
+{"q": "menú que no me deje la cartera temblando", "si": {"barato": 3, "contundente": 2, "barrio": 2}, "no": {"lujo": 3}, "tipos": ["restaurante", "espanola"]}
+{"q": "la cuenta da igual, quiero recordar esta cena", "si": {"lujo": 3, "wow": 3, "elegante": 1}, "no": {"barato": 3, "rapido": 2}, "tipos": ["restaurante"]}
+{"q": "cenar mirando lejos", "si": {"vistas": 3, "noche": 2}, "no": {"barato": 1}, "tipos": ["restaurante", "mirador"]}
+{"q": "quiero que la comida venga con espectáculo", "si": {"wow": 3, "musica": 2, "animado": 2}, "no": {"tranquilo": 3}, "tipos": ["restaurante", "evento"]}
+{"q": "jaleo, palmas y arte", "si": {"musica": 3, "castizo": 2, "animado": 2, "noche": 2}, "no": {"tranquilo": 3}, "tipos": ["evento"]}
+{"q": "algo de jazz y luz bajita", "si": {"musica": 3, "noche": 3, "acogedor": 2}, "no": {"ninos": 2}, "tipos": ["copas"]}
+{"q": "me apetece cantar desafinando", "si": {"musica": 3, "hacer": 3, "grupo": 3, "noche": 2}, "no": {"tranquilo": 3, "elegante": 2}, "tipos": ["copas", "experiencia"]}
+{"q": "pinchadiscos y vinilos, ese rollo", "si": {"musica": 3, "alternativo": 3, "moderno": 1}, "no": {"castizo": 1}, "tipos": ["copas", "vintage"]}
+{"q": "quiero escuchar poesía o algo así", "si": {"arte": 3, "musica": 1, "tranquilo": 2, "noche": 1}, "no": {"animado": 2}, "tipos": ["evento", "centro"]}
+{"q": "monólogos o lo que me haga descojonarme", "si": {"animado": 3, "noche": 2}, "no": {"tranquilo": 2}, "tipos": ["evento"]}
+{"q": "cine del raro, del que no ponen en el centro comercial", "si": {"arte": 3, "alternativo": 3, "secreto": 1}, "no": {"lujo": 1}, "tipos": ["centro", "evento"]}
+{"q": "quiero ver una expo de fotos", "si": {"arte": 3, "tranquilo": 2}, "no": {}, "tipos": ["centro", "museo"]}
+{"q": "edificios que quiten el hipo", "si": {"arte": 3, "wow": 2, "bonito": 3, "historia": 2}, "no": {}, "tipos": ["museo", "fotos", "secreto"]}
+{"q": "pasear entre estatuas y fuentes", "si": {"bonito": 2, "naturaleza": 2, "historia": 2}, "no": {"techo": 3}, "tipos": ["parque"]}
+{"q": "algo del siglo de oro o así de antiguo", "si": {"historia": 3, "aprender": 2}, "no": {"moderno": 3}, "tipos": ["museo"]}
+{"q": "quiero ver dónde tomaban café los escritores", "si": {"historia": 3, "cafe": 2, "arte": 2}, "no": {"moderno": 3}, "tipos": ["cafe"]}
+{"q": "busco primeras ediciones y papel amarillento", "si": {"coleccion": 3, "historia": 2, "arte": 2}, "no": {}, "tipos": ["libros"]}
+{"q": "cromos, cartas, rarezas para mi colección", "si": {"coleccion": 3, "friki": 3}, "no": {}, "tipos": ["friki", "mercado"]}
+{"q": "ando cazando vinilos", "si": {"coleccion": 2, "musica": 3, "alternativo": 2}, "no": {}, "tipos": ["vintage", "mercado"]}
+{"q": "monedas y sellos como mi abuelo", "si": {"coleccion": 3, "historia": 2, "castizo": 2}, "no": {"moderno": 3}, "tipos": ["mercado"]}
+{"q": "quiero algo numerado, que solo haya cien", "si": {"coleccion": 3, "lujo": 1}, "no": {}, "tipos": ["streetwear", "regalos"]}
+{"q": "gorra guapa para el verano", "si": {"moda": 3, "rapido": 1}, "no": {"elegante": 1}, "tipos": ["streetwear"]}
+{"q": "chaqueta de cuero con batallitas", "si": {"moda": 3, "alternativo": 2, "historia": 1}, "no": {"lujo": 1}, "tipos": ["vintage"]}
+{"q": "vaqueros que me queden bien de una vez", "si": {"moda": 3, "barrio": 1}, "no": {"friki": 2}, "tipos": ["ropa"]}
+{"q": "taconazos para el sábado", "si": {"moda": 3, "elegante": 2}, "no": {"alternativo": 1}, "tipos": ["zapatos"]}
+{"q": "algo de abrigo que me estoy helando y no traje nada", "si": {"moda": 3, "techo": 1, "rapido": 1}, "no": {"lujo": 1}, "tipos": ["ropa", "vintage"]}
+{"q": "pendientes hechos a mano", "si": {"artesano": 3, "moda": 2, "regalo": 1}, "no": {}, "tipos": ["joyas"]}
+{"q": "una colonia que huela a limpio", "si": {"regalo": 1, "moda": 2}, "no": {}, "tipos": ["perfume"]}
+{"q": "zapatillas", "si": {"moda": 3, "coleccion": 1}, "no": {"elegante": 1}, "tipos": ["zapatos", "streetwear"]}
+{"q": "setas", "si": {"naturaleza": 3, "aventura": 2, "aprender": 1}, "no": {"asia": 1}, "tipos": ["experiencia", "montana", "mercado"]}
+{"q": "perlice", "si": {"artesano": 2, "moda": 2}, "no": {}, "tipos": ["joyas", "regalos"]}
+{"q": "un ramo para pedir perdón", "si": {"regalo": 3, "romantico": 2, "bonito": 2}, "no": {}, "tipos": ["regalos"]}
+{"q": "velas, jabones, cositas cuquis", "si": {"regalo": 3, "artesano": 3, "bonito": 2}, "no": {"friki": 1}, "tipos": ["regalos", "mercado"]}
+{"q": "papelería bonita para engancharme a escribir", "si": {"arte": 1, "bonito": 2, "regalo": 1}, "no": {}, "tipos": ["libros", "regalos"]}
+{"q": "telas y lanas, que me ha dado por tejer", "si": {"artesano": 3, "hacer": 2}, "no": {}, "tipos": ["mercado", "regalos"]}
+{"q": "una guitarra para aprender", "si": {"musica": 3, "hacer": 2}, "no": {}, "tipos": []}
+{"q": "algo para mi colega que acaba de independizarse", "si": {"regalo": 3, "bonito": 1, "barato": 1}, "no": {"moda": 1}, "tipos": ["regalos"]}
+{"q": "para la jefa, ni muy personal ni muy cutre", "si": {"regalo": 3, "elegante": 2}, "no": {"friki": 2, "romantico": 2}, "tipos": ["regalos", "pasteleria", "libros"]}
+{"q": "a mi ex le voy a devolver las llaves y luego quiero celebrarlo sola", "si": {"solo": 3, "animado": 1, "lujo": 1}, "no": {"romantico": 3}, "tipos": ["copas", "pasteleria", "belleza"]}
+{"q": "necesito testigos de que sigo vivo, algo en grupo", "si": {"grupo": 3, "animado": 2}, "no": {"solo": 3}, "tipos": ["copas", "experiencia"]}
+{"q": "pandilla de diez y cada uno de un padre y una madre", "si": {"grupo": 3, "animado": 1, "barato": 1}, "no": {"romantico": 3}, "tipos": ["mercado", "copas"]}
+{"q": "los del pádel queremos cenar", "si": {"grupo": 3, "contundente": 2}, "no": {"romantico": 2, "verde": 1}, "tipos": ["restaurante"]}
+{"q": "erasmus recién aterrizados buscando fiesta barata", "si": {"barato": 3, "noche": 3, "grupo": 3, "animado": 2}, "no": {"lujo": 3, "tranquilo": 2}, "tipos": ["copas", "evento"]}
+{"q": "grupo de señoras de la parroquia, sin moderneces", "si": {"castizo": 3, "tranquilo": 2, "grupo": 2, "dulce": 1}, "no": {"alternativo": 3, "musica": 2}, "tipos": ["pasteleria", "cafe", "espanola"]}
+{"q": "mi cuñado se cree que lo sabe todo, quiero dejarle callado", "si": {"raro": 3, "secreto": 3, "historia": 2, "wow": 1}, "no": {"primera": 2}, "tipos": ["secreto", "experiencia"]}
+{"q": "quiero presumir de haber estado primero", "si": {"moderno": 3, "secreto": 2, "raro": 1}, "no": {"primera": 3, "castizo": 1}, "tipos": ["evento"]}
+{"q": "hoy invito yo, que se note", "si": {"lujo": 2, "elegante": 3}, "no": {"barato": 3}, "tipos": ["restaurante", "copas"]}
+{"q": "a escote y sin dramas", "si": {"barato": 3, "grupo": 3}, "no": {"lujo": 3}, "tipos": ["pizza", "callejera", "copas"]}
+{"q": "me sobran veinte euros y una tarde", "si": {"barato": 2, "largo": 2}, "no": {"lujo": 3}, "tipos": ["mercado", "centro", "vintage"]}
+{"q": "entre semana a mediodía, algo ligero y sin esperar", "si": {"rapido": 3, "verde": 2}, "no": {"contundente": 2, "largo": 2}, "tipos": ["restaurante", "cafe"]}
+{"q": "desayuno tardío que sirva de comida", "si": {"manana": 2, "contundente": 2, "largo": 2}, "no": {"noche": 3}, "tipos": ["brunch"]}
+{"q": "antes de que amanezca quiero ver la ciudad dormida", "si": {"manana": 3, "vistas": 2, "raro": 1}, "no": {"animado": 2}, "tipos": ["mirador"]}
+{"q": "paseo nocturno bonito y sin gastar", "si": {"noche": 3, "bonito": 3, "barato": 2}, "no": {"manana": 3}, "tipos": ["parque", "mirador"]}
+{"q": "quiero ver estrellas", "si": {"vistas": 2, "naturaleza": 2, "noche": 3, "aprender": 1}, "no": {"techo": 1}, "tipos": ["montana", "mirador", "experiencia"]}
+{"q": "insomnio, algo abierto y tranquilo", "si": {"noche": 3, "tranquilo": 3}, "no": {"manana": 3, "animado": 2}, "tipos": ["cafe", "copas"]}
+{"q": "tengo jet lag y a las seis de la mañana estoy como una rosa", "si": {"manana": 3, "naturaleza": 2}, "no": {"noche": 3}, "tipos": ["parque", "cafe"]}
+{"q": "jo, qué ñoña estoy, algo romanticón", "si": {"romantico": 3, "bonito": 3, "dulce": 1}, "no": {"animado": 2}, "tipos": ["mirador", "pasteleria", "parque"]}
+{"q": "me ha tocado la lotería, poca cosa, pero a gastarlo", "si": {"lujo": 3, "wow": 1}, "no": {"barato": 2}, "tipos": ["restaurante", "joyas"]}
+{"q": "ando tieso, tieso", "si": {"barato": 3, "naturaleza": 1}, "no": {"lujo": 3}, "tipos": ["parque", "museo"]}
+{"q": "estoy hasta el moño de todo, piérdeme", "si": {"secreto": 2, "tranquilo": 2, "naturaleza": 2, "solo": 2}, "no": {"primera": 2, "animado": 2}, "tipos": ["parque", "secreto"]}
+{"q": "qué emoción, hoy conozco a sus padres", "si": {"elegante": 2, "regalo": 2, "dulce": 2}, "no": {"alternativo": 2}, "tipos": ["pasteleria", "restaurante"]}
+{"q": "llevo flores y aún me falta el postre", "si": {"dulce": 3, "regalo": 2, "rapido": 2}, "no": {"carne": 2}, "tipos": ["pasteleria"]}
+{"q": "quiero llegar a la cena sin las manos vacías", "si": {"regalo": 3, "vino": 2, "dulce": 2, "rapido": 2}, "no": {"largo": 2}, "tipos": ["pasteleria", "mercado"]}
+{"q": "antojo de embarazada a deshoras", "si": {"dulce": 2, "noche": 2, "rapido": 2}, "no": {}, "tipos": ["helado", "callejera"]}
+{"q": "llevo tres días a base de sándwich, comida de verdad", "si": {"contundente": 3, "verde": 1, "castizo": 1}, "no": {"rapido": 2}, "tipos": ["espanola", "restaurante"]}
+{"q": "me muero de gazuza y no quiero reservar", "si": {"rapido": 2, "contundente": 3, "barato": 1}, "no": {"elegante": 2}, "tipos": ["callejera", "mercado", "pizza"]}
+{"q": "quiero sentarme en una barra y que me cuenten historias", "si": {"castizo": 3, "solo": 2, "vino": 2, "historia": 1}, "no": {"moderno": 1}, "tipos": ["copas"]}
+{"q": "tengo el corazón contento, quiero compartirlo", "si": {"animado": 2, "grupo": 2, "bonito": 1}, "no": {"solo": 2}, "tipos": ["copas", "restaurante"]}
+{"q": "estoy enamorado hasta las trancas", "si": {"romantico": 3, "bonito": 2, "vistas": 1}, "no": {"ninos": 2}, "tipos": ["mirador", "restaurante"]}
+{"q": "me aburro como una ostra en casa de mis suegros", "si": {"animado": 2, "barrio": 1, "rapido": 1}, "no": {"largo": 2}, "tipos": ["copas", "parque"]}
+{"q": "escapada exprés de la reunión familiar", "si": {"rapido": 3, "tranquilo": 2, "solo": 1}, "no": {"grupo": 2}, "tipos": ["cafe", "copas"]}
+{"q": "quiero que mi sobri se acuerde del tito enrollado", "si": {"ninos": 3, "wow": 3, "hacer": 2}, "no": {"elegante": 2}, "tipos": ["experiencia", "friki", "helado"]}
+{"q": "la abuela quiere ver una cosa bonita antes de volverse al pueblo", "si": {"bonito": 3, "primera": 2, "tranquilo": 2}, "no": {"aventura": 3, "alternativo": 2}, "tipos": ["parque", "museo"]}
+{"q": "mis amigas guiris quieren flamenquito", "si": {"musica": 3, "castizo": 3, "noche": 2, "primera": 1}, "no": {"asia": 2}, "tipos": ["evento"]}
+{"q": "plan tranqui de domingo por la tarde que no sea ir de tiendas", "si": {"tranquilo": 3, "arte": 1, "largo": 1}, "no": {"moda": 2, "animado": 1}, "tipos": ["museo", "parque", "cafe"]}
+{"q": "de tiendas toda la mañana, que me he propuesto renovarme", "si": {"moda": 3, "manana": 2, "largo": 1}, "no": {"aprender": 2}, "tipos": ["ropa", "zapatos"]}
+{"q": "quiero cotillear escaparates sin comprar", "si": {"bonito": 2, "barato": 2, "moda": 1}, "no": {"lujo": 1}, "tipos": ["ropa", "mercado"]}
+{"q": "entrar en un sitio y decir ala", "si": {"wow": 3, "bonito": 3}, "no": {}, "tipos": ["museo", "secreto", "mirador"]}
+{"q": "algo que contar el lunes en la oficina", "si": {"wow": 3, "raro": 3}, "no": {}, "tipos": ["experiencia", "evento", "secreto"]}
+{"q": "necesito una excusa para salir de la cama", "si": {"manana": 2, "dulce": 2, "bonito": 1}, "no": {"noche": 3}, "tipos": ["brunch", "pasteleria"]}
+{"q": "tarde de no mirar el reloj", "si": {"largo": 3, "relax": 2, "tranquilo": 1}, "no": {"rapido": 3}, "tipos": ["cafe", "parque", "belleza"]}
+{"q": "que me cuiden, que yo no puedo ni decidir", "si": {"relax": 3, "acogedor": 3}, "no": {"hacer": 2, "aventura": 2}, "tipos": ["belleza", "restaurante"]}
+{"q": "quiero sentir que estoy de vacaciones sin estarlo", "si": {"relax": 2, "naturaleza": 2, "vistas": 1, "largo": 1}, "no": {}, "tipos": ["parque", "mirador", "belleza"]}
+{"q": "quiero un momento solo mío antes de recoger a los niños", "si": {"solo": 3, "rapido": 2, "cafe": 2}, "no": {"ninos": 3, "grupo": 2}, "tipos": ["cafe"]}
+{"q": "mamá primeriza necesita salir de casa", "si": {"ninos": 2, "tranquilo": 2, "acogedor": 2, "manana": 1}, "no": {"noche": 2, "coctel": 2}, "tipos": ["cafe", "brunch", "parque"]}
+{"q": "primera salida sin el bebé en meses", "si": {"romantico": 2, "noche": 2, "animado": 1, "wow": 1}, "no": {"ninos": 3}, "tipos": ["restaurante", "copas"]}
+{"q": "dar un voltio sin rumbo", "si": {"barrio": 2, "bonito": 2, "barato": 1}, "no": {"techo": 2}, "tipos": ["mercado", "parque"]}
+{"q": "me da palo el centro, está a reventar", "si": {"barrio": 3, "tranquilo": 2}, "no": {"primera": 3, "animado": 2}, "tipos": ["cafe", "copas", "parque"]}
+{"q": "llueve y tengo a los niños subiéndose por el sofá", "si": {"ninos": 3, "techo": 3, "hacer": 2}, "no": {"naturaleza": 3}, "tipos": ["museo", "experiencia"]}
+{"q": "frío en los huesos, quiero vapor y agua caliente", "si": {"relax": 3, "techo": 3, "acogedor": 1}, "no": {"naturaleza": 2}, "tipos": ["belleza"]}
+{"q": "quiero sudar pero bajo techo que hace un tiempo de perros", "si": {"aventura": 3, "techo": 3}, "no": {"naturaleza": 3}, "tipos": ["experiencia"]}
+{"q": "día perfecto para ir en bici", "si": {"aventura": 2, "naturaleza": 3}, "no": {"techo": 3}, "tipos": ["parque", "montana"]}
+{"q": "ganas de trepar como un mono", "si": {"aventura": 3, "hacer": 3}, "no": {"relax": 3}, "tipos": ["experiencia", "montana"]}
+{"q": "me va la marcha, cuanto más fuerte mejor", "si": {"aventura": 3, "animado": 2}, "no": {"tranquilo": 3, "relax": 2}, "tipos": ["experiencia"]}
+{"q": "quiero algo que dé vértigo", "si": {"aventura": 2, "vistas": 3, "wow": 2}, "no": {"techo": 1}, "tipos": ["mirador", "experiencia"]}
+{"q": "quiero que me lean el tarot o alguna frikada mística", "si": {"raro": 3, "hacer": 2, "alternativo": 1}, "no": {}, "tipos": ["experiencia"]}
+{"q": "curiosidades macabras, soy así", "si": {"raro": 3, "historia": 3, "aprender": 1}, "no": {"ninos": 2}, "tipos": ["museo", "secreto"]}
+{"q": "un museíto de esos que no conoce ni Dios", "si": {"secreto": 3, "arte": 2, "raro": 2}, "no": {"primera": 3}, "tipos": ["museo"]}
+{"q": "ciencia para tontos, que me apetece entender algo", "si": {"aprender": 3, "ninos": 1, "techo": 1}, "no": {}, "tipos": ["museo", "experiencia"]}
+{"q": "quiero practicar inglés tomando algo", "si": {"aprender": 2, "animado": 2, "solo": 2}, "no": {"romantico": 2}, "tipos": ["copas", "evento"]}
+{"q": "hablar japonés con alguien o empaparme de su cultura", "si": {"asia": 3, "aprender": 3}, "no": {"castizo": 2}, "tipos": ["centro", "evento"]}
+{"q": "quiero escribir postales como antiguamente", "si": {"historia": 2, "regalo": 1, "tranquilo": 2}, "no": {"moderno": 2}, "tipos": ["libros", "cafe"]}
+{"q": "echo de menos dibujar", "si": {"arte": 3, "hacer": 3, "tranquilo": 1}, "no": {}, "tipos": ["experiencia", "museo"]}
+{"q": "manualidades y vinito", "si": {"hacer": 3, "artesano": 2, "vino": 2, "grupo": 1}, "no": {}, "tipos": ["experiencia"]}
+{"q": "quiero que mi gente y yo hagamos el ridículo juntos", "si": {"grupo": 3, "hacer": 3, "animado": 3}, "no": {"elegante": 2, "tranquilo": 2}, "tipos": ["experiencia"]}
+{"q": "día de chuches con mi yo interior de ocho años", "si": {"dulce": 3, "ninos": 1, "friki": 1}, "no": {}, "tipos": ["pasteleria", "friki", "helado"]}
+{"q": "ay, qué capricho más tonto de algo rosa y cuqui", "si": {"bonito": 3, "dulce": 2, "moderno": 2}, "no": {"castizo": 2, "carne": 2}, "tipos": ["pasteleria", "matcha"]}
+{"q": "que sea feo pero se coma de escándalo", "si": {"barrio": 3, "contundente": 3, "barato": 1}, "no": {"bonito": 1, "elegante": 2}, "tipos": ["espanola", "callejera"]}
+{"q": "nada de gafapastas, un bar bar", "si": {"castizo": 3, "barrio": 3, "barato": 1}, "no": {"moderno": 3, "alternativo": 2}, "tipos": ["copas"]}
+{"q": "prefiero calidad a cantidad aunque duela el bolsillo", "si": {"lujo": 2, "artesano": 2}, "no": {"barato": 2}, "tipos": ["restaurante", "pasteleria"]}
+{"q": "que no tenga que arreglarme, voy en chándal", "si": {"barrio": 3, "barato": 2}, "no": {"elegante": 3, "lujo": 3}, "tipos": ["callejera", "cafe"]}
+{"q": "me he puesto mona y quiero lucirlo", "si": {"elegante": 3, "bonito": 2, "animado": 1}, "no": {"barrio": 2, "naturaleza": 1}, "tipos": ["copas", "restaurante"]}
+{"q": "voy de traje y tengo una hora", "si": {"elegante": 2, "rapido": 2}, "no": {"alternativo": 2}, "tipos": ["cafe", "restaurante"]}
+{"q": "vengo en plan mochilero con lo justo", "si": {"barato": 3, "primera": 2, "solo": 1}, "no": {"lujo": 3}, "tipos": ["callejera", "parque", "museo"]}
+{"q": "viajo sola y quiero sentirme a gusto", "si": {"solo": 3, "acogedor": 2, "tranquilo": 1}, "no": {"romantico": 2}, "tipos": ["cafe", "libros", "museo"]}
+{"q": "congreso aburridísimo, quiero escaquearme un par de horas", "si": {"rapido": 2, "primera": 2, "wow": 1}, "no": {"aprender": 2}, "tipos": ["museo", "mirador", "parque"]}
+{"q": "última tarde antes de irme a vivir fuera", "si": {"historia": 1, "vistas": 2, "castizo": 3, "bonito": 2}, "no": {"asia": 2}, "tipos": ["mirador", "espanola", "parque"]}
+{"q": "vuelvo después de años y quiero ver si todo sigue igual", "si": {"castizo": 3, "historia": 3, "primera": 1}, "no": {"moderno": 2}, "tipos": ["espanola", "pasteleria", "parque"]}
+{"q": "mi padre, que es de pocas palabras, y yo necesitamos un rato", "si": {"tranquilo": 3, "castizo": 2, "vino": 1}, "no": {"animado": 2, "musica": 2}, "tipos": ["copas", "parque"]}
+{"q": "quiero que mis hijos adolescentes levanten la vista del móvil", "si": {"hacer": 3, "wow": 2, "aventura": 2}, "no": {}, "tipos": ["experiencia"]}
+{"q": "la suegra, el niño y el perro, sálvese quien pueda", "si": {"ninos": 3, "naturaleza": 3, "tranquilo": 1}, "no": {"noche": 3, "coctel": 2}, "tipos": ["parque"]}
+{"q": "con mis compis de piso, plan cutre pero divertido", "si": {"barato": 3, "grupo": 3, "animado": 2}, "no": {"lujo": 3, "elegante": 2}, "tipos": ["callejera", "copas", "parque"]}
+{"q": "fiesta de fin de exámenes", "si": {"animado": 3, "noche": 3, "grupo": 3, "barato": 2}, "no": {"tranquilo": 3}, "tipos": ["copas", "evento"]}
+{"q": "estoy de un humor de perros, que se me pase", "si": {"relax": 2, "dulce": 2, "naturaleza": 2}, "no": {"animado": 2}, "tipos": ["parque", "pasteleria", "belleza"]}
+{"q": "hoy tengo el guapo subido", "si": {"bonito": 2, "animado": 2, "moda": 1}, "no": {"barrio": 1}, "tipos": ["copas", "fotos", "ropa"]}
+{"q": "me siento pequeñita, quiero un sitio que me arrope", "si": {"acogedor": 3, "tranquilo": 2}, "no": {"animado": 2, "lujo": 1}, "tipos": ["cafe", "libros"]}
+{"q": "ando con el corazón roto y sin ganas de nada", "si": {"acogedor": 2, "dulce": 2, "tranquilo": 3}, "no": {"romantico": 3, "animado": 2}, "tipos": ["helado", "cafe", "parque"]}
+{"q": "qué felicidad, mi hermana está curada", "si": {"animado": 2, "grupo": 2, "dulce": 1, "elegante": 1}, "no": {"solo": 2}, "tipos": ["restaurante", "pasteleria"]}
+{"q": "tengo envidia de todos los que están de viaje", "si": {"asia": 1, "raro": 3, "wow": 2}, "no": {"barrio": 1}, "tipos": ["experiencia", "asiatico", "mercado"]}
+{"q": "estoy hecho un flan antes de la cita", "si": {"tranquilo": 3, "rapido": 2, "solo": 1}, "no": {"animado": 2}, "tipos": ["cafe", "parque"]}
+{"q": "me ha dado el bajón de las siete", "si": {"dulce": 2, "cafe": 3, "rapido": 2}, "no": {"largo": 2}, "tipos": ["cafe", "pasteleria"]}
+{"q": "nos han cancelado el plan y ya estamos arreglados", "si": {"elegante": 2, "noche": 2, "animado": 2}, "no": {"barato": 1}, "tipos": ["copas", "restaurante"]}
+{"q": "quiero que el finde parezca que dura más", "si": {"hacer": 2, "raro": 2, "largo": 2}, "no": {"rapido": 2}, "tipos": ["experiencia", "montana", "parque"]}
+{"q": "necesito verde, que solo veo ladrillo", "si": {"naturaleza": 3, "tranquilo": 1}, "no": {"techo": 3}, "tipos": ["parque"]}
+{"q": "un sitio para volver a creer en la humanidad", "si": {"acogedor": 2, "barrio": 2, "arte": 1, "artesano": 1}, "no": {"lujo": 2}, "tipos": ["libros", "cafe"]}
+{"q": "quiero gastarme lo mínimo y que ella no lo note", "si": {"barato": 3, "romantico": 3, "bonito": 2}, "no": {"lujo": 2}, "tipos": ["mirador", "parque"]}
+{"q": "aniversario de cuando llegué a Madrid", "si": {"castizo": 3, "vistas": 2, "historia": 1}, "no": {"asia": 1}, "tipos": ["mirador", "espanola"]}
+{"q": "mi madre y mi suegra juntas, que Dios me pille confesada", "si": {"tranquilo": 3, "elegante": 2, "bonito": 1}, "no": {"animado": 2, "alternativo": 2}, "tipos": ["pasteleria", "cafe", "restaurante"]}
+{"q": "el grupo de la uni quiere quemar la noche", "si": {"noche": 3, "grupo": 3, "animado": 3}, "no": {"tranquilo": 3}, "tipos": ["copas", "evento"]}
+{"q": "vienen mis padres a ver mi piso y luego no sé dónde meterlos", "si": {"castizo": 2, "tranquilo": 2, "contundente": 1, "primera": 1}, "no": {"alternativo": 2, "musica": 2}, "tipos": ["espanola", "parque"]}
+{"q": "mi becario cumple años, algo rapidito en la oficina", "si": {"rapido": 3, "dulce": 3}, "no": {"largo": 2}, "tipos": ["pasteleria"]}
+{"q": "tengo que entretener a un niño de tres años una hora", "si": {"ninos": 3, "naturaleza": 2, "rapido": 1}, "no": {"noche": 3, "coctel": 3}, "tipos": ["parque", "helado"]}
+{"q": "con mi abuelo, que está sordo, algo sin barullo", "si": {"tranquilo": 3, "castizo": 2}, "no": {"animado": 3, "musica": 3}, "tipos": ["cafe", "espanola", "parque"]}
+{"q": "el perro está viejito, paseo cortito y sombra", "si": {"naturaleza": 3, "tranquilo": 3, "barrio": 1}, "no": {"aventura": 3}, "tipos": ["parque"]}
+{"q": "quiero invitar a mi vecina que me riega las plantas", "si": {"acogedor": 2, "dulce": 2, "barrio": 2}, "no": {"lujo": 2}, "tipos": ["pasteleria", "cafe"]}
+{"q": "quiero irme de cañas con mi exjefe, que me quiere fichar", "si": {"tranquilo": 2, "vino": 2, "elegante": 1}, "no": {"animado": 2}, "tipos": ["copas"]}
+{"q": "no quiero cruzarme con nadie del trabajo", "si": {"secreto": 3, "barrio": 2}, "no": {"primera": 2, "animado": 1}, "tipos": ["secreto", "copas", "cafe"]}
+{"q": "me quiero hacer el interesante", "si": {"raro": 2, "arte": 3, "secreto": 2}, "no": {"primera": 2}, "tipos": ["museo", "secreto", "copas"]}
+{"q": "quiero parecer de Madrid de toda la vida", "si": {"castizo": 3, "barrio": 3}, "no": {"primera": 2, "moderno": 1}, "tipos": ["copas", "espanola", "mercado"]}
+{"q": "que mi cita piense que tengo buen gusto", "si": {"elegante": 2, "romantico": 2, "secreto": 2, "bonito": 2}, "no": {"barrio": 1}, "tipos": ["copas", "restaurante"]}
+{"q": "quiero olvidarme del reloj y del jefe", "si": {"relax": 3, "largo": 2, "tranquilo": 1}, "no": {"rapido": 3}, "tipos": ["belleza", "parque"]}
+{"q": "ni frío ni calor, tarde perfecta para callejear", "si": {"barrio": 2, "naturaleza": 1, "bonito": 2, "historia": 1}, "no": {"techo": 2}, "tipos": ["mercado", "parque", "mirador"]}
+{"q": "con esta lluvia fina apetece meterse en algún lado con ventanal", "si": {"techo": 3, "acogedor": 2, "vistas": 2, "cafe": 1}, "no": {"naturaleza": 2}, "tipos": ["cafe"]}
+{"q": "con 40 grados ni de broma ando más", "si": {"techo": 3, "relax": 2, "rapido": 1}, "no": {"aventura": 3, "naturaleza": 2}, "tipos": ["helado", "cafe"]}
+{"q": "hace rasca para terraza, algo dentro con bulla", "si": {"techo": 3, "animado": 3, "vino": 1}, "no": {"naturaleza": 3, "tranquilo": 2}, "tipos": ["copas", "mercado"]}
+{"q": "amanece bonito y tengo la mañana libre", "si": {"manana": 3, "naturaleza": 2, "bonito": 2}, "no": {"noche": 3}, "tipos": ["parque", "mirador", "brunch"]}
+{"q": "puente entero en la ciudad y sin planes", "si": {"largo": 2, "hacer": 2, "arte": 1}, "no": {"rapido": 2}, "tipos": ["museo", "experiencia", "montana"]}
+{"q": "agosto, todo el mundo fuera y yo aquí", "si": {"barrio": 1, "noche": 2, "naturaleza": 2, "barato": 2}, "no": {}, "tipos": ["parque", "helado", "evento"]}
+{"q": "vengo de correr y huelo a tigre", "si": {"barrio": 2, "rapido": 3, "verde": 1}, "no": {"elegante": 3, "lujo": 2}, "tipos": ["cafe"]}
+{"q": "necesito hidratos como si no hubiera mañana", "si": {"contundente": 3, "barato": 1}, "no": {"verde": 1}, "tipos": ["pizza", "asiatico"]}
+{"q": "tengo el estómago revuelto, algo suavecito", "si": {"verde": 2, "tranquilo": 2}, "no": {"picante": 3, "contundente": 3, "coctel": 3}, "tipos": ["cafe", "restaurante"]}
+{"q": "me duele la garganta, quiero algo que la calme", "si": {"cafe": 2, "acogedor": 2, "asia": 1}, "no": {"picante": 3, "coctel": 2}, "tipos": ["cafe"]}
+{"q": "estoy afónico y sin ganas de gritar", "si": {"tranquilo": 3, "acogedor": 1}, "no": {"animado": 3, "musica": 3}, "tipos": ["cafe"]}
+{"q": "tengo alergia y hoy el campo ni verlo", "si": {"techo": 3, "arte": 1}, "no": {"naturaleza": 3}, "tipos": ["museo", "centro"]}
+{"q": "ansias de chocolate con churros a estas horas", "si": {"dulce": 3, "castizo": 3}, "no": {"verde": 2}, "tipos": ["pasteleria", "cafe"]}
+{"q": "croquetas, no necesito más en la vida", "si": {"castizo": 2, "contundente": 2, "vino": 1}, "no": {"asia": 2}, "tipos": ["espanola", "copas"]}
+{"q": "tortilla poco hecha y discusión sobre la cebolla", "si": {"castizo": 3, "barrio": 2, "contundente": 2}, "no": {"moderno": 1}, "tipos": ["espanola"]}
+{"q": "dumplings, gyozas, cualquier paquetito relleno", "si": {"asia": 3, "contundente": 1}, "no": {"dulce": 2}, "tipos": ["asiatico"]}
+{"q": "algo de cuencos con aguacate, ya sabes", "si": {"verde": 3, "moderno": 2}, "no": {"carne": 2, "castizo": 2}, "tipos": ["brunch", "restaurante"]}
+{"q": "quiero un batido verde y sentirme virtuosa", "si": {"verde": 3, "rapido": 2}, "no": {"carne": 2, "contundente": 2}, "tipos": ["brunch", "cafe"]}
+{"q": "tostadas bonitas y huevos a las doce", "si": {"manana": 3, "bonito": 2, "moderno": 1}, "no": {"noche": 3}, "tipos": ["brunch"]}
+{"q": "vino natural y tapitas raras", "si": {"vino": 3, "moderno": 2, "alternativo": 2}, "no": {"castizo": 1}, "tipos": ["copas"]}
+{"q": "un cóctel que eche humo", "si": {"coctel": 3, "raro": 3, "wow": 2}, "no": {"cafe": 2}, "tipos": ["copas"]}
+{"q": "quiero un tugurio con encanto", "si": {"barrio": 2, "alternativo": 2, "acogedor": 2, "barato": 2}, "no": {"lujo": 3, "elegante": 3}, "tipos": ["copas"]}
+{"q": "un sitio con solera donde no hayan cambiado ni las sillas", "si": {"historia": 3, "castizo": 3}, "no": {"moderno": 3}, "tipos": ["copas", "espanola"]}
+{"q": "tiendas de las de mostrador y señor con bata", "si": {"castizo": 3, "historia": 3, "artesano": 2}, "no": {"moderno": 3}, "tipos": ["regalos", "zapatos"]}
+{"q": "quiero llevarme algo hecho en Madrid", "si": {"artesano": 3, "regalo": 2, "castizo": 2}, "no": {"asia": 2}, "tipos": ["regalos", "ropa", "joyas"]}
+{"q": "busco cuero trabajado a mano", "si": {"artesano": 3, "moda": 2}, "no": {"barato": 1}, "tipos": ["bolsas", "zapatos"]}
+{"q": "cerámica de la buena para la mesa", "si": {"artesano": 3, "bonito": 3, "regalo": 1}, "no": {"friki": 1}, "tipos": ["regalos", "mercado"]}
+{"q": "quiero ropa que no haya explotado a nadie", "si": {"artesano": 2, "moda": 3, "alternativo": 1}, "no": {}, "tipos": ["ropa", "vintage"]}
+{"q": "segunda mano pero con clase", "si": {"moda": 3, "historia": 1, "elegante": 2}, "no": {"friki": 1}, "tipos": ["vintage", "relojes", "bolsas"]}
+{"q": "necesito un sombrero con personalidad", "si": {"moda": 3, "raro": 1, "artesano": 1}, "no": {}, "tipos": ["ropa", "vintage"]}
+{"q": "gafas de sol de diva", "si": {"moda": 3, "lujo": 2}, "no": {"barato": 1}, "tipos": ["ropa", "vintage"]}
+{"q": "algo que brille", "si": {"moda": 2, "lujo": 2, "bonito": 2}, "no": {}, "tipos": ["joyas"]}
+{"q": "los manga que me faltan", "si": {"friki": 3, "asia": 3, "coleccion": 2}, "no": {}, "tipos": ["friki", "libros"]}
+{"q": "quiero un teclado que haga clic clic", "si": {"friki": 3, "moderno": 2}, "no": {"castizo": 2}, "tipos": ["gadgets"]}
+{"q": "dados, miniaturas y pintura para mi campaña", "si": {"friki": 3, "artesano": 1, "coleccion": 2}, "no": {"elegante": 2}, "tipos": ["friki"]}
+{"q": "el último cachivache que ha salido", "si": {"moderno": 3, "friki": 2}, "no": {"historia": 3}, "tipos": ["gadgets"]}
+{"q": "peluches kawaii a montones", "si": {"asia": 3, "friki": 2, "regalo": 2}, "no": {"elegante": 2}, "tipos": ["friki", "regalos"]}
+{"q": "cajas sorpresa de esas de muñequitos", "si": {"coleccion": 3, "asia": 2, "friki": 2}, "no": {"historia": 2}, "tipos": ["friki"]}
+{"q": "cómics antiguos a buen precio", "si": {"coleccion": 3, "barato": 2, "friki": 3}, "no": {"lujo": 2}, "tipos": ["friki", "mercado"]}
+{"q": "quiero un libro con el que desaparecer", "si": {"arte": 2, "regalo": 1, "solo": 2}, "no": {"animado": 2}, "tipos": ["libros"]}
+{"q": "mapas antiguos y globos terráqueos", "si": {"historia": 3, "raro": 2, "coleccion": 2}, "no": {"moderno": 3}, "tipos": ["mercado", "vintage", "libros"]}
+{"q": "quiero ver esqueletos o meteoritos, cosas tochas", "si": {"aprender": 3, "ninos": 2, "wow": 2}, "no": {}, "tipos": ["museo"]}
+{"q": "quiero sentirme insignificante mirando el universo", "si": {"aprender": 3, "wow": 3, "techo": 2}, "no": {}, "tipos": ["museo", "experiencia"]}
+{"q": "que me expliquen las leyendas mientras caminamos", "si": {"historia": 3, "aprender": 3, "hacer": 2, "noche": 1}, "no": {"techo": 2}, "tipos": ["experiencia"]}
+{"q": "ruta para entender por qué esta ciudad es así", "si": {"historia": 3, "aprender": 3, "primera": 2}, "no": {}, "tipos": ["experiencia", "museo"]}
+{"q": "quiero ver cómo trabaja un artesano de verdad", "si": {"artesano": 3, "aprender": 2, "barrio": 1}, "no": {"moderno": 2}, "tipos": ["experiencia", "regalos"]}
+{"q": "grafitis y murales por la calle", "si": {"arte": 3, "alternativo": 3, "barrio": 2}, "no": {"elegante": 2}, "tipos": ["secreto", "fotos", "parque"]}
+{"q": "donde haya gente haciendo cosas creativas y raras", "si": {"alternativo": 3, "arte": 2, "raro": 2}, "no": {"lujo": 2}, "tipos": ["centro", "evento"]}
+{"q": "rincones de postal sin mil personas delante", "si": {"bonito": 3, "secreto": 3, "tranquilo": 2}, "no": {"primera": 2, "animado": 2}, "tipos": ["fotos", "secreto", "parque"]}
+{"q": "quiero hacerle un book casero a mi amiga", "si": {"bonito": 3, "hacer": 1, "vistas": 1}, "no": {"secreto": 1}, "tipos": ["fotos", "parque"]}
+{"q": "algo para mandar al grupo de la familia y que alucinen", "si": {"wow": 3, "bonito": 2, "primera": 1}, "no": {}, "tipos": ["mirador", "museo", "fotos"]}
+{"q": "dos almas en pena buscando consuelo y patatas", "si": {"acogedor": 2, "contundente": 2, "grupo": 1}, "no": {"elegante": 2}, "tipos": ["hamburguesa", "copas"]}
+{"q": "no sé ni lo que quiero, pero lo quiero ya", "si": {"rapido": 2, "raro": 2, "barrio": 1}, "no": {"largo": 2}, "tipos": ["callejera", "secreto"]}
+{"q": "me da igual todo con tal de no cocinar", "si": {"contundente": 2, "rapido": 2, "barato": 2}, "no": {"hacer": 2}, "tipos": ["callejera", "pizza", "asiatico"]}
+{"q": "Madrid y yo estamos en crisis, reconcílianos", "si": {"bonito": 3, "wow": 2, "secreto": 2, "historia": 1}, "no": {}, "tipos": ["mirador", "secreto", "parque"]}
+{"q": "qué gustito da no tener prisa", "si": {"largo": 3, "tranquilo": 2, "relax": 1}, "no": {"rapido": 3}, "tipos": ["cafe", "parque"]}
+{"q": "me pican los pies por salir", "si": {"animado": 2, "aventura": 1, "hacer": 2}, "no": {"relax": 2}, "tipos": ["evento", "mercado"]}
+{"q": "tengo el ánimo por los suelos y la cartera también", "si": {"barato": 3, "acogedor": 2, "tranquilo": 2}, "no": {"lujo": 3}, "tipos": ["parque", "cafe", "libros"]}
+{"q": "mi mejor amigo está hecho polvo y quiero animarle", "si": {"animado": 2, "grupo": 1, "hacer": 2, "contundente": 1}, "no": {"elegante": 2}, "tipos": ["experiencia", "hamburguesa", "copas"]}
+{"q": "la peque ha sacado todo sobresalientes", "si": {"ninos": 3, "dulce": 3, "regalo": 1}, "no": {"coctel": 3, "noche": 2}, "tipos": ["helado", "pasteleria"]}
+{"q": "nos apetece sentirnos ricos por una tarde", "si": {"lujo": 3, "elegante": 3}, "no": {"barato": 3}, "tipos": ["joyas", "restaurante", "pasteleria"]}
+{"q": "huele a primavera y quiero flores por todas partes", "si": {"naturaleza": 3, "bonito": 3}, "no": {"techo": 3}, "tipos": ["parque"]}
+{"q": "otoño, hojas amarillas y manos en los bolsillos", "si": {"naturaleza": 3, "bonito": 2, "tranquilo": 2}, "no": {"techo": 2}, "tipos": ["parque"]}
+{"q": "me toca currar en festivo, anímame el descanso", "si": {"rapido": 3, "dulce": 2}, "no": {"largo": 3}, "tipos": ["pasteleria", "cafe"]}
+{"q": "salgo de guardia a las ocho de la mañana reventada", "si": {"manana": 3, "contundente": 2, "tranquilo": 2}, "no": {"noche": 2, "animado": 2}, "tipos": ["cafe", "brunch"]}
+{"q": "quiero ver algo que mis amigos no hayan visto ni en foto", "si": {"raro": 3, "secreto": 3, "wow": 1}, "no": {"primera": 3}, "tipos": ["secreto"]}
+{"q": "una tarde sin gastar ni un céntimo y sin mojarme", "si": {"barato": 3, "techo": 3}, "no": {"lujo": 3, "naturaleza": 2}, "tipos": ["museo", "centro"]}
+{"q": "estoy gafe hoy, que algo salga bien", "si": {"acogedor": 2, "dulce": 2, "primera": 1}, "no": {"aventura": 2, "raro": 2}, "tipos": ["pasteleria", "cafe"]}
+{"q": "mariposas en el estómago, quiero alargar la noche con él", "si": {"romantico": 3, "noche": 3, "largo": 1}, "no": {"grupo": 2, "ninos": 2}, "tipos": ["copas", "mirador"]}

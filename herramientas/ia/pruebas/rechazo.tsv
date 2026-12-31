@@ -1,0 +1,12 @@
+museo	nada de museos	nikako muzej	no museums please	^museo$
+museo2	algo para la tarde pero no un museo	nešto za popodne ali ne muzej	something for the afternoon but not a museum	^museo$
+sushi	comida asiatica que no sea sushi	azijska hrana ali ne sushi	asian food but not sushi	K:sushi|omakase|nigiri
+sushi2	cenar japones sin sushi	japanska večera bez sushija	japanese dinner without sushi	K:sushi|omakase|nigiri
+bares	salir de noche sin ir de bares	izlazak navečer ali bez barova	a night out but no bars	^copas$
+cafe	desayunar algo que no sea cafe ni bollos	doručak bez kave i peciva	breakfast but no coffee or pastries	^(cafe|pasteleria)$
+tiendas	no quiero tiendas	ne želim trgovine	i don't want shops	^(ropa|regalos|bolsas|zapatos|joyas|relojes|perfume|streetwear|vintage|gadgets|friki|centro)$
+parque	plan al aire libre menos parques	izlet na otvorenom osim parkova	something outdoors except parks	^parque$
+burger	cena rapida, hamburguesa no	brza večera, bez hamburgera	quick dinner, not a burger	^hamburguesa$
+pizza	comida italiana sin pizza	talijanska hrana bez pizze	italian food without pizza	^pizza$
+dulce	merendar algo que no sea dulce	užina ali ništa slatko	an afternoon snack, nothing sweet	^(pasteleria|helado)$
+ropa	regalo para ella que no sea ropa	poklon za nju ali ne odjeća	a present for her, not clothes	^(ropa|streetwear|vintage)$

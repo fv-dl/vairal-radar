@@ -18,7 +18,7 @@ Say what you feel like and vAIral Radar tells you where to go. Restaurants, cafe
 What you can do
 
 Find a place in two taps. Pick food, breakfast, drinks, clothes or museums and see the list or the map.
-Search the way you speak. For example, breakfast near Retiro tomorrow at ten.
+Search the way you speak. A small AI that runs on your phone understands what you want, even if you do not use the exact words. It sends nothing.
 See how much people talk about a place. The score comes from public figures and the app explains how.
 Vote on whether a place is worth it and see what others think.
 Check this week's pop-ups before they close.

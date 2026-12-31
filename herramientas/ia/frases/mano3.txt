@@ -1,0 +1,121 @@
+museo|muzej|museum|museo|aprender2 historia1
+museos|muzeji|museums|museo|aprender2 historia1
+parque|park|park|parque|naturaleza3
+parques|parkovi|parks|parque|naturaleza3
+jardines|vrtovi|gardens|parque|naturaleza3 bonito2
+tiendas|trgovine|shops|regalos ropa|
+ir de compras|šoping|shopping|ropa centro regalos|moda2
+centro comercial|trgovački centar|shopping centre|centro|techo2
+bares|barovi|bars|copas|noche2 animado1
+bar de copas|koktel bar|cocktail bar|copas|coctel3 noche3
+discoteca|noćni klub|nightclub|copas|noche3 musica2 animado3
+restaurante|restoran|restaurant|restaurante|
+restaurante asiático|azijski restoran|asian restaurant|asiatico|asia3
+comida asiática|azijska hrana|asian food|asiatico|asia3
+hamburguesa|hamburger|burger|hamburguesa|carne3 contundente3
+hamburguesas|hamburgeri|burgers|hamburguesa|carne3 contundente3
+pizza|pizza|pizza|pizza|contundente1
+helado|sladoled|ice cream|helado|dulce3
+pasteles|kolači|cakes|pasteleria|dulce3
+dulces|slatkiši|sweets|pasteleria|dulce3
+algo dulce|nešto slatko|something sweet|pasteleria helado|dulce3
+café|kava|coffee|cafe|cafe3
+cafetería|kafić|coffee shop|cafe|cafe3
+brunch|brunch|brunch|brunch|manana2
+tapas|tapas|tapas|espanola|castizo3 grupo1
+taberna|taverna|tavern|espanola|castizo3 vino1
+comida callejera|ulična hrana|street food|callejera|rapido3 barato2
+mercado|tržnica|market|mercado|animado2
+mercadillo|buvljak|flea market|mercado vintage|coleccion1 barato2
+ropa|odjeća|clothes|ropa|moda3
+ropa de segunda mano|rabljena odjeća|second hand clothes|vintage|moda3 barato2 alternativo1
+ropa urbana|ulična moda|streetwear|streetwear|moda3 moderno2
+zapatos|cipele|shoes|zapatos|moda3
+zapatillas|tenisice|trainers|zapatos streetwear|moda3
+bolsos|torbe|bags|bolsas|moda2 regalo1
+joyas|nakit|jewellery|joyas|regalo2 bonito2
+relojes|satovi|watches|relojes|coleccion2 lujo1
+perfume|parfem|perfume|perfume|regalo2 elegante1
+libros|knjige|books|libros|tranquilo1 aprender1
+librería|knjižara|bookshop|libros|tranquilo1
+regalos|pokloni|presents|regalos|regalo3
+recuerdos|suveniri|souvenirs|regalos|regalo3 primera1
+cómics y manga|stripovi i mange|comics and manga|friki|friki3 coleccion2
+videojuegos|videoigre|video games|friki|friki3
+tecnología|tehnologija|tech|gadgets|moderno2 friki1
+belleza|ljepota|beauty|belleza|relax1
+peluquería|frizer|hairdresser|belleza|moda1
+spa|spa|spa|belleza experiencia|relax3
+montaña|planina|mountains|montana|naturaleza3 aventura2
+senderismo|planinarenje|hiking|montana|naturaleza3 aventura2
+mirador|vidikovac|viewpoint|mirador|vistas3
+vistas|pogled|views|mirador|vistas3
+exposición|izložba|exhibition|museo evento|arte3
+teatro|kazalište|theatre|experiencia evento|arte2 noche2
+taller|radionica|workshop|experiencia|hacer3 aprender2
+actividad|aktivnost|activity|experiencia|hacer1 grupo1
+iglesia|crkva|church|secreto museo|historia3 tranquilo2
+sitio secreto|tajno mjesto|secret place|secreto|secreto3
+fotos bonitas|lijepe fotke|pretty photos|fotos|bonito3
+matcha|matcha|matcha|matcha|asia2 verde1
+tranquilo|mirno|quiet||tranquilo3
+animado|živahno|lively||animado3
+romántico|romantično|romantic||romantico3
+elegante|elegantno|elegant||elegante3
+barato|jeftino|cheap||barato3
+caro|skupo|expensive||lujo3
+lujoso|luksuzno|luxurious||lujo3
+antiguo|starinsko|old||historia3
+moderno|moderno|modern||moderno3
+raro|čudno|weird||raro3
+bonito|lijepo|pretty||bonito3
+acogedor|ugodno|cosy||acogedor3
+picante|ljuto|spicy||picante3
+carne|meso|meat||carne3
+pescado|riba|fish||mar3
+marisco|plodovi mora|seafood||mar3
+verdura|povrće|vegetables||verde3
+vegetariano|vegetarijansko|vegetarian||verde3
+vino|vino|wine||vino3
+cócteles|kokteli|cocktails|copas|coctel3
+música|glazba|music||musica3
+música en directo|živa glazba|live music|copas|musica3 noche1
+niños|djeca|children||ninos3
+con niños|s djecom|with kids||ninos3
+en grupo|u grupi|in a group||grupo3
+solo|sam|alone||solo3
+en pareja|u dvoje|as a couple||romantico3
+de noche|navečer|at night||noche3
+por la mañana|ujutro|in the morning||manana3
+rápido|brzo|quick||rapido3
+con calma|polako|taking our time||largo2 tranquilo2
+naturaleza|priroda|nature|parque montana|naturaleza3
+arte|umjetnost|art|museo|arte3
+historia|povijest|history|museo secreto|historia3
+artesanía|rukotvorine|crafts|regalos experiencia|artesano3
+turístico|turistički|touristy||primera3
+ruidoso|bučno|noisy||animado3
+sitios con cola|mjesta s redom|places with queues||animado1
+bajo techo|pod krovom|indoors||techo3
+al aire libre|na otvorenom|outdoors|parque mirador|naturaleza2
+deporte|sport|sport|experiencia|aventura3
+aventura|avantura|adventure|experiencia|aventura3
+relax|opuštanje|relax||relax3
+no quiero museos, prefiero la calle|ne želim muzeje, radije ulice|i don't want museums, i prefer the streets|fotos mercado|barrio2|aprender2 historia1 arte1
+cenar bien pero nada de carne|dobro večerati ali bez mesa|a good dinner but no meat|restaurante|verde2|carne3
+cenar sin marisco, soy alérgica|večera bez školjaka, alergična sam|dinner without shellfish, i'm allergic|restaurante||mar3
+nada picante que me sienta mal|ništa ljuto, smeta mi|nothing spicy, it upsets my stomach|restaurante||picante3
+salir esta noche pero no a una discoteca|izaći večeras ali ne u klub|go out tonight but not to a club|copas experiencia|noche2|musica1 animado2
+regalo que no sea perfume ni joyas|poklon koji nije parfem ni nakit|a gift that isn't perfume or jewellery|regalos libros|regalo3|
+algo tranquilo, no un sitio de grupos|nešto mirno, ne mjesto za grupe|somewhere calm, not a place for groups||tranquilo3|grupo3 animado3
+que no haya niños corriendo|da nema djece koja trče|no kids running around|copas restaurante|tranquilo2|ninos3
+no me gusta el dulce|ne volim slatko|i don't like sweet things|||dulce3
+no bebemos alcohol|ne pijemo alkohol|we don't drink alcohol|cafe||vino3 coctel3
+sin andar mucho|bez puno hodanja|without much walking||tranquilo1 relax1|aventura3
+nada de sitios caros|ništa skupo|nowhere expensive||barato3|lujo3
+sitio no turístico|mjesto koje nije turističko|not a touristy place||barrio2 secreto2|primera3
+no quiero hacer cola|ne želim čekati u redu|i don't want to queue||tranquilo1 rapido1|
+odio los sitios modernos|mrzim moderna mjesta|i hate trendy places||castizo2|moderno3
+cansada de cafeterías bonitas|dosta mi je lijepih kafića|tired of pretty cafes|espanola|castizo1|cafe3 bonito2
+todo menos comida japonesa|sve osim japanske hrane|anything except japanese food|restaurante espanola||asia3
+algo cultural que no aburra a un adolescente|nešto kulturno što neće dosađivati tinejdžeru|something cultural that won't bore a teenager|museo experiencia|aprender2 friki1 wow1|largo1

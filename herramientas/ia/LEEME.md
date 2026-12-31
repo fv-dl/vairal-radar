@@ -1,0 +1,72 @@
+# La IA local de vAIral Radar
+
+Una red neuronal pequeña que funciona entera en el móvil. Lee lo que se escribe en español, croata o inglés y lo compara por significado con cada sitio. Nada de lo escrito sale del teléfono: solo se descargan los pesos y los vectores de los sitios.
+
+## Qué hay
+
+| Archivo | Para qué |
+|---|---|
+| `app/ia.js` | el motor, sin dependencias: lector, buscador, parecidos y olfato |
+| `app/ia/lector.bin`, `lector.json` | los pesos del lector y los trozos de palabra que conoce |
+| `datos/ia-madrid.bin`, `ia-londres.bin` | cinco vectores de 128 números por sitio |
+| `datos/ia-madrid.json`, `ia-londres.json` | el orden de los sitios, una huella de sus textos y los parecidos con cifras |
+| `herramientas/ia.mjs` | recalcula lo anterior cuando cambian los datos |
+
+## Cada semana
+
+Después de actualizar los sitios y sus rasgos:
+
+    node herramientas/ia.mjs          calcula solo los sitios nuevos o cambiados
+    node herramientas/ia.mjs --mira   comprueba que los archivos corresponden a los datos
+
+No hacen falta Python, el maestro ni conexión. Si un sitio cierra, desaparece de los archivos. Si cambian las notas de `vm`, cambian las horquillas.
+
+## Cómo es el lector
+
+- Cada palabra se parte en la palabra entera y sus trozos de 3, 4 y 5 letras (24.000 trozos, 64 números cada uno, en 4 bits). Por eso aguanta erratas, tildes que faltan y terminaciones croatas.
+- Dos capas de atención de 128 números y media ponderada. Salen 128 números que dicen qué significa la frase, y otra salida con los 48 rasgos (busca y evita) y los 35 tipos de sitio.
+- Se entrena por destilación: el maestro, all-MiniLM-L6-v2, lee la frase en inglés, y el alumno tiene que dar lo mismo con la frase en español, en croata y en inglés. Además tiene que ordenar igual que el maestro las frases parecidas, y acertar los rasgos en las frases que los llevan puestos.
+- Para los rasgos, la mitad la pone la red y la otra mitad las veinte frases de entrenamiento más parecidas.
+- Lo que se rechaza («nada de museos», «bez sushija», «not a bar») se lee aparte y se resta. Si es una clase entera de sitios, se quita la clase.
+
+## El olfato
+
+Se probó a adivinar la nota viral de un sitio sin mirar sus vídeos, con los 970 sitios de Madrid que tienen cifras. Diez partes, con las marcas y los vídeos repetidos siempre juntos, y sin frases que hablen de redes, vídeos o colas:
+
+| Método | Orden (Spearman) | Error medio |
+|---|---|---|
+| al azar | 0,00 | 18,8 |
+| media del tipo de sitio | 0,19 | 18,1 |
+| quince vecinos por texto | 0,21 | 17,9 |
+| texto, tipo, precio, rasgos y edad | 0,25 a 0,28 | 17,5 |
+| receta elegida sin ver el examen | 0,30 (de 0,24 a 0,36) | 17,5 |
+
+No basta para dar una nota: no se enseña ninguna. Lo que se enseña son sitios parecidos con cifras de verdad y entre qué notas se mueve el 60 % central de los quince más parecidos. Con sitios que sí tienen nota, la suya cae en esa horquilla 58 de cada 100 veces. En Londres los sitios parecidos son de Madrid, porque allí no hay notas todavía, y hay que decirlo.
+
+El número de cuentas (`vc`) no se pudo usar: solo lo tienen los sitios sin nota.
+
+## Volver a entrenar
+
+Hace falta Python 3.11 o más con `numpy jax optax onnxruntime tokenizers wordfreq scipy scikit-learn`, y el maestro en `maestro/x/onnx/` (`model.onnx` y `tokenizer.json` de all-MiniLM-L6-v2 en formato ONNX). Todo desde esta carpeta:
+
+    python palabras/lee_nb.py       lee Numberbatch 19.08 (es.npy, en.npy y sh.npy en palabras/; mirad las rutas)
+    python palabras/alinea.py       añade palabras croatas (hr.npy)
+    python lexico.py                cada palabra, con sus vecinas en inglés
+    python prepara.py               junta frases, plantillas y textos con los vectores del maestro
+    python alumno.py a1 pasos=6000 d=128 ff=384
+    python alumno.py b1 desde=a1.pkl pasos=5000 lr=1.5e-3 pr=3 q4=1 d=128 ff=384
+    python frases.py b1.pkl && python exporta.py b1.pkl 1
+    node ../ia.mjs
+
+`alumno.py` guarda cada mil pasos y dice cuánto acierta con las frases de ajuste. En cuatro núcleos compartidos tarda entre 20 y 35 minutos por vuelta. `ejes.npy` (los 128 ejes del maestro) se calcula una vez: si se borra, hay que empezar de cero o pasar `rota.py`.
+
+Para medir: `node mia.mjs prueba`, `node kapa.mjs prueba`, `node rechazo.mjs` y `node horquilla.mjs`. Las frases de `pruebas/` no entran nunca en el entrenamiento: `prepara.py` quita las iguales y las que comparten siete de cada diez palabras. No las uséis para decidir nada: para eso están las de `ajuste.tsv`.
+
+## De dónde sale y con qué licencia
+
+- **all-MiniLM-L6-v2**, de sentence-transformers. Apache 2.0. Solo se usa para entrenar; no se reparte.
+- **ConceptNet Numberbatch 19.08**, de Robyn Speer, Joshua Chin y Catherine Havasi. CC BY-SA 4.0. Da las parejas de palabras entre idiomas. Para las palabras croatas que faltan se alinearon los vectores de `hr_core_news_lg` de spaCy, también CC BY-SA 4.0.
+- **wordfreq**, de Robyn Speer. Código Apache 2.0, datos CC BY-SA 4.0. Dice qué palabras son frecuentes.
+- Las frases de `frases/` y `pruebas/` están escritas para este proyecto. No hay ninguna de usuarios.
+
+Por Numberbatch, `app/ia/lector.bin` y `lector.json` se comparten con la licencia CC BY-SA 4.0. Está escrito en `app/ia/LICENCIA.txt`.

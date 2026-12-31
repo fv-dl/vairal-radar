@@ -1,0 +1,13 @@
+// El olfato: para cada sitio sin cifras, los sitios más parecidos de Madrid que sí las tienen, entre qué notas se mueven y en qué se parecen.
+// No adivina una nota: se probó y no hay bastante acierto (ver LEEME.md). Las notas de Londres se comparan con sitios de Madrid.
+import fs from 'fs'; import { dirname, join } from 'path'; import { fileURLToPath } from 'url'; import { abreRasgos } from '../../app/cerebro.js';
+const R = join(dirname(fileURLToPath(import.meta.url)), '../..'), J = f => JSON.parse(fs.readFileSync(join(R, f), 'utf8')), D = 128, ASP = 5, VEC = 15;
+export function cerca({ madrid, londres }) {
+  const JR = J('datos/rasgos.json'), K = JR.rasgos, ra = { madrid: abreRasgos(JR), londres: abreRasgos(J('datos/rasgos-londres.json')) }, de = {};
+  for (const [c, X] of [['madrid', madrid], ['londres', londres]]) if (X) de[c] = X.S.map((p, i) => { const v = Float32Array.from(X.V.subarray(i * ASP * D, (i + 1) * ASP * D)); v.fill(0, 0, D); for (let a = 1; a < ASP; a++) { let m = 0; for (let j = 0; j < D; j++) m += v[a * D + j] ** 2; m = 1 / (Math.sqrt(m * (ASP - 1)) || 1); for (let j = 0; j < D; j++) v[a * D + j] *= m; } const t = ra[c].get(p.id) || new Float32Array(K.length), h = Math.hypot(...t) || 1; return { p, i, v, r: t, u: t.map(x => x / h) }; });
+  const con = de.madrid.filter(x => x.p.vm?.length), pun = (a, b) => { let s = 0, t = 0; for (let j = 0; j < a.v.length; j++) s += a.v[j] * b.v[j]; for (let j = 0; j < a.u.length; j++) t += a.u[j] * b.u[j]; return s + .5 * t + (a.p.t === b.p.t ? .2 : 0) - (a.p.k === b.p.k ? 0 : .5); };
+  // el nombre no cuenta: AllSaints no se parece a una iglesia
+  return { de, con, K, vecinos: (x, fuera = () => false, n = VEC) => con.filter(y => y !== x && !fuera(y)).map(y => [pun(x, y), y]).sort((a, b) => b[0] - a[0]).slice(0, n).map(a => a[1]) };
+}
+export const horquilla = L => { const y = L.map(x => x.p.vm[0]).sort((a, b) => a - b), q = f => { const t = f * (y.length - 1), i = Math.floor(t); return y[i] + (t - i) * ((y[i + 1] ?? y[i]) - y[i]); }; return [Math.round(q(.2)), Math.round(q(.8))]; };
+export function olfatea(C) { const { de, K, vecinos } = cerca(C); for (const c in de) { const O = {}, N = {}; for (const x of de[c]) { if (x.p.vm?.length) continue; const L = vecinos(x), [a, b] = horquilla(L), tres = L.slice(0, 3), r = K.map((k, j) => [k, x.r[j] * tres.reduce((s, y) => s + y.r[j], 0) / 3]).filter(z => z[1] >= .3).sort((a, b) => b[1] - a[1]).slice(0, 3).map(z => z[0]); O[x.p.id] = [null, a, b, tres.map(y => y.i), r]; if (c !== 'madrid') for (const y of tres) N[y.i] = [y.p.id, y.p.n, y.p.vm[0]]; } C[c].O = O; if (c !== 'madrid') C[c].N = N; } }

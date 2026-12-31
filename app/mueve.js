@@ -76,7 +76,8 @@ function ajusta(A, B, z = 15) { if (!A.P.length) return;
 }
 // Hace el cambio y anima la diferencia
 export function cambia(f) {
-  barre(); clearTimeout(luegoT); if (dentro || !vivo() || abiertaH()) return f(); dentro = true; const v = pantalla(), k = cual(), M0 = document.body.dataset.m, r0 = v.getBoundingClientRect(), est = history.state?.v, otra = est && 'v-' + est !== v.id; let r, A, C = [], hijos = [], rueda = [];
+  if (dentro) return f(); barre(); clearTimeout(luegoT); if (!vivo() || abiertaH()) return f(); dentro = true; // un cambio dentro de otro no barre: dejaría a medias la salida del primero
+  const v = pantalla(), k = cual(), M0 = document.body.dataset.m, r0 = v.getBoundingClientRect(), est = history.state?.v, otra = est && 'v-' + est !== v.id; let r, A, C = [], hijos = [], rueda = [];
   try {
     if (otra) { A = { k, M: quienes(v), van: [] }; const ma = v.id === 'v-radar' && $('mapa'), mr = ma && scrollY > 0 && ma.getBoundingClientRect(), fin = aparta({ e: v, r: r0, d: getComputedStyle(v).display }, M0); A.van.push({ e: v, fin }); if (mr) { const top = ma.getBoundingClientRect().top; if (Math.abs(top - mr.top) > 1) { ma.style.top = mr.top - r0.top + 'px'; restos.push(() => { ma.style.top = ''; }); } } } // el mapa se queda pegado donde estaba
     else { const t = performance.now() - toque.t < 900 && toque.e?.closest?.('.teja, .col, .popB, .sw, #abreM, #atr, [data-rank], [data-verab], [data-ir]'); A = { k, van: [], ...(t ? { raiz: v, P: [], M: quienes(v) } : saca(v)) }; // si se va a otra pantalla no hace falta medir pieza a pieza
