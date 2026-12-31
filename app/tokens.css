@@ -8,7 +8,8 @@
   --t-xs: 0.8125rem; --t-sm: 0.9375rem; --t-md: 1rem; --t-lg: 1.2rem; --t-xl: 1.625rem; --t-2xl: 2.125rem;
   --papel: oklch(95.5% 0.006 250); --papel-2: oklch(91% 0.009 250); --blanco: oklch(99.5% 0.003 250); --tinta: oklch(16% 0.014 262); --tinta-2: oklch(44% 0.016 260); --raya: oklch(82% 0.011 250);
   --cobalto: oklch(51% 0.22 264); --cobalto-2: oklch(93% 0.035 262); --ambar: oklch(81% 0.16 82); --ambar-2: oklch(94% 0.06 88); --cielo: #a6dcff; --cielo-2: #d9f0ff; --coral: #ff7a45; --crema: #fff6e8; --marino: #1b1b3a; --verde: oklch(49% 0.13 152); --rojo: oklch(51% 0.2 27); --baya: #8c0d3c;
-  --k0: var(--tinta); --k1: oklch(53% 0.2 27); --k2: oklch(56% 0.13 55); --k3: oklch(43% 0.17 340); --k4: oklch(47% 0.2 264); --k5: oklch(47% 0.12 155); --k6: oklch(50% 0.11 232);
+  --k0: var(--tinta); --k1: oklch(53% 0.2 27); --k2: oklch(56% 0.13 55); --k3: oklch(43% 0.17 340); --k4: oklch(47% 0.2 264); --k5: oklch(47% 0.12 155); --k6: oklch(50% 0.11 232); --k7: oklch(35% 0.08 262); --k8: oklch(47% 0.18 300);
+  --ocre: oklch(47% 0.105 70); --velo-2: oklch(99.5% 0.003 250 / 0.16); --velo-3: oklch(99.5% 0.003 250 / 0.42);
   --v0: oklch(80% 0.011 250); --v1: #a6dcff; --v2: oklch(81% 0.16 82); --v3: #ff7a45; --v4: oklch(53% 0.2 27); --vt0: oklch(44% 0.016 260); --vt1: oklch(44% 0.12 245); --vt2: oklch(46% 0.1 75); --vt3: oklch(48% 0.16 40); --vt4: oklch(48% 0.2 27);
   --fondo: var(--papel); --texto: var(--tinta); --texto-2: var(--tinta-2); --ok: var(--verde); --mal: var(--rojo); --foco: var(--cobalto); --velo: oklch(16% 0.014 262 / 0.5); --barrido: oklch(51% 0.22 264 / 0.42); --disco: oklch(51% 0.22 264 / 0.07); --halo: oklch(99.5% 0.003 250 / 0.9);
   --letra: "Archivo", "Helvetica Neue", Arial, sans-serif; --cifra: "Young Serif", Georgia, serif; --estrecha: 68%;

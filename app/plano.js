@@ -17,16 +17,25 @@ function carga(k) { let t = vivas.get(k); if (t) { vivas.delete(k); vivas.set(k,
 const EXP = (z, P) => { if (z <= P[0]) return P[1]; for (let i = 2; i < P.length; i += 2) if (z <= P[i]) { const a = P[i - 2], f = (1.5 ** (z - a) - 1) / (1.5 ** (P[i] - a) - 1); return P[i - 1] + (P[i + 1] - P[i - 1]) * f; } return P.at(-1); };
 const MEN = [12, 0.6, 13, 1.1, 16, 7, 19, 36], MENB = [13, 1.8, 16, 9.4, 19, 40], GOR = [9, 1, 13, 3.4, 16, 12, 19, 56], GORB = [9, 1.7, 13, 5, 16, 15, 19, 60];
 // clave de los datos, color, ancho según el acercamiento, desde qué acercamiento
-const LINEAS = [['r', '#a9d0ea', [10, 1.2, 14, 3, 18, 9], 9], ['x', '#d9d3c2', GOR, 12, [2, 2]], ['1', '#c9cfd9', MENB, 14, 0, 0.62], ['2', '#c6ccd6', MENB, 13], ['2t', '#c6ccd6', MENB, 13, 0, 1.12], ['3', '#c9bd9d', GORB, 11, 0, 0.88], ['4', '#c9bd9d', GORB, 9], ['5', '#c2b184', GORB, 7],
-  ['f', '#ffffff', [14, 0.7, 17, 3, 19, 6], 14], ['q', '#ffffff', [14, 1.6, 17, 8, 19, 26], 14], ['1', '#ffffff', MEN, 14, 0, 0.62], ['2', '#ffffff', MEN, 12], ['2t', '#ffffff', MEN, 12, 0, 1.12], ['3', '#fdf6e2', GOR, 10, 0, 0.88], ['4', '#fbf0d6', GOR, 9], ['5', '#f7e4b4', GOR, 7], ['t', '#aeb5c1', [11, 0.7, 16, 2.2], 11]];
+const LINEAS = [['r', '#a6dcff', [10, 1.2, 14, 3, 18, 9], 9], ['x', '#d3d9e2', GOR, 12, [2, 2]], ['1', '#d3d9e2', MENB, 14, 0, 0.62], ['2', '#d0d6e0', MENB, 13], ['2t', '#d0d6e0', MENB, 13, 0, 1.12], ['3', '#c5ccd8', GORB, 11, 0, 0.88], ['4', '#bcc4d2', GORB, 9], ['5', '#b3bccc', GORB, 7],
+  ['f', '#ffffff', [14, 0.7, 17, 3, 19, 6], 14], ['q', '#ffffff', [14, 1.6, 17, 8, 19, 26], 14], ['1', '#ffffff', MEN, 14, 0, 0.62], ['2', '#ffffff', MEN, 12], ['2t', '#ffffff', MEN, 12, 0, 1.12], ['3', '#ffffff', GOR, 10, 0, 0.88], ['4', '#ffffff', GOR, 9], ['5', '#ffffff', GOR, 7], ['t', '#aeb5c1', [11, 0.7, 16, 2.2], 11]];
 async function dibuja(cv, z, x, y, lado) {
   const g = trozo(z, x, y), t = carga(g.k), casas = z >= 15 && g.z === FIN ? carga(g.k + 'e').va.catch(() => null) : null; await t.va; const c = await casas;
   const e = Math.min(2, devicePixelRatio || 1), ctx = cv.getContext('2d'); cv.width = cv.height = lado * e; if (!ctx) throw new Error('lienzo');
   const q = 2 ** (z - g.z), k = lado * e * q / 4096, dx = (x - g.x * q) * lado * e, dy = (y - g.y * q) * lado * e; ctx.fillStyle = '#e6e9ee'; ctx.fillRect(0, 0, cv.width, cv.height); ctx.setTransform(k, 0, 0, k, -dx, -dy); ctx.lineCap = ctx.lineJoin = 'round';
   const de = (T, n) => T.d[n] && (T.p[n] ||= trazo(T.d[n]));
-  for (const [n, color] of [['g', '#cfe4cf'], ['p', '#c5e0c6'], ['a', '#a9d0ea']]) { const p = de(t, n); if (p) { ctx.fillStyle = color; ctx.fill(p, 'evenodd'); } }
-  if (c) { const p = de(c, 'e'); if (p) { ctx.fillStyle = '#d2d7e0'; ctx.fill(p, 'evenodd'); } }
+  for (const [n, color] of [['g', '#d8e8da'], ['p', '#cfe5d2'], ['a', '#a6dcff']]) { const p = de(t, n); if (p) { ctx.fillStyle = color; ctx.fill(p, 'evenodd'); } }
+  if (c) { const p = de(c, 'e'); if (p) { ctx.fillStyle = '#d9dee6'; ctx.fill(p, 'evenodd'); } }
   for (const [n, color, w, min, raya, f = 1] of LINEAS) { if (z < min) continue; const p = de(t, n); if (!p) continue; const a = EXP(z, w) * f * e / k; ctx.setLineDash(raya ? raya.map(v => v * a) : []); ctx.strokeStyle = color; ctx.lineWidth = a; ctx.stroke(p); }
+}
+// Un trozo quieto alrededor de un punto, solo en blanco: la cabecera de cada ficha pone debajo su color
+export async function recorte(cv, [la, lo], z = 15) {
+  if (!INDICE) await prepara(); const w = cv.clientWidth, h = cv.clientHeight, e = Math.min(2, devicePixelRatio || 1), ctx = cv.getContext('2d'), n = 2 ** z, L1 = 512, r = la * Math.PI / 180; if (!w || !ctx) return; cv.width = w * e; cv.height = h * e;
+  const cx = (lo + 180) / 360 * n, cy = (1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2 * n, x0 = Math.floor(cx - w / 2 / L1), x1 = Math.floor(cx + w / 2 / L1), y0 = Math.floor(cy - h / 2 / L1), y1 = Math.floor(cy + h / 2 / L1);
+  for (let x = x0; x <= x1; x++) for (let y = y0; y <= y1; y++) { const g = trozo(z, x, y), t = carga(g.k), c = g.z === FIN ? await carga(g.k + 'e').va.catch(() => null) : null; try { await t.va; } catch { continue; } if (!cv.isConnected) return;
+    const q = 2 ** (z - g.z), k = L1 * e * q / 4096, px = ((x - cx) * L1 + w / 2) * e, py = ((y - cy) * L1 + h / 2) * e, de = (T, m) => T?.d[m] && (T.p[m] ||= trazo(T.d[m])); ctx.save(); ctx.beginPath(); ctx.rect(Math.floor(px), Math.floor(py), Math.ceil(L1 * e) + 1, Math.ceil(L1 * e) + 1); ctx.clip(); ctx.setTransform(k, 0, 0, k, px - (x - g.x * q) * L1 * e, py - (y - g.y * q) * L1 * e); ctx.lineCap = ctx.lineJoin = 'round';
+    ctx.fillStyle = 'rgba(255,255,255,.22)'; for (const m of ['g', 'p', 'a']) { const p = de(t, m); if (p) ctx.fill(p, 'evenodd'); } const p = de(c, 'e'); if (p) { ctx.fillStyle = 'rgba(255,255,255,.2)'; ctx.fill(p, 'evenodd'); }
+    ctx.strokeStyle = '#fff'; for (const [m, , a, min, , f = 1] of LINEAS.slice(8)) { const p = m !== 't' && z >= min && de(t, m); if (!p) continue; ctx.lineWidth = EXP(z, a) * f * e / k; ctx.stroke(p); } ctx.restore(); }
 }
 const LADO = 512;
 export const Calles = L.GridLayer.extend({ options: { tileSize: LADO, minZoom: 1, maxZoom: 20, keepBuffer: 1, updateWhenIdle: false, updateWhenZooming: false }, createTile(c, listo) { const cv = document.createElement('canvas'); cv.style.width = cv.style.height = LADO + 'px'; dibuja(cv, c.z - 1, c.x, c.y, LADO).then(() => { listo(null, cv); this.fire('hecho'); }, e => { listo(e, cv); this.fire('falla'); }); return cv; },

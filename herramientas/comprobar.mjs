@@ -11,7 +11,7 @@ for (const p of S) {
   const e = x => mal.push(`${p.id}: ${x}`), v = x => ojo.push(`${p.id}: ${x}`);
   if (!/^[a-z0-9-]+$/.test(p.id || '') || ids.has(p.id)) e('id repetido o raro'); ids.add(p.id);
   if (!p.n || !p.a || !p.b) e('falta nombre, dirección o barrio'); if (!TIPOS[p.t]) e('tipo ' + p.t); if (!['food', 'shop', 'spot'].includes(p.k)) e('clase ' + p.k);
-  if (!Array.isArray(p.ll) || p.ll[0] < 39.7 || p.ll[0] > 41.3 || p.ll[1] < -4.8 || p.ll[1] > -3) e('coordenadas ' + p.ll);
+  if (!Array.isArray(p.ll) || p.ll[0] < 39.7 || p.ll[0] > 41.3 || p.ll[1] < -4.8 || p.ll[1] > -2.5) e('coordenadas ' + p.ll);
   if (!Array.isArray(p.w) || !p.w[0]) e('sin texto'); for (const k of ['w', 'g', 'p', 'bk', 'sp', 'ex']) if (p[k]) { if (!p[k][1]) v('sin croata en ' + k); for (const s of p[k]) { if (/[!¡•·—–“”]/.test(s.replace(/Yu-Gi-Oh!/g, ''))) v(`estilo en ${k}: ${s.slice(0, 60)}`); if (/undefined|null|https?:/.test(s)) e('texto roto en ' + k); } }
   if (p.h) { if (p.h.length !== 7) e('horario sin 7 días'); for (const h of p.h) if (h && h !== 'cerrado' && !h.split(', ').every(TR)) e('horario ' + h); }
   if (p.hx) for (const [d, h] of Object.entries(p.hx)) { if (!FE.test(d)) e('día especial ' + d); if (d < D.actualizado) v('día especial ya pasado: ' + d); if (h && h !== 'cerrado' && !h.split(', ').every(TR)) e('horario especial ' + h); }
