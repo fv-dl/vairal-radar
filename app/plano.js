@@ -10,7 +10,7 @@ function caminos(s) { const R = []; let i = 0; const n = s.length; while (i < n)
 const trazo = s => { const p = new Path2D(); for (const P of caminos(s)) { p.moveTo(P[0], P[1]); for (let i = 2; i < P.length; i += 2) p.lineTo(P[i], P[i + 1]); } return p; }; // sin closePath: al rellenar se cierra solo, y llamarlo miles de veces congelaba el mapa
 
 const DIR = CIU.plano, FIN = 14, vivas = new Map(); let INDICE = null, fallos = 0; export const fallan = () => fallos;
-const baja = u => fetch(DIR + u).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
+const baja = u => fetch(DIR + u, { signal: AbortSignal.timeout?.(15000) }).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
 export const prepara = () => baja('indice.json').then(j => { INDICE = Object.fromEntries(Object.entries(j).map(([z, a]) => [z, new Set(a)])); });
 // el trozo más detallado que tenemos para ese hueco: si no hay, el de más arriba
 function trozo(z, x, y) { let d = Math.min(z, FIN); x >>= z - d; y >>= z - d; while (d > 0 && !INDICE[d]?.has(`${x}-${y}`)) { d--; x >>= 1; y >>= 1; } return { z: d, x, y, k: `${d}/${x}-${y}` }; }
@@ -42,7 +42,7 @@ export async function recorte(cv, [la, lo], z = 15) {
 const LADO = 512;
 export const Calles = L.GridLayer.extend({ options: { tileSize: LADO, minZoom: 1, maxZoom: 20, keepBuffer: 1, updateWhenIdle: false, updateWhenZooming: false }, createTile(c, listo) { const cv = document.createElement('canvas'); cv.style.width = cv.style.height = LADO + 'px'; dibuja(cv, c.z - 1, c.x, c.y, LADO).then(() => { listo(null, cv); this.fire('hecho'); }, e => { listo(e, cv); this.fire('falla'); }); return cv; },
   // si el móvil ha tirado algún trozo para ahorrar memoria, se dibuja otra vez
-  repasa() { for (const k in this._tiles) { const t = this._tiles[k], cv = t.el; if (t.loaded && cv.width && cv.getContext('2d').getImageData(cv.width >> 1, cv.height >> 1, 1, 1).data[3] === 0) dibuja(cv, t.coords.z - 1, t.coords.x, t.coords.y, LADO).catch(() => {}); } },
+  repasa() { for (const k in this._tiles) { const t = this._tiles[k], cv = t.el; if (t.loaded && cv.width && cv.getContext('2d').getImageData(cv.width >> 1, cv.height >> 1, 1, 1).data[3] === 0) dibuja(cv, t.coords.z - 1, t.coords.x, t.coords.y, LADO).then(() => { cv.classList.add('leaflet-tile-loaded'); cv.style.opacity = 1; this.fire('hecho'); }, () => this.fire('falla')); } },
 });
 
 // los nombres van en un lienzo aparte, para que ninguno quede cortado ni pise a otro
