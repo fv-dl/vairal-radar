@@ -151,6 +151,8 @@ footer { margin-top: var(--s5); border-top: var(--borde); display: grid; gap: va
 @media (max-width: 359px) { .antojos.tres button { font-size: var(--t-xs); } .cols, .planes { grid-template-columns: minmax(0, 1fr); } .col { min-height: 0; } .med { grid-template-columns: minmax(0, 1fr); } .med svg:not(.i) { max-width: 150px; } .antojos { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } .cono { display: none; } }
 
+#pfE { display: block; margin: 0 auto var(--s5); } #pfE[hidden] { display: none; }
+
 /* móviles pequeños: va al final para mandar sobre lo de arriba */
 @media (max-width: 400px) { .teja b { font-size: clamp(0.86rem, 4.4vw, 1.08rem); } .teja small { font-size: clamp(0.74rem, 3.5vw, 0.84rem); } }
 @media (max-width: 359px) { .rc { padding: 0 var(--s1) 0 var(--s2); } .rc b { font-size: 0.98rem; } .sw .i, .tarj .pv { display: none; } .cart b { font-size: 1.32rem; } }

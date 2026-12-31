@@ -151,7 +151,7 @@ function pinta(encaja) {
 }
 function pintaCasa(R) {
   $('tit').textContent = 'vAIral Radar Madrid'; document.title = 'vAIral Radar Madrid'; $('cd').textContent = dondeT(R.E); $('cw').textContent = cuandoT(R.E); $('enr').innerHTML = PIP?.tarjeta() || ''; if (!$('deco').children.length) $('deco').innerHTML = `<span id="decoG"></span><button type="button" class="decoB" data-ir="planes" aria-label="${t('nPip')}">${pip()}${nuska()}</button>`;
-  $('decoG').innerHTML = PF ? '' : `<span class="globo"><button type="button" data-pf>${t('pfCas')}</button><button type="button" class="x" data-pfno aria-label="${t('cerrar')}">${ic('cierra')}</button></span>`;
+  $('pfE').hidden = !PF; $('pfE').textContent = t(PF && !PF.no ? 'pfCam' : 'pfCas'); $('decoG').innerHTML = PF ? '' : `<span class="globo"><button type="button" data-pf>${t('pfCas')}</button><button type="button" class="x" data-pfno aria-label="${t('cerrar')}">${ic('cierra')}</button></span>`;
   // Cuántos hay abiertos detrás de cada puerta. En un día raro, cuántos hay
   const raro = !!avisoDe(A.f), en = p => S.b ? p.b === S.b : S.zo === 'T' ? !p.z : S.zo === 'F' ? !!p.z : p.m <= RADIO, N = TEJAS.map(() => [0, 0]); D.forEach(p => { if (!en(p) || (p.esp?.[0] ?? 2) < 2 && !p.sp) return; const s = p.si ?? sit(p); TEJAS.forEach((x, i) => { if (CATN[x.k].t.includes(p.t)) { if (s === 0) N[i][0]++; if (s < 3) N[i][1]++; } }); });
   $('tejas').innerHTML = TEJAS.map((x, i) => { const [a, n] = N[i], y = a && !raro ? a === 1 ? t('ab1') : t('abN', { n: a }) : cuantos(n); return `<button type="button" class="teja k${x.c}" data-teja="${x.k}">${ic(x.i)}<b>${nomTe(x)}</b><small>${y}</small></button>`; }).join('');
