@@ -10,8 +10,8 @@ export const TL = {
 export const CASTIZO = ['muy británico', 'vrlo britansko', 'very British'];
 // Los puntos son peniques
 export const PL = {
-  nuestro: ['Nuestro Londres', 'Naš London', 'Our London'], chatPh: ['Cenar barato, ¿abre el British?', 'Jeftina večera, radi li British?', 'Cheap dinner, is the British Museum open?'],
-  chatEj: [['Un café bonito cerca', '¿A qué hora abre el British Museum mañana?', 'Cenar barato en Soho', 'Relojes y luego merendar'], ['Lijep kafić u blizini', 'Kada sutra radi British Museum?', 'Jeftina večera u četvrti Soho', 'Satovi, zatim nešto slatko'], ['A pretty café nearby', 'What time does the British Museum open tomorrow?', 'Cheap dinner in Soho', 'Watches, then something sweet']],
+  nuestro: ['Nuestro Londres', 'Naš London', 'Our London'], chatPh: ['Cenar barato, ¿abre el British?', 'Jeftina večera, radi li British?', 'Cheap dinner, museum hours'],
+  chatEj: [['Un café bonito cerca', '¿A qué hora abre el British Museum mañana?', 'Cenar barato en Soho', 'Relojes y luego merendar'], ['Lijep kafić u blizini', 'Kada sutra radi British Museum?', 'Jeftina večera u četvrti Soho', 'Satovi, zatim nešto slatko'], ['A pretty café nearby', 'When does the British Museum open?', 'Cheap dinner in Soho', 'Watches, then something sweet']],
   vais: ['Primero id a {b}: unos {m} min en metro.', 'Prvo idite do četvrti {b}: oko {m} min metroom.', 'First go to {b}: about {m} min by tube.'], vaisC: ['Primero id a {b}: unos {m} min en metro.', 'Prvo idite ovamo: {b}. Oko {m} min metroom.', 'First go to {b}: about {m} min by tube.'], enMetro: ['Unos {m} min en metro', 'Oko {m} min metroom', 'About {m} min by tube'],
   pregX: ['No conozco esa calle. Probad con una estación de metro o un barrio.', 'Ne znam tu ulicu. Pokušajte sa stanicom metroa ili četvrti.', "I don't know that street. Try a tube station or an area."],
   enviarRT: ['Una ruta viral por Londres', 'Viralna ruta po Londonu', 'A viral route around London'], postalT: ['Nuestra ruta por Londres', 'Naša ruta po Londonu', 'Our route around London'],

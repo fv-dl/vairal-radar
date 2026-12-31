@@ -164,9 +164,9 @@ function cuandoDice(W, crudo) {
 // Quita del texto las palabras de un trozo entendido
 export const sinTrozo = (crudo, txt) => { if (!txt) { SINHORA = plano(enIngles() ? abre(crudo).es : crudo); memo.clear(); return crudo; } const en = enIngles() ? sinTrozoEn(crudo, txt) : null; if (en !== null) return en; const T = txt.split(' '), P = crudo.split(/\s+/).filter(Boolean), F = P.flatMap((x, i) => plano(moneda(x)).split(' ').filter(Boolean).map(y => [croa(y), i])); for (let i = 0; i + T.length <= F.length; i++) if (T.every((t, j) => F[i + j][0] === t)) { const q = new Set(F.slice(i, i + T.length).map(x => x[1])); return P.filter((_, k) => !q.has(k)).join(' '); } return P.join(' '); };
 // Una palabra corta vale entera o casi («zara» no es «zarajo» ni «ramen» está en «sacramental»)
-const palabra = (v, c, ini) => c.includes(' ') ? v.includes(c) : v.split(' ').some(y => ini && y.startsWith(c) && (c.length > 5 || y.length - c.length < 3) || y === c || y === c + 's' || y === c + 'es');
+const palabra = (v, c, ini) => !v.includes(c) ? false : c.includes(' ') ? true : v.split(' ').some(y => ini && y.startsWith(c) && (c.length > 5 || y.length - c.length < 3) || y === c || y === c + 's' || y === c + 'es');
 // En la descripción solo vale la palabra entera («ramen» no es «ramena»)
-const enTexto = (v, c, w, g) => c.includes(' ') ? v.includes(c) : v.split(' ').some(y => y === c || y === c + 's' || y === c + 'es' || (!g && w.length > 5 && y.startsWith(c) && y.length - c.length < 3));
+const enTexto = (v, c, w, g) => !v.includes(c) ? false : c.includes(' ') ? true : v.split(' ').some(y => y === c || y === c + 's' || y === c + 'es' || (!g && w.length > 5 && y.startsWith(c) && y.length - c.length < 3));
 // ¿El nombre lleva todas las palabras enteras? «prado» es antes el museo que una tienda de la calle del Prado
 export const seLlama = (p, pals) => pals.every(w => p.bn.split(' ').includes(w));
 export const comoLoDijo = (crudo, w) => (enIngles() ? comoEn(crudo, w) : null) ?? (String(crudo).split(/[\s,;.]+/).find(x => { const y = plano(x); return y === w || w.length > 4 && y.startsWith(raiz(w)) && y.length - w.length < 3; }) || w);
