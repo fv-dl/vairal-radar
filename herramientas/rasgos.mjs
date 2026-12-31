@@ -1,0 +1,8 @@
+// Rasgos de un sitio para el motor de Pip y Nuska: node herramientas/rasgos.mjs ID historia=3 secreto=2 vistas=1
+// 3 es lo que mejor lo define, 2 se nota mucho, 1 algo. Entre 4 y 10 rasgos. Sin rasgos, enseña los que tiene; «--faltan» dice qué sitios no tienen.
+import fs from 'node:fs'; const F = new URL('../datos/rasgos.json', import.meta.url), R = JSON.parse(fs.readFileSync(F)), AZ = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz', [id, ...X] = process.argv.slice(2), D = JSON.parse(fs.readFileSync(new URL('../datos/madrid.json', import.meta.url))).sitios;
+if (id === '--faltan') { const f = D.filter(p => !(p.id in R.r)).map(p => p.id); console.log(f.length ? f.join('\n') : 'No falta ninguno'); }
+else if (id === '--limpia') { const ids = new Set(D.map(p => p.id)); for (const k of Object.keys(R.r)) if (!ids.has(k)) { delete R.r[k]; console.log('fuera', k); } fs.writeFileSync(F, JSON.stringify(R)); }
+else if (!D.some(p => p.id === id)) { console.error('No hay ningún sitio con ese id. Rasgos que existen: ' + R.rasgos.join(' ')); process.exit(1); }
+else if (!X.length) console.log([...(R.r[id] || '').matchAll(/(.)(\d)/g)].map(m => R.rasgos[AZ.indexOf(m[1])] + '=' + m[2]).join(' ') || 'sin rasgos');
+else { const L = X.map(x => x.split('=')).map(([r, v]) => { const i = R.rasgos.indexOf(r); if (i < 0 || !/^[1-3]$/.test(v)) { console.error(`«${r}=${v}» no vale. Rasgos: ${R.rasgos.join(' ')}`); process.exit(1); } return [i, +v]; }).sort((a, b) => b[1] - a[1]); R.r[id] = L.map(([i, v]) => AZ[i] + v).join(''); fs.writeFileSync(F, JSON.stringify(R)); console.log(id, R.r[id]); }

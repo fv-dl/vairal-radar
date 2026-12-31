@@ -16,7 +16,7 @@ export const PERFIL = [
 // Puntos que gana o pierde un sitio con esas respuestas
 export function puntosPerfil(f, p, DEC) {
   if (!f || f.no) return 0; let s = 0; const T = x => [x].flat().filter(Boolean), cat = CATS.filter(c => c.t.includes(p.t)).map(c => c.id), g = T(f.gusta); if (g.some(x => cat.includes(x))) s += 14; else if (g.length) s -= 3;
-  for (const e of T(f.estilo)) s += e === 'unico' ? (p.esp?.[0] === 3 ? 10 : 0) : e === 'viral' ? (p.v ? 8 : p.vm?.[0] > 45 ? 4 : 0) : e === 'lujo' ? (p.pr > 2 ? 8 : 0) : DEC?.[e]?.(p) ? 10 : 0;
+  for (const e of T(f.estilo)) s += e === 'unico' ? (p.esp?.[0] === 3 ? 10 : 0) : e === 'viral' ? (p.v ? 8 : p.vx > 45 ? 4 : 0) : e === 'lujo' ? (p.pr > 2 ? 8 : 0) : DEC?.[e]?.(p) ? 10 : 0;
   if (f.pr === 'barato') s += p.pr === 1 ? 8 : p.pr === 3 ? -12 : p.pr > 3 ? -24 : 0; else if (f.pr === 'normal') s += p.pr === 2 ? 3 : p.pr > 3 ? -12 : 0; else if (f.pr === 'capricho') s += p.pr > 2 ? 8 : 0;
   if (f.con === 'pareja' && p.et?.includes('cita')) s += 6; if (f.con === 'ninos') s += p.et?.includes('ninos') ? 12 : p.t === 'copas' ? -40 : 0; if (f.con === 'amigos' && ['copas', 'mercado', 'callejera'].includes(p.t)) s += 4;
   return s + puntosGe(f.ge, p); }

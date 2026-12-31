@@ -2,3 +2,13 @@
 __pycache__/
 raw/
 herramientas/plano/npm/
+# nada privado ni de paso en una página pública
+.env*
+*.log
+.claude/
+capturas/
+http:*
+https:*
+*.pem
+*.key
+node_modules/

@@ -7,12 +7,10 @@ const trazo = s => { const p = new Path2D(); for (const P of caminos(s)) { p.mov
 
 const DIR = 'plano/', FIN = 14, vivas = new Map(); let INDICE = null, fallos = 0; export const fallan = () => fallos;
 const baja = u => fetch(DIR + u).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
-// En la versión de claude.ai los trozos vienen juntos por zonas, en paquetes (indice.json lleva «paq»)
-let PAQ = null; const pide = u => { const m = PAQ && u.match(/^(\d+)\/(\d+)-(\d+)/); if (!m) return baja(u); const d = m[1] - 12, k = d < 0 ? 'p-base' : `p-${m[2] >> d}-${m[3] >> d}`; if (!PAQ.has(k)) { PAQ.set(k, baja(k + '.json').catch(e => { PAQ.delete(k); throw e; })); if (PAQ.size > 14) PAQ.delete(PAQ.keys().next().value); } return PAQ.get(k).then(j => { const t = j[u.slice(0, -5)]; if (!t) throw new Error(u); return t; }); };
-export const prepara = () => pide('indice.json').then(j => { if (j.paq) PAQ = new Map(); delete j.paq; INDICE = Object.fromEntries(Object.entries(j).map(([z, a]) => [z, new Set(a)])); });
+export const prepara = () => baja('indice.json').then(j => { INDICE = Object.fromEntries(Object.entries(j).map(([z, a]) => [z, new Set(a)])); });
 // el trozo más detallado que tenemos para ese hueco: si no hay, el de más arriba
 function trozo(z, x, y) { let d = Math.min(z, FIN); x >>= z - d; y >>= z - d; while (d > 0 && !INDICE[d]?.has(`${x}-${y}`)) { d--; x >>= 1; y >>= 1; } return { z: d, x, y, k: `${d}/${x}-${y}` }; }
-function carga(k) { let t = vivas.get(k); if (t) { vivas.delete(k); vivas.set(k, t); return t; } t = { p: {}, d: null }; t.va = pide(k + '.json').then(d => { t.d = d; return t; }, e => { vivas.delete(k); fallos++; throw e; }); vivas.set(k, t); if (vivas.size > 90) vivas.delete(vivas.keys().next().value); return t; }
+function carga(k) { let t = vivas.get(k); if (t) { vivas.delete(k); vivas.set(k, t); return t; } t = { p: {}, d: null }; t.va = baja(k + '.json').then(d => { t.d = d; return t; }, e => { vivas.delete(k); fallos++; throw e; }); vivas.set(k, t); if (vivas.size > 90) vivas.delete(vivas.keys().next().value); return t; }
 
 const EXP = (z, P) => { if (z <= P[0]) return P[1]; for (let i = 2; i < P.length; i += 2) if (z <= P[i]) { const a = P[i - 2], f = (1.5 ** (z - a) - 1) / (1.5 ** (P[i] - a) - 1); return P[i - 1] + (P[i + 1] - P[i - 1]) * f; } return P.at(-1); };
 const MEN = [12, 0.6, 13, 1.1, 16, 7, 19, 36], MENB = [13, 1.8, 16, 9.4, 19, 40], GOR = [9, 1, 13, 3.4, 16, 12, 19, 56], GORB = [9, 1.7, 13, 5, 16, 15, 19, 60];

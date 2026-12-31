@@ -1,0 +1,11 @@
+Los archivos de esta carpeta (es.txt, es.bin, hr.txt, hr.bin, red.bin, red.json) son obra derivada de ConceptNet Numberbatch 19.08,
+de Robyn Speer, Joshua Chin y Catherine Havasi (Luminoso Technologies): https://github.com/commonsense/conceptnet-numberbatch
+Licencia: Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/deed.es
+
+Cambios: solo quedan palabras del español y del croata, con menos dimensiones y guardadas en números de 8 bits. red.bin y red.json son
+una red pequeña entrenada encima de esas palabras para saber qué clase de sitio pide una frase.
+Estos archivos se comparten con la misma licencia, CC BY-SA 4.0.
+
+ConceptNet Numberbatch reúne datos de ConceptNet 5 (que incluye Wiktionary, Open Mind Common Sense y otros), de word2vec (Google News),
+de GloVe (Stanford) y de OpenSubtitles 2016. Cita: Speer, Chin y Havasi, «ConceptNet 5.5: An Open Multilingual Graph of General
+Knowledge», AAAI 2017.

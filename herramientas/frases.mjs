@@ -1,7 +1,7 @@
 // Prueba lo que Pip entiende, sin navegador:  node herramientas/frases.mjs   (o con una frase: node herramientas/frases.mjs "cenar en Chueca" es 2026-12-30T16:00)
 import fs from 'fs'; import { dirname, join } from 'path'; import { fileURLToPath } from 'url';
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..'), app = join(raiz, 'app') + '/', nada = () => {}; let reloj = '2027-01-13T12:00';
-if (!process.argv[4] && !process.env.HORA) globalThis.location = { search: '?ahora=' + reloj }; else globalThis.location = { search: '?ahora=' + (reloj = process.argv[4] || process.env.HORA) };
+if (!process.argv[4] && !process.env.HORA) globalThis.location = { hostname: 'localhost', search: '?ahora=' + reloj }; else globalThis.location = { hostname: 'localhost', search: '?ahora=' + (reloj = process.argv[4] || process.env.HORA) };
 globalThis.document = { documentElement: { dataset: {}, classList: { add: nada, remove: nada, toggle: nada } }, addEventListener: nada, querySelectorAll: () => [], querySelector: () => null }; globalThis.window = {}; globalThis.fetch = () => Promise.resolve({ ok: true, json: () => [] }); globalThis.matchMedia = () => ({ matches: false }); globalThis.addEventListener = nada;
 const { TIPOS, CATS } = await import(app + 'textos.js'), B = await import(app + 'busca.js'), H = await import(app + 'horas.js'), { hueco, momentoEn } = await import(app + 'ruta.js'), { montaPip } = await import(app + 'pip.js');
 const M = JSON.parse(fs.readFileSync(join(raiz, 'datos/madrid.json'))), D = M.sitios.filter(p => TIPOS[p.t] && p.ll && (!p.un || p.un >= reloj.slice(0, 10))); H.ponFestivos(M.festivos);  D.forEach(p => { p.m0 = p.m; });

@@ -2,7 +2,7 @@
 const DE = { p: new Set(['callejera', 'pasteleria', 'helado', 'mercado', 'friki', 'gadgets', 'fotos', 'secreto', 'parque', 'vintage', 'streetwear', 'hamburguesa', 'asiatico', 'libros', 'cafe', 'pizza', 'montana', 'mirador']), n: new Set(['joyas', 'relojes', 'bolsas', 'perfume', 'belleza', 'restaurante', 'copas', 'museo', 'ropa', 'zapatos', 'experiencia', 'brunch', 'matcha', 'espanola', 'regalos', 'evento']) };
 export const deQuien = p => (p.pr >= 3 || (p.dif?.[0] ?? 0) >= 3 || (DE.n.has(p.t) && !(p.pr === 1))) ? 'n' : 'p';
 export function elige(L, q, { abierto, gusto, visto, vuelta = 0, menos }) {
-  const nota = p => (p.esp?.[0] ?? 1) * 16 + (p.vm?.[0] ?? 26) * 0.22 + (abierto(p) ? 26 : 0) + (gusto?.(p) || 0) - (visto(p.id) ? 40 : 0) - Math.min(40, p.m / 90) + (DE[q].has(p.t) ? 14 : 0) + (q === 'n' ? (p.pr >= 3 ? 18 : p.pr === 1 ? -18 : 0) + ((p.dif?.[0] ?? 0) >= 3 ? 8 : 0) : (p.pr >= 3 ? -24 : p.pr === 1 ? 12 : 0));
+  const nota = p => (p.esp?.[0] ?? 1) * 16 + (p.vx ?? 26) * 0.22 + (abierto(p) ? 26 : 0) + (gusto?.(p) || 0) - (visto(p.id) ? 40 : 0) - Math.min(40, p.m / 90) + (DE[q].has(p.t) ? 14 : 0) + (q === 'n' ? (p.pr >= 3 ? 18 : p.pr === 1 ? -18 : 0) + ((p.dif?.[0] ?? 0) >= 3 ? 8 : 0) : (p.pr >= 3 ? -24 : p.pr === 1 ? 12 : 0));
   const Y = L.filter(p => p.id !== menos).map(p => [nota(p), p]).sort((a, b) => b[0] - a[0]); return Y.length ? Y[vuelta % Math.min(Y.length, 12)][1] : null;
 }
 // ---------- Pip y Nuska se mueven ----------

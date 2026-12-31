@@ -1,6 +1,6 @@
 // Horarios y fechas, siempre en hora de Madrid
 const FMT = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
-const prueba = new URLSearchParams(location.search).get('ahora'); // solo para pruebas: ?ahora=2027-01-06T12:00
+const prueba = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) && new URLSearchParams(location.search).get('ahora'); // solo para pruebas: ?ahora=2027-01-06T12:00
 export function ahora() {
   let f, h, m;
   if (/^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(prueba || '')) { f = prueba.slice(0, 10); [h, m] = prueba.slice(11).split(':').map(Number); }
@@ -40,3 +40,6 @@ export function estado(p, A) {
   for (let i = 1; i < (p.hx ? 60 : 8); i++) { const f = masDias(A.f, i); if (p.un && f > p.un) break; if (grande(f) && p.k === 'shop' && p.hx?.[f] === undefined) continue; const t = de(i); if (t === null) return { e: 'cerrado', hoy: !hoy.length }; if (t.length) return { e: 'cerrado', hoy: !hoy.length, en: i, f, d: (A.dia + i) % 7, abre: hh(t[0][0]), festM: !!FEST[f] && p.hx?.[f] === undefined }; }
   return { e: 'cerrado', hoy: !hoy.length };
 }
+// Los datos llegan de un archivo y acaban en la página: aquí pierden cualquier carácter que pueda pasar por código
+export const limpio = s => JSON.parse(s, (k, v) => typeof v === 'string' ? v.replace(/[<>"`\\\u0000-\u001f\u200b-\u200f\u202a-\u202e\u2060-\u2069]/g, '') : v);
+export const deLey = (u, web) => { try { const x = new URL(u); return (x.protocol === 'https:' || web && x.protocol === 'http:') && !x.username && !x.password ? x.href.replace(/["'<>]/g, '') : ''; } catch { return ''; } };

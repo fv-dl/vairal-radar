@@ -1,6 +1,6 @@
 // Vídeos: un sitio por pantalla y se pasa con el dedo. Siempre es el reproductor oficial de TikTok; mientras llega se ve el cartel del sitio.
 const CASA = 'https://www.tiktok.com', ESPERA = 6500, quieto = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
-export function montaVideos({ caja, t, esc, ic, dibujo, datos, vidId, dentro, alVer, alLista, enlace }) {
+export function montaVideos({ caja, t, esc, ic, dibujo, datos, vidId, alVer, alLista, enlace }) {
   let L = [], llave = '', i = -1, resto = 0, hechos = new Map(), reloj = 0, parado = false, mira = null;
   const url = (p, solo) => `${CASA}/player/v1/${vidId(p)}?autoplay=${solo ? 1 : 0}&muted=1&loop=1&rel=0&description=0&music_info=0&controls=1`;
   const slide = n => caja.children[n], di = (f, type, value) => f?.contentWindow?.postMessage({ type, value, 'x-tiktok-player': true }, CASA);
@@ -10,7 +10,7 @@ export function montaVideos({ caja, t, esc, ic, dibujo, datos, vidId, dentro, al
   const fin = () => `<article class="vid fin" data-n="${L.length}">${`<p>${L.length ? resto > 1 ? t('sinV', { n: resto }) : resto ? t('sinV1') : t('sinV0') : t('sinTk')}</p>`}<button type="button" class="btn btn--p" data-m="">${ic('listado')}${t('verLista')}</button></article>`;
 
   function quita(n) { const x = hechos.get(n); if (!x) return; clearTimeout(x.t); x.f.remove(); hechos.delete(n); slide(n)?.classList.remove('va', 'mal', 'libre'); }
-  function trae(n, solo) { const p = L[n], s = slide(n); if (!p || !s || dentro) return s?.classList.toggle('mal', !!p && !!dentro); if (hechos.has(n)) { const x = hechos.get(n); if (solo) { x.solo = true; if (x.listo) arranca(x); } return; }
+  function trae(n, solo) { const p = L[n], s = slide(n); if (!p || !s) return; if (hechos.has(n)) { const x = hechos.get(n); if (solo) { x.solo = true; if (x.listo) arranca(x); } return; }
     if (!navigator.onLine) return s.classList.add('red'); s.classList.remove('red'); const f = document.createElement('iframe'); f.src = url(p, solo && !quieto()); f.title = `TikTok: ${p.n}`; f.allow = 'autoplay; fullscreen; encrypted-media'; f.referrerPolicy = 'strict-origin-when-cross-origin';
     const x = { f, n, solo, listo: false, va: false, t: 0 }; hechos.set(n, x); s.querySelector('.tele').prepend(f); x.t = setTimeout(() => { if (!x.listo) s.classList.add('mal'); }, ESPERA); }
   // Si el móvil no deja que empiece solo, se quita la capa y se toca directamente el vídeo

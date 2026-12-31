@@ -1,12 +1,15 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><title>vAIral Radar</title>
+<html lang="es"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ZSxKPI6xa8oYYJf2STEiexp8mQHcFSPRM9GUnwjNHhY='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><title>vAIral Radar</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="description" content="Tiendas, comida y sitios virales de Londres cerca de ti."><meta name="robots" content="noindex"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="vAIral Radar">
 <meta name="theme-color" content="#a6dcff"><link rel="apple-touch-icon" href="icono-180.png"><link rel="manifest" href="manifest.webmanifest">
 <meta property="og:title" content="vAIral Radar"><meta property="og:description" content="Lo viral de Londres que tienes más cerca."><meta property="og:image" content="logo.png">
 <link rel="icon" type="image/svg+xml" href="icono.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=Young+Serif&amp;display=swap">
+<style>
+@font-face { font-family: "Archivo"; font-weight: 100 900; font-stretch: 62% 125%; src: url(../app/letra/archivo.woff2) format("woff2"); font-display: swap; unicode-range: U+0000-00FF, U+2013-2026, U+2060, U+20AC; }
+@font-face { font-family: "Archivo"; font-weight: 100 900; font-stretch: 62% 125%; src: url(../app/letra/archivo-hr.woff2) format("woff2"); font-display: swap; unicode-range: U+0100-024F; }
+@font-face { font-family: "Young Serif"; font-weight: 400; src: url(../app/letra/young.woff2) format("woff2"); font-display: swap; unicode-range: U+0020-002E, U+0030-003A, U+20AC; }
+</style>
 <style>
 
 
@@ -1335,7 +1338,7 @@ const RI=[...FOOD.filter(f=>RGEO[f.id]).map(f=>({k:'food',id:f.id,n:f.name,g:RGE
  ...SHOPS.map(s=>({k:'shop',id:s.id,n:s.n,g:s.g,v:!!s.r,h:s.h,sub:SHN[s.z],o:s})),
  ...PLANES.filter(p=>RGEO[p.id]&&(p.id==='hp-tienda'||!p.cat.includes('compras'))).map(p=>({k:'spot',id:p.id,n:p.name,g:RGEO[p.id],v:!!p.hot||p.cat.includes('viral'),h:p.h,sub:p.area,o:p}))];
 RI.forEach(x=>{x.xy=proj(VEC.sh,...x.g);x.nw=!!(x.o.nu||x.o.nw)});
-const SEEN=new Set(ls.get('lon-seen',[]));
+const SEEN=new Set([ls.get('lon-seen',[])].flat().filter(x=>typeof x==='string'));
 let RDRAW=null;
 const seenBtn=i=>`<button type="button" class="btn" data-seen="${i}" aria-pressed="${SEEN.has(i)}">${SEEN.has(i)?'Visto. Deshacer':'Marcar como visto'}</button>`;
 document.addEventListener('click',e=>{const b=e.target.closest('[data-seen]');if(!b)return;const k=b.dataset.seen;SEEN.has(k)?SEEN.delete(k):SEEN.add(k);ls.set('lon-seen',[...SEEN]);b.setAttribute('aria-pressed',SEEN.has(k));b.textContent=SEEN.has(k)?'Visto. Deshacer':'Marcar como visto';if(RDRAW)RDRAW()});
@@ -1407,7 +1410,7 @@ function mountRadar(){const box=document.querySelector('.mapbox[data-map="sh"]')
  const fix=p=>{if(!view.isConnected){halt();return}const g=[p.coords.latitude,p.coords.longitude],a=p.coords.accuracy;say('Vuestra ubicación no sale del móvil.');if(last&&!first&&rDist(last,g)<8&&RP.a&&Math.abs(RP.a-a)<15)return;last=g;rSet({t:'gps',g,a});$('rsel').value='';const mv=first;first=false;draw(mv);if(mv&&tapped){tapped=false;const y=$('rk').getBoundingClientRect().top+scrollY-($('title')?$('title').closest('.bar').offsetHeight:0)-10;scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}};
  const bad=e=>{if(e.code===3&&last)return;if(e.code!==1&&last)return;const c=e.code;halt();say(c===1?'El móvil no ha dado permiso. Activad la ubicación para el navegador en los ajustes del móvil, recargad la página y volved a tocar el botón.':'El móvil no encuentra la señal. Probad al aire libre, o tocad el mapa donde estéis.')};
  const follow=()=>{first=true;last=null;say('Buscando vuestra ubicación');W=navigator.geolocation.watchPosition(fix,bad,{enableHighAccuracy:true,maximumAge:5000,timeout:20000});lab()};
- if(btn){btn.addEventListener('click',()=>{if(W)halt();else{tapped=true;follow()}});if(navigator.permissions&&navigator.permissions.query)navigator.permissions.query({name:'geolocation'}).then(s=>{if(s.state==='granted'&&view.isConnected&&!W)follow()},()=>{})}
+ if(btn){btn.addEventListener('click',()=>{if(W)halt();else{tapped=true;follow()}});}
  box.onsize=()=>draw(true);draw(true);const tm=setInterval(()=>{if(!view.isConnected)clearInterval(tm);else draw(false)},60000)}
 const AIN=!!(window.claude&&window.claude.use);
 const AIC=AIN?['Algo dulce y caliente','Comer andando por menos de £10','Una foto que nadie tiene','Una tienda que no hay en España','Sorpréndeme']:['Dulce','Chocolate','Hamburguesa','Foto','Reloj','Regalo'];
@@ -1552,7 +1555,7 @@ const RI=[...FOOD.filter(f=>RGEO[f.id]).map(f=>({k:'food',id:f.id,n:f.name,g:RGE
  ...SHOPS.map(s=>({k:'shop',id:s.id,n:s.n,g:s.g,v:!!s.r,h:s.h,sub:SHN[s.z],o:s})),
  ...PLANES.filter(p=>RGEO[p.id]&&(p.id==='hp-tienda'||!p.cat.includes('compras'))).map(p=>({k:'spot',id:p.id,n:p.name,g:RGEO[p.id],v:!!p.hot||p.cat.includes('viral'),h:p.h,sub:p.area,o:p}))];
 RI.forEach(x=>{x.xy=proj(VEC.sh,...x.g);x.nw=!!(x.o.nu||x.o.nw)});
-const SEEN=new Set(ls.get('lon-seen',[]));
+const SEEN=new Set([ls.get('lon-seen',[])].flat().filter(x=>typeof x==='string'));
 let RDRAW=null;
 const seenBtn=i=>`<button type="button" class="btn" data-seen="${i}" aria-pressed="${SEEN.has(i)}">${SEEN.has(i)?'Viđeno. Poništi':'Označi kao viđeno'}</button>`;
 document.addEventListener('click',e=>{const b=e.target.closest('[data-seen]');if(!b)return;const k=b.dataset.seen;SEEN.has(k)?SEEN.delete(k):SEEN.add(k);ls.set('lon-seen',[...SEEN]);b.setAttribute('aria-pressed',SEEN.has(k));b.textContent=SEEN.has(k)?'Viđeno. Poništi':'Označi kao viđeno';if(RDRAW)RDRAW()});
@@ -1624,7 +1627,7 @@ function mountRadar(){const box=document.querySelector('.mapbox[data-map="sh"]')
  const fix=p=>{if(!view.isConnected){halt();return}const g=[p.coords.latitude,p.coords.longitude],a=p.coords.accuracy;say('Vaša lokacija ne napušta mobitel.');if(last&&!first&&rDist(last,g)<8&&RP.a&&Math.abs(RP.a-a)<15)return;last=g;rSet({t:'gps',g,a});$('rsel').value='';const mv=first;first=false;draw(mv);if(mv&&tapped){tapped=false;const y=$('rk').getBoundingClientRect().top+scrollY-($('title')?$('title').closest('.bar').offsetHeight:0)-10;scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}};
  const bad=e=>{if(e.code===3&&last)return;if(e.code!==1&&last)return;const c=e.code;halt();say(c===1?'Mobitel nije dao dopuštenje. U postavkama mobitela uključite lokaciju za preglednik, ponovno učitajte stranicu i opet dodirnite gumb.':'Mobitel ne može odrediti položaj. Pokušajte na otvorenom ili dodirnite kartu tamo gdje ste.')};
  const follow=()=>{first=true;last=null;say('Tražim vašu lokaciju');W=navigator.geolocation.watchPosition(fix,bad,{enableHighAccuracy:true,maximumAge:5000,timeout:20000});lab()};
- if(btn){btn.addEventListener('click',()=>{if(W)halt();else{tapped=true;follow()}});if(navigator.permissions&&navigator.permissions.query)navigator.permissions.query({name:'geolocation'}).then(s=>{if(s.state==='granted'&&view.isConnected&&!W)follow()},()=>{})}
+ if(btn){btn.addEventListener('click',()=>{if(W)halt();else{tapped=true;follow()}});}
  box.onsize=()=>draw(true);draw(true);const tm=setInterval(()=>{if(!view.isConnected)clearInterval(tm);else draw(false)},60000)}
 const AIN=!!(window.claude&&window.claude.use);
 const AIC=AIN?['Nešto slatko i toplo','Jesti u hodu za manje od £10','Fotografija kakvu nitko nema','Trgovina koje nema u Hrvatskoj','Iznenadi me']:['Slatko','Čokolada','Burger','Fotografija','Sat','Poklon'];

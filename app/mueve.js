@@ -11,7 +11,7 @@ const mueve = (e, K, duration, o = {}) => e.animate(K, { duration, easing: LLEGA
 
 // ---------- piezas de una pantalla ----------
 const ENTERA = '.quien button > span:last-child, .globo, .col, .ab, .ctl, .rc, .cart, .cartel, .pq, .campo, .campo--g, .paso, .croquis, .med, .mesaS, .lim, .nivel, .enr, .sino, .estado, .sellos, table, dl > div, li, button, a, p, h1, h2, h3, label, textarea, select, svg, .bar', NADA = '.oculto, .abreM, .lienzo, .espera, .cred, .papel, .aquib, .tarj, iframe, .an', PRINCIPAL = '.duop > .mun, .saludo > .mun, .quien .mun';
-const DATO = ['l', 'teja', 'm', 'g', 'on', 'don', 'ver', 'reg', 's', 'c', 'b', 't', 'f', 'ant', 'plan', 'vista', 'con', 'med', 'traje', 'di', 'q', 'qui', 'w', 'z'], clave = e => { if (e.id) return '#' + e.id; const k = DATO.map(k => k in e.dataset ? k + e.dataset[k] : '').join(''); return k || e.className + '|' + e.textContent.slice(0, 80); };
+const DATO = ['l', 'teja', 'len', 'rank', 'tkv', 'm', 'g', 'on', 'don', 'ver', 'reg', 's', 'c', 'b', 't', 'f', 'ant', 'plan', 'vista', 'con', 'med', 'traje', 'di', 'q', 'qui', 'w', 'z'], clave = e => { if (e.id) return '#' + e.id; const k = DATO.map(k => k in e.dataset ? k + e.dataset[k] : '').join(''); return k || e.className + '|' + e.textContent.slice(0, 80); };
 export function saca(raiz) {
   const P = new Map(), M = {}, B = [], alto = innerHeight, ancho = innerWidth; if (!raiz) return { raiz, P, M, B };
   const mira = (x, n, pa) => { for (const e of x.children) { if (e.matches(NADA)) continue; const r = e.getBoundingClientRect(); if (r.width < 2 || r.height < 2 || r.bottom < 40 || r.top > alto || r.right < 0 || r.left > ancho) continue;

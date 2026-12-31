@@ -1,7 +1,7 @@
 // Prueba de la conversación con Pip: node herramientas/charla.cjs [url]
 // Cada grupo es una charla nueva: [idioma, [[frase, lo que debe salir, lo que no debe salir], ...]]
 const { chromium } = require('playwright');
-const URL0 = process.argv[2] || 'http://localhost:8767/', NADA = /No tengo nada|Nemam ništa/, FALLO = /undefined|NaN|\bde el\b|\ba el\b|\.\./;
+const URL0 = process.argv[2] || 'http://127.0.0.1:8767/', NADA = /No tengo nada|Nemam ništa/, FALLO = /undefined|NaN|\bde el\b|\ba el\b|\.\./;
 const P = [
   // la ruta con preguntas: pregunta lo que falta y al final la monta donde y cuando han dicho
   ['es', [['mañana quiero desayunar e ir de shopping cerca de tribunal', /Qué desayuno os apetece/], ['churros con chocolate', /Qué queréis comprar/], ['ropa y vintage', /Para quién/], ['para los dos', /Cuánto rato/], ['un par de horas', /ruta de [2345] paradas para el /]]],

@@ -25,6 +25,7 @@ export async function crearMapa(caja, { centro, textos, icono, clase, alTocar, a
   let ant = 0; setInterval(() => { if (document.hidden || quieto() || !caja.offsetParent || giro.playState !== 'running') return; const a = (giro.currentTime % VUELTA) / VUELTA * TAU;
     for (const m of pintados.values()) if (ant < a ? m.ang > ant && m.ang <= a : m.ang > ant || m.ang <= a) m.q?.animate([{ transform: 'none' }, { transform: 'scale(1.22)', offset: 0.25 }, { transform: 'none' }], { duration: 650, easing: 'ease-out' }); ant = a; }, 90);
 
+  let conNota = null; // cuando manda el viralómetro, los sitios con nota salen con su número y los demás, como puntos
   const boton = g => {
     const n = g.l.length, p = g.l[0], el = document.createElement('button'); el.type = 'button';
     if (num) { el.className = 'mk nu'; el.innerHTML = `<span class="q">${T.indexOf(p) + 1}</span>`; el.setAttribute('aria-label', `${T.indexOf(p) + 1}. ${p.n}`); }
@@ -40,12 +41,12 @@ export async function crearMapa(caja, { centro, textos, icono, clase, alTocar, a
   const pinta = (nuevos) => {
     const w = caja.clientWidth, h = caja.clientHeight, G = [], NM = []; if (!w) return;
     // Por orden de la lista: cada sitio se queda con el tamaño más grande que le toca y que cabe. Los que comparten portal van en un cuadro con su número
-    const cupo = casa ? [0, 9, 26] : [8, 24, 70], choca = (a, b, m) => Math.abs(a.x - b.x) < m + MED[b.t] + 2 && Math.abs(a.y - b.y) < m + MED[b.t] + 2, elegido = T.find(p => p.id === sel), orden = elegido && !num ? [elegido, ...T.filter(p => p !== elegido)] : T;
+    const cupo = conNota ? (casa ? [7, 12, 40] : [16, 28, 60]) : casa ? [0, 9, 26] : [8, 24, 70], choca = (a, b, m) => Math.abs(a.x - b.x) < m + MED[b.t] + 2 && Math.abs(a.y - b.y) < m + MED[b.t] + 2, elegido = T.find(p => p.id === sel), orden = elegido && !num ? [elegido, ...T.filter(p => p !== elegido)] : T;
     for (const p of orden) { const q = px(p.ll); if (q.x < -20 || q.y < -20 || q.x > w + 20 || q.y > h + 20) continue; if (num) { let dx = 0; while (G.some(o => Math.abs(o.y - q.y) < 30 && Math.abs(o.x + (o.dx || 0) - q.x - dx) < 34)) dx += 36; G.push({ x: q.x, y: q.y, dx, l: [p], t: 0 }); continue; }
       const j = G.find(g => Math.abs(g.l[0].ll[0] - p.ll[0]) < 0.00007 && Math.abs(g.l[0].ll[1] - p.ll[1]) < 0.00009); if (j && p.id !== sel && j.l[0].id !== sel && !casa) { if (j.l.length === 1 && j.t > 1) { if (G.some(g => g !== j && choca(j, g, MED[1]))) continue; j.t = 1; } j.l.push(p); continue; }
-      const g = { x: q.x, y: q.y, l: [p] }; for (let n = p.id === sel ? 0 : cupo[0] > 0 ? 0 : cupo[1] > 0 ? 1 : 2; n < 3; n++) if ((cupo[n] > 0 || p.id === sel) && !G.some(o => choca(g, o, MED[n]))) { g.t = n; break; } if (g.t === undefined) { if (p.id === sel) g.t = 0; else continue; } cupo[g.t]--; G.push(g); }
+      const g = { x: q.x, y: q.y, l: [p] }; for (let n = p.id === sel ? 0 : conNota && !conNota(p) ? 2 : cupo[0] > 0 ? 0 : cupo[1] > 0 ? 1 : 2; n < 3; n++) if ((cupo[n] > 0 || p.id === sel) && !G.some(o => choca(g, o, MED[n]))) { g.t = n; break; } if (g.t === undefined) { if (p.id === sel) g.t = 0; else continue; } cupo[g.t]--; G.push(g); }
     const quedan = new Map(), c0 = px(yo), va = vivo(), antes = new Map(), ahora = new Map(), diag = Math.hypot(w, h), salen = nuevos || pintados; if (va) for (const [k, m] of salen) if (m.ll) { const q = px(m.ll); for (const id of k.split(' ')) if (id[0] !== '~') antes.set(id, q); }
-    for (const g of G) { const k = g.l.map(p => p.id).join(' ') + (g.l.length > 1 || num ? '' : ' ~' + g.t); let m = pintados.get(k);
+    for (const g of G) { const k = g.l.map(p => p.id).join(' ') + (g.l.length > 1 || num ? '' : ' ~' + g.t + (conNota?.(g.l[0]) ? 'n' : '')); let m = pintados.get(k);
       if (!m) { const el = boton(g), mk = new Pin(el, g.l[0].ll, num ? 17 : MED[g.t]).addTo(map); m = { el, q: el.querySelector('.q'), mk, nace: va && !(nuevos && nuevos.has(k)) }; }
       else pintados.delete(k); m.el.style.marginLeft = -(num ? 17 : MED[g.t]) + (g.dx || 0) + 'px'; quedan.set(k, m); m.ll = g.l[0].ll; const q = px(m.ll); if (va) for (const x of g.l) ahora.set(x.id, q); m.ang = (Math.atan2(q.x - c0.x, c0.y - q.y) + TAU) % TAU; const p = g.l[0], uno = g.l.length === 1;
       m.el.classList.toggle('sel', g.l.some(x => x.id === sel)); m.el.classList.toggle('vis', uno && vistos.set.has(p.id));
@@ -63,7 +64,7 @@ export async function crearMapa(caja, { centro, textos, icono, clase, alTocar, a
   let raya = null; const pintaRaya = () => { raya?.remove(); raya = num ? L.polyline(T.map(p => p.ll), { color: '#1f4fd8', weight: 5, dashArray: '1 10', lineCap: 'round', interactive: false, className: 'raya' }).addTo(map) : null; };
   await Promise.race([lista1, new Promise(r => setTimeout(r, 7000))]); if (fallan() > 3 && !caja.querySelector('.leaflet-tile-loaded')) { map.remove(); throw new Error('sin calles'); }
   return {
-    pon(lista, vis, ruta, enCasa) { T = lista; num = !!ruta; casa = !!enCasa; pintaRaya(); vistos.set = vis; const v = pintados; pintados = new Map(); pinta(v); },
+    pon(lista, vis, ruta, enCasa, esNota) { T = lista; conNota = esNota || null; num = !!ruta; casa = !!enCasa; pintaRaya(); vistos.set = vis; const v = pintados; pintados = new Map(); pinta(v); },
     marca(id) { sel = id || ''; pinta(); },
     radar(ll) { yo = ll; radM.setLatLng(ll); yoM.setLatLng(ll); mide(true); pinta(); },
     // En la portada caben los diez minutos de alto; los veinte asoman por los lados
