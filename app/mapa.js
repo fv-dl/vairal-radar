@@ -30,7 +30,7 @@ export async function crearMapa(caja, { centro, textos, icono, clase, alTocar, a
     if (num) { el.className = 'mk nu'; el.innerHTML = `<span class="q">${T.indexOf(p) + 1}</span>`; el.setAttribute('aria-label', `${T.indexOf(p) + 1}. ${p.n}`); }
     else if (n > 1) { el.className = `mk gr m1 ${g.l.every(x => /(^| )cer/.test(clase(x))) ? 'cer' : ''}`; el.innerHTML = `<span class="q cu">${n}</span>`; el.setAttribute('aria-label', textos.mismo.replace('{n}', n)); el.title = g.l.slice(0, 6).map(x => x.n).join(', '); }
     else { el.className = `mk m${g.t} ${clase(p)}`; el.innerHTML = icono(p); el.setAttribute('aria-label', p.n); }
-    if (casa || g.t === 2) el.tabIndex = -1;
+    el.tabIndex = -1; // con el teclado se va por la lista, que tiene los mismos sitios
     el.addEventListener('click', e => { e.stopPropagation(); if (map.dragging.moved()) return; if (n === 1) return alTocar(p); alGrupo(g.l); });
     return el;
   };
@@ -40,7 +40,7 @@ export async function crearMapa(caja, { centro, textos, icono, clase, alTocar, a
   const pinta = (nuevos) => {
     const w = caja.clientWidth, h = caja.clientHeight, G = [], NM = []; if (!w) return;
     // Por orden de la lista: cada sitio se queda con el tamaño más grande que le toca y que cabe. Los que comparten portal van en un cuadro con su número
-    const cupo = casa ? [0, 12, 40] : [8, 24, 70], choca = (a, b, m) => Math.abs(a.x - b.x) < m + MED[b.t] + 2 && Math.abs(a.y - b.y) < m + MED[b.t] + 2, elegido = T.find(p => p.id === sel), orden = elegido && !num ? [elegido, ...T.filter(p => p !== elegido)] : T;
+    const cupo = casa ? [0, 9, 26] : [8, 24, 70], choca = (a, b, m) => Math.abs(a.x - b.x) < m + MED[b.t] + 2 && Math.abs(a.y - b.y) < m + MED[b.t] + 2, elegido = T.find(p => p.id === sel), orden = elegido && !num ? [elegido, ...T.filter(p => p !== elegido)] : T;
     for (const p of orden) { const q = px(p.ll); if (q.x < -20 || q.y < -20 || q.x > w + 20 || q.y > h + 20) continue; if (num) { let dx = 0; while (G.some(o => Math.abs(o.y - q.y) < 30 && Math.abs(o.x + (o.dx || 0) - q.x - dx) < 34)) dx += 36; G.push({ x: q.x, y: q.y, dx, l: [p], t: 0 }); continue; }
       const j = G.find(g => Math.abs(g.l[0].ll[0] - p.ll[0]) < 0.00007 && Math.abs(g.l[0].ll[1] - p.ll[1]) < 0.00009); if (j && p.id !== sel && j.l[0].id !== sel && !casa) { if (j.l.length === 1 && j.t > 1) { if (G.some(g => g !== j && choca(j, g, MED[1]))) continue; j.t = 1; } j.l.push(p); continue; }
       const g = { x: q.x, y: q.y, l: [p] }; for (let n = p.id === sel ? 0 : cupo[0] > 0 ? 0 : cupo[1] > 0 ? 1 : 2; n < 3; n++) if ((cupo[n] > 0 || p.id === sel) && !G.some(o => choca(g, o, MED[n]))) { g.t = n; break; } if (g.t === undefined) { if (p.id === sel) g.t = 0; else continue; } cupo[g.t]--; G.push(g); }
@@ -69,6 +69,8 @@ export async function crearMapa(caja, { centro, textos, icono, clase, alTocar, a
     // En la portada caben los diez minutos de alto; los veinte asoman por los lados
     portada() { const w = caja.clientWidth, h = caja.clientHeight; if (!w) return; map.stop(); const mpp = VEINTE / Math.max(h * 0.8, Math.min(w, 900) * 0.34), z = Math.log2(40075016.7 * Math.cos(yo[0] * Math.PI / 180) / 256 / mpp); map.setView(yo, z, { animate: false }); map.panBy([0, 0], { animate: false }); },
     mueve(si) { for (const x of ['dragging', 'touchZoom', 'doubleClickZoom', 'scrollWheelZoom', 'boxZoom', 'keyboard']) map[x]?.[si ? 'enable' : 'disable'](); caja.inert = !si; },
+    // el sitio que hay debajo de un toque
+    en(x, y) { let b = null, d0 = 30; for (const m of pintados.values()) { const r = m.el.getBoundingClientRect(), d = Math.hypot(r.x + r.width / 2 - x, r.y + r.height / 2 - y); if (d < d0) { d0 = d; b = [...pintados].find(([, v]) => v === m)[0].split(' ')[0]; } } return b; },
     margen(m) { margen = { ...margen, ...m }; },
     ve(ll, z) { map.stop(); z = z ? z + 1 : Math.max(map.getZoom(), 16.4); if (quieto()) map.setView(ll, z, { animate: false }); else map.flyTo(ll, z, { duration: 0.7 }); },
     encaja(lista, conYo) { if (lista.length) vuela(L.latLngBounds([...lista.map(p => p.ll), ...(conYo ? [yo] : [])]), margen, 17.6, 0.7); },
