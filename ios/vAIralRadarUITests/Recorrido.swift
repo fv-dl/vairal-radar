@@ -253,20 +253,25 @@ final class Recorrido: XCTestCase {
         return Array(salen.prefix(25))
     }
 
+    /// Mira por lo menos cuatro veces. En una máquina lenta, leer la pantalla una sola vez puede tardar más que el plazo entero
     @MainActor private func espera<T>(_ segundos: TimeInterval, hasta algo: () throws -> T?) throws -> T? {
         let fin = Date().addingTimeInterval(segundos)
+        var veces = 0
         repeat {
             if let r = try algo() { return r }
-            RunLoop.current.run(until: Date().addingTimeInterval(0.3))
-        } while Date() < fin
+            veces += 1
+            RunLoop.current.run(until: Date().addingTimeInterval(veces < 4 ? 1 : 0.3))
+        } while Date() < fin || veces < 4
         return nil
     }
 
     @MainActor private func seVa(_ e: XCUIElement) -> Bool {
         let fin = Date().addingTimeInterval(8)
-        while Date() < fin {
+        var veces = 0
+        while Date() < fin || veces < 4 {
             if !e.exists || !e.isHittable { return true }
-            RunLoop.current.run(until: Date().addingTimeInterval(0.3))
+            veces += 1
+            RunLoop.current.run(until: Date().addingTimeInterval(veces < 4 ? 1 : 0.3))
         }
         return false
     }
