@@ -14,6 +14,10 @@ const { chromium } = require('playwright'), U = process.argv[2] || 'http://127.0
   // un «atrás», una pantalla
   const cambia = async (p, n) => { const a = await ve(p); await p.goBack().catch(() => {}); await y(p, 1300); const z = await ve(p); di(a !== z, 'atrás cambia de pantalla: ' + n, [a, z]); };
   await caso('idioma', async p => { await toca(p, COMER); await toca(p, '#ciu'); await p.locator('[data-lang="en"]').tap(); await y(p, 2200); await lista(p); await cambia(p, 'tras cambiar de idioma'); });
+  // un enlace compartido con el idioma escrito: al cambiarlo, ni se pierde el sitio ni vuelve el idioma de antes al recargar
+  await caso('enlace', async p => { await y(p, 900); await toca(p, '#ciu'); await p.locator('[data-lang="en"]').tap(); await y(p, 2800); await lista(p); await y(p, 900); const r = await p.evaluate(() => [document.documentElement.lang, new URLSearchParams(location.search).get('lang'), location.hash]); di(r.join() === 'en,en,#popups', 'al cambiar de idioma se quedan la pantalla y el idioma nuevo', r); }, H + '&lang=es#popups');
+  // la ficha llama a los días especiales por su nombre
+  for (const [f, l, n] of [['2027-01-05', 'es', 'víspera de Reyes'], ['2027-01-04', 'hr', 'dan uoči Sveta tri kralja'], ['2027-01-06', 'en', 'Epiphany']]) await caso('día: ' + f, async p => { await y(p, 900); const x = await p.evaluate(() => document.querySelector('#hojac .avisoF')?.textContent || ''); di(x.includes(n), 'la ficha dice «' + n + '»', x); }, '?ahora=' + f + 'T13:00&lang=' + l + '#s=angelita');
   await caso('filtros', async p => { await toca(p, COMER); await toca(p, '[data-filtros]'); await p.reload(); await lista(p); await y(p, 1500); await cambia(p, 'tras recargar con Más filtros'); });
   await caso('ciudad', async p => { await toca(p, COMER); const a = await ve(p); await toca(p, '#ciu'); await p.locator('[data-ciudad="londres"]').tap(); await y(p, 2800); await lista(p); await y(p, 700); await p.goBack().catch(() => {}); await y(p, 1500); await lista(p); await y(p, 700); di(a === await ve(p), 'de Londres se vuelve a la lista de Madrid', [a, await ve(p)]); });
   // con el gesto del borde, Pip y Nuska siguen en la portada

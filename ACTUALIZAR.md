@@ -38,7 +38,7 @@ Cada semana se repasa Madrid entero y los pop-ups de las dos ciudades. Londres, 
 9. **Subir** con un mensaje como «Madrid: 14 sitios nuevos, 3 cerrados». A `main` solo si se cumplen las tres: `git diff --stat` enseña únicamente archivos de `datos/`; el comprobador da `Errores: 0`; y todas las pruebas acaban en «Todo bien». Si no, o si se ha tocado código, se sube a una rama y se avisa, sin publicar.
 10. **Contarlo** en pocas líneas: qué hay nuevo que les pueda gustar, qué sube más en el viralómetro, qué ha cerrado y qué se acaba pronto.
 
-`festivos` y `avisos`, en la cabecera del archivo, llevan los festivos de Madrid y los días raros. Se mantienen al menos dos meses por delante.
+`festivos` y `avisos`, en la cabecera del archivo, llevan los festivos de Madrid y los días raros. Se mantienen al menos dos meses por delante. Cada aviso se escribe «día, nombre: qué pasa», también en inglés: la ficha saca de ahí el nombre del día.
 
 `datos/preguntas.json` son las preguntas del juego. Cada una lleva `id`, `b` (barrio), `q` (pregunta), `o` (tres respuestas; la primera es la buena, la página las baraja), `f` (dato curioso) y `src` (de dónde sale). No hace falta tocarlas cada semana. Si se añade alguna, con dos fuentes y sin que se pueda discutir la respuesta.
 

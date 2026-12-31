@@ -32,7 +32,7 @@ export function creaVotos({ lee, pon, cambia, aviso, url = SERVIDOR }) {
     vota(id, x) { if (!ID.test(id)) return 0; const n = mio(id) === x ? 0 : x; if (n) M.v[id] = n; else delete M.v[id];
       if (!url) { if (n) M.s[id] = n; else delete M.s[id]; } else if (!M.q) M.q = [...crypto.getRandomValues(new Uint8Array(16))].map(b => b.toString(16).padStart(2, '0')).join(''); // el número al azar nace con el primer voto
       guarda(); envia(); return n; },
-    async trae() { if (!url) return false; try { const r = await fetch(url + '/v1/votos', { credentials: 'omit', referrerPolicy: 'origin', cache: 'no-cache', signal: AbortSignal.timeout(6000) }), j = r.ok ? await r.json() : null; if (!j?.s || typeof j.s !== 'object') return false; todos = Object.fromEntries(Object.entries(j.s).filter(([k, v]) => ID.test(k) && Array.isArray(v) && v.length === 2 && v.every(n => Number.isInteger(n) && n >= 0))); cambia?.(); envia(); return true; } catch { return false; } },
+    async trae() { if (!url) return false; try { const r = await fetch(url + '/v1/votos', { credentials: 'omit', referrerPolicy: 'origin', cache: 'no-cache', signal: AbortSignal.timeout?.(6000) }), j = r.ok ? await r.json() : null; if (!j?.s || typeof j.s !== 'object') return false; todos = Object.fromEntries(Object.entries(j.s).filter(([k, v]) => ID.test(k) && Array.isArray(v) && v.length === 2 && v.every(n => Number.isInteger(n) && n >= 0))); cambia?.(); envia(); return true; } catch { return false; } },
     // Borra lo votado, también en el servidor
     async borra() { const q = M.q; M.v = {}; M.s = {}; M.q = ''; try { localStorage.removeItem(K); } catch {} if (!url || !q) return true; try { return (await manda('/v1/borra', { quien: q })).ok; } catch { return false; } }
   };
