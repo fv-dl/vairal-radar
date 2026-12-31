@@ -25,7 +25,7 @@ final class Recorrido: XCTestCase {
     /// Lo que falló en el iPhone: las tarjetas de abajo del mapa tienen que pasar con el dedo
     @MainActor func testLasTarjetasDelMapaSeDeslizan() throws {
         abre()
-        eligeComer()
+        try eligeComer()
         toca("Mapa")
         guard let fila = try espera(20, hasta: { try self.fila() }) else { return XCTFail("El mapa no enseña ninguna tarjeta abajo") }
         RunLoop.current.run(until: Date().addingTimeInterval(2)) // el mapa termina de encajar
@@ -52,7 +52,7 @@ final class Recorrido: XCTestCase {
 
     @MainActor func testLaFichaSeAbreYSeCierra() throws {
         abre()
-        eligeComer()
+        try eligeComer()
         let primero = try XCTUnwrap(try espera(12, hasta: { try self.sitios().first }), "La lista de Comer está vacía")
         sitio(primero).tap()
         let llegar = web.links.matching(NSPredicate(format: "label BEGINSWITH %@", "Cómo llegar")).firstMatch
@@ -71,7 +71,7 @@ final class Recorrido: XCTestCase {
 
     @MainActor func testCompartirAbreLaHojaDelIPhone() throws {
         abre()
-        eligeComer()
+        try eligeComer()
         let primero = try XCTUnwrap(try espera(12, hasta: { try self.sitios().first }), "La lista de Comer está vacía")
         sitio(primero).tap()
         let boton = control("Compartir")
@@ -175,10 +175,12 @@ final class Recorrido: XCTestCase {
         e.tap()
     }
 
-    /// La lista de sitios para comer. «Mapa» solo está en esa pantalla: hasta que sale, lo que se ve es aún la portada
-    @MainActor private func eligeComer() {
-        toca("Comer")
-        XCTAssertTrue(control("Mapa").waitForExistence(timeout: 20), "«Comer» no abre la lista")
+    /// La lista de sitios para comer. «Mapa» solo está en esa pantalla: hasta que sale, lo que se ve es aún la portada.
+    /// El botón se llama «Comer», y desde las cinco de la tarde en Madrid, «Cenar»: la prueba vale a cualquier hora
+    @MainActor private func eligeComer() throws {
+        let nombre = try espera(20, hasta: { () -> String? in ["Comer", "Cenar"].first { self.control($0).exists } })
+        toca(nombre ?? "Comer")
+        XCTAssertTrue(control("Mapa").waitForExistence(timeout: 20), "«\(nombre ?? "Comer")» no abre la lista")
     }
 
     /// El botón de un sitio. El nombre entero puede pasar de 128 letras, así que no vale buttons["..."]
